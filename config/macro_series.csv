@@ -1,0 +1,12 @@
+series_id,name,region,category,unit,frequency,source,source_key,source_url,min_value,max_value,first_by,max_age_days,sort_order
+US_GDP_GROWTH,Real GDP growth (annualised q/q),United States,Growth,%,Quarterly,BEA,T10101:1,https://www.bea.gov/data/gdp/gross-domestic-product,-40,45,2000-03,220,1
+US_UNEMP,Unemployment rate,United States,Labour,%,Monthly,BLS,LNS14000000,https://www.bls.gov/cps/,0,25,2000-01,100,2
+US_CPI,CPI index (all items; not seasonally adjusted),United States,Inflation,Index,Monthly,BLS,CUUR0000SA0,https://www.bls.gov/cpi/,100,1000,2000-01,100,3
+US_FEDFUNDS,Effective fed funds rate,United States,Rates,%,Monthly,NYFED,effr,https://www.newyorkfed.org/markets/reference-rates/effr,-1,25,2000-12,70,4
+US_2Y,2-year Treasury yield,United States,Rates,%,Monthly,TREASURY,2 Yr,https://home.treasury.gov/resource-center/data-chart-center/interest-rates,-1,25,2000-01,70,5
+US_10Y,10-year Treasury yield,United States,Rates,%,Monthly,TREASURY,10 Yr,https://home.treasury.gov/resource-center/data-chart-center/interest-rates,-1,25,2000-01,70,6
+WTI_OIL,WTI crude oil,Global,Commodities,USD per barrel,Monthly,EIA,RWTC,https://www.eia.gov/petroleum/,-50,300,2000-01,100,7
+USD_BROAD,US dollar index (broad; nominal),United States,FX,Index,Monthly,BIS,M.N.B.US,https://data.bis.org/topics/EER,30,250,2000-01,100,8
+EA_HICP_YOY,HICP inflation (y/y),Euro area,Inflation,%,Monthly,ECB,HICP/M.U2.N.000000.4D0.ANR,https://data.ecb.europa.eu/data/datasets/HICP,-5,20,2000-01,100,9
+EA_DEPOSIT_RATE,ECB deposit facility rate,Euro area,Rates,%,Monthly,ECB,FM/D.U2.EUR.4F.KR.DFR.LEV,https://data.ecb.europa.eu/data/datasets/FM,-2,15,2000-01,70,10
+EURUSD,EUR/USD,Euro area,FX,USD per EUR,Monthly,ECB,EXR/M.USD.EUR.SP00.A,https://data.ecb.europa.eu/data/datasets/EXR,0.5,2,2000-01,100,11
