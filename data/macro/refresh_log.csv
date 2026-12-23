@@ -1,0 +1,9 @@
+source,run_utc,status,rows,latest,message
+BEA,2026-12-23 13:28,FAILED,0,,"BEA error: {'APIErrorCode': '21', 'APIErrorDescription': 'The Dataset requested is currently disabled - try again later.'}"
+BLS,2026-12-23 13:28,OK,644,2026-11-01,
+NYFED,2026-12-23 13:28,OK,317,2026-11-01,
+TREASURY,2026-12-23 13:28,OK,646,2026-11-01,
+EIA,2026-12-23 13:28,OK,323,2026-11-01,
+BIS,2026-12-23 13:28,FAILED,0,,HTTP 503 from https://stats.bis.org/api/v2/data/dataflow/BIS/WS_EER/1.0/M.N.B.US
+ECB,2026-12-23 13:28,OK,969,2026-11-01,
+IMF,2026-12-23 13:28,OK,96,2026-10,

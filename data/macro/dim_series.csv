@@ -1,0 +1,12 @@
+series_id,name,region,category,unit,frequency,source,source_url,sort_order
+US_GDP_GROWTH,Real GDP growth (annualised q/q),United States,Growth,%,Quarterly,BEA,https://www.bea.gov/data/gdp/gross-domestic-product,1
+US_UNEMP,Unemployment rate,United States,Labour,%,Monthly,BLS,https://www.bls.gov/cps/,2
+US_CPI,CPI index (all items; not seasonally adjusted),United States,Inflation,Index,Monthly,BLS,https://www.bls.gov/cpi/,3
+US_FEDFUNDS,Effective fed funds rate,United States,Rates,%,Monthly,NYFED,https://www.newyorkfed.org/markets/reference-rates/effr,4
+US_2Y,2-year Treasury yield,United States,Rates,%,Monthly,TREASURY,https://home.treasury.gov/resource-center/data-chart-center/interest-rates,5
+US_10Y,10-year Treasury yield,United States,Rates,%,Monthly,TREASURY,https://home.treasury.gov/resource-center/data-chart-center/interest-rates,6
+WTI_OIL,WTI crude oil,Global,Commodities,USD per barrel,Monthly,EIA,https://www.eia.gov/petroleum/,7
+USD_BROAD,US dollar index (broad; nominal),United States,FX,Index,Monthly,BIS,https://data.bis.org/topics/EER,8
+EA_HICP_YOY,HICP inflation (y/y),Euro area,Inflation,%,Monthly,ECB,https://data.ecb.europa.eu/data/datasets/HICP,9
+EA_DEPOSIT_RATE,ECB deposit facility rate,Euro area,Rates,%,Monthly,ECB,https://data.ecb.europa.eu/data/datasets/FM,10
+EURUSD,EUR/USD,Euro area,FX,USD per EUR,Monthly,ECB,https://data.ecb.europa.eu/data/datasets/EXR,11
