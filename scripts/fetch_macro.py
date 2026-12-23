@@ -3,9 +3,11 @@
 If a source fails, its last good rows are kept, the problem is recorded in
 refresh_log.csv, and the script exits with code 1.
 """
+import csv
 import re
 import sys
-from io import StringIO
+import zipfile
+from io import BytesIO, StringIO, TextIOWrapper
 
 import pandas as pd
 
@@ -89,8 +91,34 @@ def sdmx_csv(url, params):
 
 
 def fetch_bis(keys, today):
-    return {k: sdmx_csv(f"https://stats.bis.org/api/v2/data/dataflow/BIS/WS_EER/1.0/{k}",
-                        {"startPeriod": "2000-01", "format": "csv"}) for k in keys}
+    try:
+        return {k: sdmx_csv(f"https://stats.bis.org/api/v2/data/dataflow/BIS/WS_EER/1.0/{k}",
+                            {"startPeriod": "2000-01", "format": "csv"}) for k in keys}
+    except Exception as e:
+        print(f"BIS API failed ({redact(e)}); using the BIS bulk file instead")
+        return bis_bulk(keys)
+
+
+def bis_bulk(keys):
+    """Same data from the official bulk zip: one row per series, one column per period."""
+    raw = http("GET", "https://data.bis.org/static/bulk/WS_EER_csv_col.zip").content
+    dims = ["FREQ", "EER_TYPE", "EER_BASKET", "REF_AREA"]
+    out = {}
+    with zipfile.ZipFile(BytesIO(raw)) as z:
+        name = next(n for n in z.namelist() if n.lower().endswith(".csv"))
+        with z.open(name) as f:
+            rows = csv.reader(TextIOWrapper(f, "utf-8-sig"))
+            # Headers and cells can be plain codes ("FREQ", "M") or "CODE:Label" pairs
+            header = [h.split(":")[0].strip() for h in next(rows)]
+            if not set(dims) <= set(header):
+                raise ValueError(f"BIS bulk file has unexpected columns: {header[:12]}")
+            at = [header.index(d) for d in dims]
+            months = [i for i, h in enumerate(header) if re.fullmatch(r"\d{4}-\d{2}", h)]
+            for row in rows:
+                key = ".".join(row[i].split(":")[0].strip() for i in at)
+                if key in keys:
+                    out[key] = tidy([header[i] + "-01" for i in months], [row[i] for i in months])
+    return out
 
 
 def fetch_ecb(keys, today):
