@@ -1,0 +1,45 @@
+name: Refresh macro data
+
+on:
+  schedule:
+    - cron: "17 6 20 * *"   # 20th of each month, 06:17 UTC
+  workflow_dispatch:         # adds a "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency: refresh-macro
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Fetch data
+        id: fetch
+        continue-on-error: true
+        env:
+          BEA_API_KEY: ${{ secrets.BEA_API_KEY }}
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+        run: python scripts/fetch_macro.py
+
+      - name: Commit CSVs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/macro
+          git diff --cached --quiet || git commit -m "Refresh macro data"
+          git push
+
+      - name: Mark the run as failed if a source failed
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          cat data/macro/refresh_log.csv
+          exit 1
