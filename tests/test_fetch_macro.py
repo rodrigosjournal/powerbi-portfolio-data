@@ -1,5 +1,7 @@
 """Offline tests: every API is replaced by a small simulated response."""
+import io
 import sys
+import zipfile
 from pathlib import Path
 
 import pandas as pd
@@ -119,3 +121,27 @@ def test_new_imf_edition_keeps_old_one(run):
     w = t["fact_forecast"]
     assert set(w.edition) == {"2026-10", "2027-04"}
     assert set(w[w.is_latest].edition) == {"2027-04"}
+
+
+@pytest.mark.parametrize("labels", [False, True])
+def test_bis_falls_back_to_bulk_file(run, labels):
+    def bis_down(method, url, **kw):
+        if "stats.bis.org" in url:
+            raise RuntimeError("HTTP 503")
+        if "data.bis.org" in url:
+            head = ["FREQ", "EER_TYPE", "EER_BASKET", "REF_AREA"]
+            rows = [["M", "N", "B", "US"], ["M", "R", "B", "US"], ["D", "N", "B", "US"]]
+            if labels:
+                head, rows = [h + ":Label" for h in head], [[c + ": Label" for c in r] for r in rows]
+            lines = [",".join(head + ["2000-01-03"] + [f"{d:%Y-%m}" for d in MONTHS])]
+            lines += [",".join(r + [""] + [str(100 + i)] * len(MONTHS)) for i, r in enumerate(rows)]
+            buf = io.BytesIO()
+            with zipfile.ZipFile(buf, "w") as z:
+                z.writestr("WS_EER_csv_col.csv", "\n".join(lines))
+            reply = Reply("")
+            reply.content = buf.getvalue()
+            return reply
+        return fake_http(method, url, **kw)
+    code, t = run(bis_down)
+    usd = t["fact_macro"].query("series_id == 'USD_BROAD'")
+    assert code == 0 and len(usd) == len(MONTHS) and (usd.value == 100).all()
