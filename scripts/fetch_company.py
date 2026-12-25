@@ -60,7 +60,7 @@ def annual(facts, tags):
 
 def company_table(facts):
     revenue = annual(facts, TAGS["revenue"])
-    t = pd.DataFrame({k: annual(facts, v) for k, v in TAGS.items()}).reindex(revenue.index)
+    t = pd.DataFrame({k: annual(facts, v) for k, v in TAGS.items()}).reindex(revenue.index).astype(float)
     t.index = [fiscal_year(d) for d in t.index]
     t = t[~t.index.duplicated(keep="last")].sort_index()
     cash = t["operating_cash"] - t["capex"]
