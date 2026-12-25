@@ -33,6 +33,9 @@ METRICS = {"Revenue growth": (1, "%"), "Operating margin": (2, "%"), "Return on 
            "Free cash flow margin": (4, "%"), "Net margin": (5, "%"), "Asset turnover": (6, "x"),
            "Leverage": (7, "x")}
 
+# Nvidia reported capital spending under a name of its own until 2020, which the SEC data leaves out.
+KNOWN_GAPS = [("Nvidia", "Free cash flow margin")]
+
 
 def fiscal_year(end):
     """A year that ends in January 2026 is mostly 2025, so it is called 2025."""
@@ -77,17 +80,18 @@ def company_table(facts):
 def build(tables, industries, today):
     parts = [t.rename_axis("year").reset_index().melt("year", var_name="metric").assign(company=name)
              for name, t in tables.items()]
-    df = pd.concat(parts).query("year >= @FIRST_YEAR")
+    df = pd.concat(parts, ignore_index=True).query("year >= @FIRST_YEAR")
+    known = pd.Series(list(zip(df["company"], df["metric"])), index=df.index).isin(KNOWN_GAPS) & df["value"].isna()
     # Only years that every company has reported, so the comparison is fair.
-    complete = df.dropna().groupby("year").size() == len(industries) * len(METRICS)
+    complete = df[df["value"].notna() | known].groupby("year").size() == len(industries) * len(METRICS)
     years = complete[complete].index
     missing = set(range(FIRST_YEAR, max(years, default=0) + 1)) - set(years)
     if missing or not len(years):
-        gaps = df[df["value"].isna()].groupby(["company", "metric"])["year"].agg(["min", "max"])
+        gaps = df[df["value"].isna() & ~known].groupby(["company", "metric"])["year"].agg(["min", "max"])
         raise ValueError(f"Incomplete years {sorted(missing)}: {sorted(gaps.to_records().tolist())}")
     if max(years) < today.year - 2:
         raise ValueError(f"Stale, last complete year is {max(years)}")
-    df = df[df["year"].isin(years)]
+    df = df[df["year"].isin(years)].dropna()
     if not df[df["metric"].str.contains("margin|growth")]["value"].between(-100, 200).all():
         raise ValueError("A margin or growth rate is outside -100% to 200%")
     if (df[df["metric"] == "Leverage"]["value"] <= 0).any():

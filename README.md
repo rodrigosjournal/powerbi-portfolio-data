@@ -30,6 +30,7 @@ The report compares the median growth in "Up" and "Down" quarters. The median is
 - Return on equity = net margin x asset turnover x leverage (DuPont). It uses assets and equity at the end of the year.
 - Free cash flow is operating cash flow minus capital spending.
 - A financial year that ends in January 2026 is called 2025. A year that ends in June or later keeps its own year.
+- Nvidia has no free cash flow before 2021, because the SEC data leaves out its capital spending for those years. The gap is left empty, not estimated.
 - Only years that all companies have reported are included. If a company corrects an old number, the corrected number is used.
 
 ## Method
