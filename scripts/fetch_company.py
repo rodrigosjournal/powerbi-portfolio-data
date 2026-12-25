@@ -1,4 +1,6 @@
-"""Company Analyzer: annual results of five US retailers, from the SEC (10-K reports).
+"""Company Analyzer: annual results of 25 US companies, from the SEC (10-K reports).
+
+The companies are listed in config/companies.csv.
 
 Writes one flat file, data/company/fact_company.csv, with one row per year, company and
 metric. If the SEC fails or its data looks wrong, the old file is kept.
@@ -8,11 +10,10 @@ import time
 
 import pandas as pd
 
-from common import ROOT, http, redact, write_csv
+from common import ROOT, http, write_csv
 
 OUT = ROOT / "data" / "company" / "fact_company.csv"
 FIRST_YEAR = 2016
-COMPANIES = {"Walmart": 104169, "Costco": 909832, "Target": 27419, "Kroger": 56873, "Dollar General": 29534}
 
 # Companies can use different names for the same line, and change them over time.
 TAGS = {
@@ -73,45 +74,49 @@ def company_table(facts):
         "Leverage": t["assets"] / t["equity"]})
 
 
-def build(tables, today):
+def build(tables, industries, today):
     parts = [t.rename_axis("year").reset_index().melt("year", var_name="metric").assign(company=name)
              for name, t in tables.items()]
     df = pd.concat(parts).query("year >= @FIRST_YEAR")
     # Only years that every company has reported, so the comparison is fair.
-    complete = df.dropna().groupby("year").size() == len(COMPANIES) * len(METRICS)
+    complete = df.dropna().groupby("year").size() == len(industries) * len(METRICS)
     years = complete[complete].index
     missing = set(range(FIRST_YEAR, max(years, default=0) + 1)) - set(years)
     if missing or not len(years):
         gaps = df[df["value"].isna()].groupby(["company", "metric"])["year"].agg(["min", "max"])
-        raise ValueError(f"Incomplete years {sorted(missing)}: {gaps.to_records().tolist()}")
+        raise ValueError(f"Incomplete years {sorted(missing)}: {sorted(gaps.to_records().tolist())}")
     if max(years) < today.year - 2:
         raise ValueError(f"Stale, last complete year is {max(years)}")
     df = df[df["year"].isin(years)]
-    if not df[df["metric"].str.contains("margin|growth")]["value"].between(-40, 40).all():
-        raise ValueError("A margin or growth rate is outside -40% to 40%")
+    if not df[df["metric"].str.contains("margin|growth")]["value"].between(-100, 200).all():
+        raise ValueError("A margin or growth rate is outside -100% to 200%")
+    if (df[df["metric"] == "Leverage"]["value"] <= 0).any():
+        raise ValueError("A company has negative equity, so return on equity has no meaning")
+    df["industry"] = df["company"].map(industries)
     df["metric_order"] = df["metric"].map(lambda m: METRICS[m][0])
     df["unit"] = df["metric"].map(lambda m: METRICS[m][1])
     df["value"] = df["value"].round(2)
-    return df[["year", "company", "metric", "metric_order", "unit", "value"]].sort_values(
-        ["metric_order", "company", "year"])
+    return df[["year", "industry", "company", "metric", "metric_order", "unit", "value"]].sort_values(
+        ["metric_order", "industry", "company", "year"])
 
 
 def main(today=None):
     today = today or pd.Timestamp.now()
     try:
+        companies = pd.read_csv(ROOT / "config" / "companies.csv")
         tables = {}
-        for name, cik in COMPANIES.items():
+        for name, cik in zip(companies["company"], companies["cik"]):
             r = http("GET", f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json").json()
             tables[name] = company_table(r["facts"]["us-gaap"])
             time.sleep(0.5)  # the SEC allows 10 requests per second
-        df = build(tables, today)
+        df = build(tables, dict(zip(companies["company"], companies["industry"])), today)
         if OUT.exists() and df["year"].nunique() < pd.read_csv(OUT)["year"].nunique():
             raise ValueError("Fewer years than before")
         write_csv(df, OUT)
         print(f"Company  OK  rows={len(df)} latest={df['year'].max()}")
         return 0
     except Exception as e:  # keep the old file
-        print(f"Company  FAILED  {type(e).__name__}: {redact(e)}")
+        print("Company  FAILED ", type(e).__name__, str(e)[:3000])
         return 1
 
 

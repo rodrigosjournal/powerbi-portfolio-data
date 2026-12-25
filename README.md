@@ -25,12 +25,12 @@ The report compares the median growth in "Up" and "Down" quarters. The median is
 
 ## File in `data/company`
 
-`fact_company.csv` has one row per year, company and metric, for Walmart, Costco, Target, Kroger and Dollar General. The numbers come from their annual reports (10-K) at the SEC.
+`fact_company.csv` has one row per year, company and metric, for 25 companies in 5 industries. The list is in `config/companies.csv`. The numbers come from their annual reports (10-K) at the SEC.
 
 - Return on equity = net margin x asset turnover x leverage (DuPont). It uses assets and equity at the end of the year.
 - Free cash flow is operating cash flow minus capital spending.
-- A financial year that ends in January 2026 is called 2025. Costco's year ends around August.
-- Only years that all five companies have reported are included. If a company corrects an old number, the corrected number is used.
+- A financial year that ends in January 2026 is called 2025. A year that ends in June or later keeps its own year.
+- Only years that all companies have reported are included. If a company corrects an old number, the corrected number is used.
 
 ## Method
 

@@ -43,8 +43,9 @@ def test_restated_number_replaces_the_old_one():
 
 
 def test_only_years_that_all_companies_have():
-    tables = {n: fc.company_table(facts()) for n in fc.COMPANIES}
+    names = ["Walmart", "Costco", "Target"]
+    tables = {n: fc.company_table(facts()) for n in names}
     tables["Costco"] = fc.company_table(facts(last=2025))
-    df = fc.build(tables, TODAY)
+    df = fc.build(tables, dict.fromkeys(names, "Retail"), TODAY)
     assert df["year"].min() == 2016 and df["year"].max() == 2024
-    assert len(df) == 9 * 5 * 7
+    assert len(df) == 9 * 3 * 7

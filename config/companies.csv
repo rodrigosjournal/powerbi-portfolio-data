@@ -1,0 +1,26 @@
+industry,company,cik
+Retail,Walmart,104169
+Retail,Costco,909832
+Retail,Target,27419
+Retail,Kroger,56873
+Retail,Dollar General,29534
+Technology,Microsoft,789019
+Technology,Apple,320193
+Technology,Alphabet,1652044
+Technology,Meta,1326801
+Technology,Adobe,796343
+Chips,Nvidia,1045810
+Chips,Intel,50863
+Chips,AMD,2488
+Chips,Qualcomm,804328
+Chips,Texas Instruments,97476
+Consumer brands,Coca-Cola,21344
+Consumer brands,PepsiCo,77476
+Consumer brands,Procter & Gamble,80424
+Consumer brands,Mondelez,1103982
+Consumer brands,General Mills,40704
+Transport,UPS,1090727
+Transport,FedEx,1048911
+Transport,Union Pacific,100885
+Transport,CSX,277948
+Transport,Norfolk Southern,702165
