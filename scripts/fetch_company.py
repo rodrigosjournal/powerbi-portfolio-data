@@ -16,9 +16,10 @@ COMPANIES = {"Walmart": 104169, "Costco": 909832, "Target": 27419, "Kroger": 568
 
 # Companies can use different names for the same line, and change them over time.
 TAGS = {
-    "revenue": ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet"],
+    "revenue": ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
+                "SalesRevenueGoodsNet"],
     "operating_income": ["OperatingIncomeLoss"],
-    "net_income": ["NetIncomeLoss"],
+    "net_income": ["NetIncomeLoss", "ProfitLoss"],
     "assets": ["Assets"],
     "equity": ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"],
     "operating_cash": ["NetCashProvidedByUsedInOperatingActivities",
