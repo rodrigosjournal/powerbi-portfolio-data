@@ -6,11 +6,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -s -H "User-Agent: powerbi-portfolio-data (rodrigofloresayala.com; contact@rodrigofloresayala.com)" https://data.sec.gov/api/xbrl/companyfacts/CIK0000027419.json > t.json
+          curl -s -H "User-Agent: powerbi-portfolio-data (rodrigofloresayala.com; contact@rodrigofloresayala.com)" https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json > t.json
           python3 -c "
           import json
           f=json.load(open('t.json'))['facts']['us-gaap']
           for t,v in f.items():
             for r in v['units'].get('USD',[]):
-              if r['form']=='10-K' and r.get('start') and r['end'][:4]=='2019' and r['end'][5:7]=='02' and 2.5e9<abs(r['val'])<3.3e9: print('TAG',t,r['start'],r['end'],r['val'],r['fy'])
+              if r['form']=='10-K' and r.get('start') and r['end'][:4]=='2019' and 'Payments' in t and int(r['end'][:4])-int(r['start'][:4])==1: print('TAG',t,r['start'],r['end'],r['val'],r['fy'])
           "
