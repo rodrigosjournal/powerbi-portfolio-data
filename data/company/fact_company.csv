@@ -1,0 +1,351 @@
+year,company,metric,metric_order,unit,value
+2016,Costco,Revenue growth,1,%,2.17
+2017,Costco,Revenue growth,1,%,8.68
+2018,Costco,Revenue growth,1,%,9.73
+2019,Costco,Revenue growth,1,%,7.86
+2020,Costco,Revenue growth,1,%,9.21
+2021,Costco,Revenue growth,1,%,17.49
+2022,Costco,Revenue growth,1,%,15.83
+2023,Costco,Revenue growth,1,%,6.76
+2024,Costco,Revenue growth,1,%,5.02
+2025,Costco,Revenue growth,1,%,8.17
+2016,Dollar General,Revenue growth,1,%,7.94
+2017,Dollar General,Revenue growth,1,%,6.75
+2018,Dollar General,Revenue growth,1,%,9.18
+2019,Dollar General,Revenue growth,1,%,8.31
+2020,Dollar General,Revenue growth,1,%,21.59
+2021,Dollar General,Revenue growth,1,%,1.4
+2022,Dollar General,Revenue growth,1,%,10.59
+2023,Dollar General,Revenue growth,1,%,2.24
+2024,Dollar General,Revenue growth,1,%,4.96
+2025,Dollar General,Revenue growth,1,%,5.2
+2016,Kroger,Revenue growth,1,%,5.01
+2017,Kroger,Revenue growth,1,%,6.89
+2018,Kroger,Revenue growth,1,%,-1.16
+2019,Kroger,Revenue growth,1,%,0.36
+2020,Kroger,Revenue growth,1,%,8.35
+2021,Kroger,Revenue growth,1,%,4.07
+2022,Kroger,Revenue growth,1,%,7.52
+2023,Kroger,Revenue growth,1,%,1.2
+2024,Kroger,Revenue growth,1,%,-1.94
+2025,Kroger,Revenue growth,1,%,0.35
+2016,Target,Revenue growth,1,%,-4.76
+2017,Target,Revenue growth,1,%,3.48
+2018,Target,Revenue growth,1,%,3.63
+2019,Target,Revenue growth,1,%,3.66
+2020,Target,Revenue growth,1,%,19.78
+2021,Target,Revenue growth,1,%,13.3
+2022,Target,Revenue growth,1,%,2.94
+2023,Target,Revenue growth,1,%,-1.57
+2024,Target,Revenue growth,1,%,-0.79
+2025,Target,Revenue growth,1,%,-1.68
+2016,Walmart,Revenue growth,1,%,0.78
+2017,Walmart,Revenue growth,1,%,2.98
+2018,Walmart,Revenue growth,1,%,2.81
+2019,Walmart,Revenue growth,1,%,1.86
+2020,Walmart,Revenue growth,1,%,6.72
+2021,Walmart,Revenue growth,1,%,2.43
+2022,Walmart,Revenue growth,1,%,6.73
+2023,Walmart,Revenue growth,1,%,6.03
+2024,Walmart,Revenue growth,1,%,5.07
+2025,Walmart,Revenue growth,1,%,4.73
+2016,Costco,Operating margin,2,%,3.09
+2017,Costco,Operating margin,2,%,3.19
+2018,Costco,Operating margin,2,%,3.16
+2019,Costco,Operating margin,2,%,3.1
+2020,Costco,Operating margin,2,%,3.26
+2021,Costco,Operating margin,2,%,3.42
+2022,Costco,Operating margin,2,%,3.43
+2023,Costco,Operating margin,2,%,3.35
+2024,Costco,Operating margin,2,%,3.65
+2025,Costco,Operating margin,2,%,3.77
+2016,Dollar General,Operating margin,2,%,9.39
+2017,Dollar General,Operating margin,2,%,8.55
+2018,Dollar General,Operating margin,2,%,8.26
+2019,Dollar General,Operating margin,2,%,8.3
+2020,Dollar General,Operating margin,2,%,10.53
+2021,Dollar General,Operating margin,2,%,9.41
+2022,Dollar General,Operating margin,2,%,8.79
+2023,Dollar General,Operating margin,2,%,6.32
+2024,Dollar General,Operating margin,2,%,4.22
+2025,Dollar General,Operating margin,2,%,5.16
+2016,Kroger,Operating margin,2,%,2.99
+2017,Kroger,Operating margin,2,%,2.12
+2018,Kroger,Operating margin,2,%,2.15
+2019,Kroger,Operating margin,2,%,1.84
+2020,Kroger,Operating margin,2,%,2.1
+2021,Kroger,Operating margin,2,%,2.52
+2022,Kroger,Operating margin,2,%,2.78
+2023,Kroger,Operating margin,2,%,2.06
+2024,Kroger,Operating margin,2,%,2.62
+2025,Kroger,Operating margin,2,%,1.28
+2016,Target,Operating margin,2,%,6.92
+2017,Target,Operating margin,2,%,5.81
+2018,Target,Operating margin,2,%,5.45
+2019,Target,Operating margin,2,%,5.96
+2020,Target,Operating margin,2,%,6.99
+2021,Target,Operating margin,2,%,8.44
+2022,Target,Operating margin,2,%,3.53
+2023,Target,Operating margin,2,%,5.31
+2024,Target,Operating margin,2,%,5.22
+2025,Target,Operating margin,2,%,4.88
+2016,Walmart,Operating margin,2,%,4.69
+2017,Walmart,Operating margin,2,%,4.08
+2018,Walmart,Operating margin,2,%,4.27
+2019,Walmart,Operating margin,2,%,3.93
+2020,Walmart,Operating margin,2,%,4.03
+2021,Walmart,Operating margin,2,%,4.53
+2022,Walmart,Operating margin,2,%,3.34
+2023,Walmart,Operating margin,2,%,4.17
+2024,Walmart,Operating margin,2,%,4.31
+2025,Walmart,Operating margin,2,%,4.18
+2016,Costco,Return on equity,3,%,19.46
+2017,Costco,Return on equity,3,%,24.86
+2018,Costco,Return on equity,3,%,24.49
+2019,Costco,Return on equity,3,%,24.0
+2020,Costco,Return on equity,3,%,21.89
+2021,Costco,Return on equity,3,%,28.51
+2022,Costco,Return on equity,3,%,28.31
+2023,Costco,Return on equity,3,%,25.11
+2024,Costco,Return on equity,3,%,31.19
+2025,Costco,Return on equity,3,%,27.77
+2016,Dollar General,Return on equity,3,%,23.14
+2017,Dollar General,Return on equity,3,%,25.12
+2018,Dollar General,Return on equity,3,%,24.77
+2019,Dollar General,Return on equity,3,%,25.55
+2020,Dollar General,Return on equity,3,%,39.86
+2021,Dollar General,Return on equity,3,%,38.31
+2022,Dollar General,Return on equity,3,%,43.6
+2023,Dollar General,Return on equity,3,%,24.61
+2024,Dollar General,Return on equity,3,%,15.18
+2025,Dollar General,Return on equity,3,%,17.77
+2016,Kroger,Return on equity,3,%,29.49
+2017,Kroger,Return on equity,3,%,27.51
+2018,Kroger,Return on equity,3,%,39.44
+2019,Kroger,Return on equity,3,%,19.29
+2020,Kroger,Return on equity,3,%,26.99
+2021,Kroger,Return on equity,3,%,17.51
+2022,Kroger,Return on equity,3,%,22.35
+2023,Kroger,Return on equity,3,%,18.63
+2024,Kroger,Return on equity,3,%,32.17
+2025,Kroger,Return on equity,3,%,17.14
+2016,Target,Return on equity,3,%,25.05
+2017,Target,Return on equity,3,%,25.01
+2018,Target,Return on equity,3,%,26.0
+2019,Target,Return on equity,3,%,27.73
+2020,Target,Return on equity,3,%,30.25
+2021,Target,Return on equity,3,%,54.15
+2022,Target,Return on equity,3,%,24.75
+2023,Target,Return on equity,3,%,30.81
+2024,Target,Return on equity,3,%,27.89
+2025,Target,Return on equity,3,%,22.92
+2016,Walmart,Return on equity,3,%,17.54
+2017,Walmart,Return on equity,3,%,12.66
+2018,Walmart,Return on equity,3,%,9.2
+2019,Walmart,Return on equity,3,%,19.93
+2020,Walmart,Return on equity,3,%,16.69
+2021,Walmart,Return on equity,3,%,16.42
+2022,Walmart,Return on equity,3,%,15.23
+2023,Walmart,Return on equity,3,%,18.5
+2024,Walmart,Return on equity,3,%,21.36
+2025,Walmart,Return on equity,3,%,21.98
+2016,Costco,Free cash flow margin,4,%,0.54
+2017,Costco,Free cash flow margin,4,%,3.27
+2018,Costco,Free cash flow margin,4,%,1.98
+2019,Costco,Free cash flow margin,4,%,2.2
+2020,Costco,Free cash flow margin,4,%,3.63
+2021,Costco,Free cash flow margin,4,%,2.74
+2022,Costco,Free cash flow margin,4,%,1.54
+2023,Costco,Free cash flow margin,4,%,2.78
+2024,Costco,Free cash flow margin,4,%,2.61
+2025,Costco,Free cash flow margin,4,%,2.85
+2016,Dollar General,Free cash flow margin,4,%,4.75
+2017,Dollar General,Free cash flow margin,4,%,4.92
+2018,Dollar General,Free cash flow margin,4,%,5.5
+2019,Dollar General,Free cash flow margin,4,%,5.24
+2020,Dollar General,Free cash flow margin,4,%,8.44
+2021,Dollar General,Free cash flow margin,4,%,5.25
+2022,Dollar General,Free cash flow margin,4,%,1.12
+2023,Dollar General,Free cash flow margin,4,%,1.79
+2024,Dollar General,Free cash flow margin,4,%,4.15
+2025,Dollar General,Free cash flow margin,4,%,5.6
+2016,Kroger,Free cash flow margin,4,%,0.5
+2017,Kroger,Free cash flow margin,4,%,0.49
+2018,Kroger,Free cash flow margin,4,%,0.98
+2019,Kroger,Free cash flow margin,4,%,1.26
+2020,Kroger,Free cash flow margin,4,%,2.98
+2021,Kroger,Free cash flow margin,4,%,2.59
+2022,Kroger,Free cash flow margin,4,%,0.96
+2023,Kroger,Free cash flow margin,4,%,1.92
+2024,Kroger,Free cash flow margin,4,%,1.21
+2025,Kroger,Free cash flow margin,4,%,2.34
+2016,Target,Free cash flow margin,4,%,5.55
+2017,Target,Free cash flow margin,4,%,6.05
+2018,Target,Free cash flow margin,4,%,3.26
+2019,Target,Free cash flow margin,4,%,5.24
+2020,Target,Free cash flow margin,4,%,8.42
+2021,Target,Free cash flow margin,4,%,4.79
+2022,Target,Free cash flow margin,4,%,-1.38
+2023,Target,Free cash flow margin,4,%,3.55
+2024,Target,Free cash flow margin,4,%,4.2
+2025,Target,Free cash flow margin,4,%,2.71
+2016,Walmart,Free cash flow margin,4,%,4.33
+2017,Walmart,Free cash flow margin,4,%,3.65
+2018,Walmart,Free cash flow margin,4,%,3.38
+2019,Walmart,Free cash flow margin,4,%,2.78
+2020,Walmart,Free cash flow margin,4,%,4.62
+2021,Walmart,Free cash flow margin,4,%,1.93
+2022,Walmart,Free cash flow margin,4,%,1.96
+2023,Walmart,Free cash flow margin,4,%,2.33
+2024,Walmart,Free cash flow margin,4,%,1.86
+2025,Walmart,Free cash flow margin,4,%,2.09
+2016,Costco,Net margin,5,%,1.98
+2017,Costco,Net margin,5,%,2.08
+2018,Costco,Net margin,5,%,2.21
+2019,Costco,Net margin,5,%,2.4
+2020,Costco,Net margin,5,%,2.4
+2021,Costco,Net margin,5,%,2.56
+2022,Costco,Net margin,5,%,2.57
+2023,Costco,Net margin,5,%,2.6
+2024,Costco,Net margin,5,%,2.9
+2025,Costco,Net margin,5,%,2.94
+2016,Dollar General,Net margin,5,%,5.69
+2017,Dollar General,Net margin,5,%,6.56
+2018,Dollar General,Net margin,5,%,6.2
+2019,Dollar General,Net margin,5,%,6.17
+2020,Dollar General,Net margin,5,%,7.87
+2021,Dollar General,Net margin,5,%,7.01
+2022,Dollar General,Net margin,5,%,6.38
+2023,Dollar General,Net margin,5,%,4.29
+2024,Dollar General,Net margin,5,%,2.77
+2025,Dollar General,Net margin,5,%,3.54
+2016,Kroger,Net margin,5,%,1.71
+2017,Kroger,Net margin,5,%,1.55
+2018,Kroger,Net margin,5,%,2.55
+2019,Kroger,Net margin,5,%,1.36
+2020,Kroger,Net margin,5,%,1.95
+2021,Kroger,Net margin,5,%,1.2
+2022,Kroger,Net margin,5,%,1.51
+2023,Kroger,Net margin,5,%,1.44
+2024,Kroger,Net margin,5,%,1.81
+2025,Kroger,Net margin,5,%,0.69
+2016,Target,Net margin,5,%,3.89
+2017,Target,Net margin,5,%,4.01
+2018,Target,Net margin,5,%,3.9
+2019,Target,Net margin,5,%,4.2
+2020,Target,Net margin,5,%,4.67
+2021,Target,Net margin,5,%,6.55
+2022,Target,Net margin,5,%,2.55
+2023,Target,Net margin,5,%,3.85
+2024,Target,Net margin,5,%,3.84
+2025,Target,Net margin,5,%,3.54
+2016,Walmart,Net margin,5,%,2.81
+2017,Walmart,Net margin,5,%,1.97
+2018,Walmart,Net margin,5,%,1.3
+2019,Walmart,Net margin,5,%,2.84
+2020,Walmart,Net margin,5,%,2.42
+2021,Walmart,Net margin,5,%,2.39
+2022,Walmart,Net margin,5,%,1.91
+2023,Walmart,Net margin,5,%,2.39
+2024,Walmart,Net margin,5,%,2.85
+2025,Walmart,Net margin,5,%,3.07
+2016,Costco,Asset turnover,6,x,3.58
+2017,Costco,Asset turnover,6,x,3.55
+2018,Costco,Asset turnover,6,x,3.47
+2019,Costco,Asset turnover,6,x,3.36
+2020,Costco,Asset turnover,6,x,3.0
+2021,Costco,Asset turnover,6,x,3.31
+2022,Costco,Asset turnover,6,x,3.54
+2023,Costco,Asset turnover,6,x,3.51
+2024,Costco,Asset turnover,6,x,3.64
+2025,Costco,Asset turnover,6,x,3.57
+2016,Dollar General,Asset turnover,6,x,1.88
+2017,Dollar General,Asset turnover,6,x,1.88
+2018,Dollar General,Asset turnover,6,x,1.94
+2019,Dollar General,Asset turnover,6,x,1.22
+2020,Dollar General,Asset turnover,6,x,1.3
+2021,Dollar General,Asset turnover,6,x,1.3
+2022,Dollar General,Asset turnover,6,x,1.3
+2023,Dollar General,Asset turnover,6,x,1.26
+2024,Dollar General,Asset turnover,6,x,1.3
+2025,Dollar General,Asset turnover,6,x,1.38
+2016,Kroger,Asset turnover,6,x,3.16
+2017,Kroger,Asset turnover,6,x,3.31
+2018,Kroger,Asset turnover,6,x,3.2
+2019,Kroger,Asset turnover,6,x,2.7
+2020,Kroger,Asset turnover,6,x,2.72
+2021,Kroger,Asset turnover,6,x,2.81
+2022,Kroger,Asset turnover,6,x,2.99
+2023,Kroger,Asset turnover,6,x,2.97
+2024,Kroger,Asset turnover,6,x,2.8
+2025,Kroger,Asset turnover,6,x,2.96
+2016,Target,Asset turnover,6,x,1.88
+2017,Target,Asset turnover,6,x,1.8
+2018,Target,Asset turnover,6,x,1.83
+2019,Target,Asset turnover,6,x,1.83
+2020,Target,Asset turnover,6,x,1.83
+2021,Target,Asset turnover,6,x,1.97
+2022,Target,Asset turnover,6,x,2.05
+2023,Target,Asset turnover,6,x,1.94
+2024,Target,Asset turnover,6,x,1.84
+2025,Target,Asset turnover,6,x,1.76
+2016,Walmart,Asset turnover,6,x,2.44
+2017,Walmart,Asset turnover,6,x,2.45
+2018,Walmart,Asset turnover,6,x,2.35
+2019,Walmart,Asset turnover,6,x,2.22
+2020,Walmart,Asset turnover,6,x,2.21
+2021,Walmart,Asset turnover,6,x,2.34
+2022,Walmart,Asset turnover,6,x,2.51
+2023,Walmart,Asset turnover,6,x,2.57
+2024,Walmart,Asset turnover,6,x,2.61
+2025,Walmart,Asset turnover,6,x,2.51
+2016,Costco,Leverage,7,x,2.75
+2017,Costco,Leverage,7,x,3.37
+2018,Costco,Leverage,7,x,3.19
+2019,Costco,Leverage,7,x,2.98
+2020,Costco,Leverage,7,x,3.04
+2021,Costco,Leverage,7,x,3.37
+2022,Costco,Leverage,7,x,3.11
+2023,Costco,Leverage,7,x,2.75
+2024,Costco,Leverage,7,x,2.96
+2025,Costco,Leverage,7,x,2.64
+2016,Dollar General,Leverage,7,x,2.16
+2017,Dollar General,Leverage,7,x,2.04
+2018,Dollar General,Leverage,7,x,2.06
+2019,Dollar General,Leverage,7,x,3.41
+2020,Dollar General,Leverage,7,x,3.88
+2021,Dollar General,Leverage,7,x,4.2
+2022,Dollar General,Leverage,7,x,5.25
+2023,Dollar General,Leverage,7,x,4.56
+2024,Dollar General,Leverage,7,x,4.2
+2025,Dollar General,Leverage,7,x,3.64
+2016,Kroger,Leverage,7,x,5.45
+2017,Kroger,Leverage,7,x,5.37
+2018,Kroger,Leverage,7,x,4.83
+2019,Kroger,Leverage,7,x,5.26
+2020,Kroger,Leverage,7,x,5.08
+2021,Kroger,Leverage,7,x,5.19
+2022,Kroger,Leverage,7,x,4.94
+2023,Kroger,Leverage,7,x,4.35
+2024,Kroger,Leverage,7,x,6.35
+2025,Kroger,Leverage,7,x,8.43
+2016,Target,Leverage,7,x,3.43
+2017,Target,Leverage,7,x,3.46
+2018,Target,Leverage,7,x,3.65
+2019,Target,Leverage,7,x,3.62
+2020,Target,Leverage,7,x,3.55
+2021,Target,Leverage,7,x,4.2
+2022,Target,Leverage,7,x,4.75
+2023,Target,Leverage,7,x,4.12
+2024,Target,Leverage,7,x,3.94
+2025,Target,Leverage,7,x,3.68
+2016,Walmart,Leverage,7,x,2.56
+2017,Walmart,Leverage,7,x,2.63
+2018,Walmart,Leverage,7,x,3.02
+2019,Walmart,Leverage,7,x,3.17
+2020,Walmart,Leverage,7,x,3.12
+2021,Walmart,Leverage,7,x,2.94
+2022,Walmart,Leverage,7,x,3.17
+2023,Walmart,Leverage,7,x,3.01
+2024,Walmart,Leverage,7,x,2.87
+2025,Walmart,Leverage,7,x,2.86
