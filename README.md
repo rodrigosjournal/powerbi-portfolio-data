@@ -18,6 +18,7 @@ This repo feeds the **Macro Monitor** and **Industry Monitor** reports. Company 
 `fact_industry.csv` has one row per quarter, industry and indicator:
 
 - `growth`: real value added of the industry, % change from the previous quarter, annualised (BEA).
+- `output_index`: level of output, first quarter of 2005 = 100, calculated by this project from the growth rates.
 - `indicator` and `direction`: whether GDP growth, the 10-year Treasury yield (quarter average) or the WTI oil price (quarter average) was higher or lower than in the previous quarter.
 
 The report compares the median growth in "Up" and "Down" quarters. The median is used so that the extreme quarters of 2020 do not decide the result. It shows what happened at the same time, not what caused it.

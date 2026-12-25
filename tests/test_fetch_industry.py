@@ -32,7 +32,7 @@ def test_writes_one_row_per_quarter_industry_and_indicator(monkeypatch, tmp_path
     monkeypatch.setattr(fi, "OUT", tmp_path / "fact_industry.csv")
     assert fi.main(TODAY) == 0
     df = pd.read_csv(fi.OUT)
-    assert list(df.columns) == ["date", "industry", "growth", "indicator", "direction"]
+    assert list(df.columns) == ["date", "industry", "growth", "output_index", "indicator", "direction"]
     assert df["industry"].nunique() == 14
     assert not df.duplicated(["date", "industry", "indicator"]).any()
     assert df["date"].min() == "2005-06-01" and df["date"].max() == "2026-09-01"
@@ -54,3 +54,9 @@ def test_direction_compares_quarter_averages_and_skips_unfinished_quarters():
     d = fi.directions(pd.concat([oil, others]))
     d = d[d["indicator"] == "Oil"]
     assert d["date"].tolist() == [pd.Timestamp("2026-06-01")] and d["direction"].tolist() == ["Up"]
+
+
+def test_output_index_turns_annualised_growth_into_a_level():
+    g = pd.DataFrame({"date": pd.date_range("2005-06-01", periods=4, freq="3MS"), "industry": "A", "growth": 10.0})
+    index = fi.add_output_index(g)["output_index"].tolist()
+    assert index[-1] == 110.0 and index == sorted(index)

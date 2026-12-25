@@ -46,6 +46,13 @@ def fetch_growth():
     return pd.concat(parts, ignore_index=True)
 
 
+def add_output_index(growth):
+    """Output level with the first quarter of 2005 = 100, built from the growth rates."""
+    growth = growth.sort_values(["industry", "date"])
+    quarterly = (1 + growth["growth"] / 100) ** 0.25  # from annualised to one quarter
+    return growth.assign(output_index=(quarterly.groupby(growth["industry"]).cumprod() * 100).round(1))
+
+
 def directions(macro):
     """Did each indicator go up or down compared with the previous quarter?"""
     macro = macro.assign(date=pd.to_datetime(macro["date"]))
@@ -84,7 +91,7 @@ def main(today=None):
         growth = fetch_growth()
         check(growth, pd.read_csv(OUT) if OUT.exists() else None, today)
         macro = pd.read_csv(ROOT / "data" / "macro" / "fact_macro.csv")
-        fact = growth.merge(directions(macro), on="date").sort_values(["indicator", "industry", "date"])
+        fact = add_output_index(growth).merge(directions(macro), on="date").sort_values(["indicator", "industry", "date"])
         if set(fact["indicator"]) != set(INDICATORS.values()):
             raise ValueError("An indicator is missing from the macro data")
         fact["date"] = fact["date"].dt.strftime("%Y-%m-%d")
