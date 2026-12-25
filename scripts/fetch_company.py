@@ -1,0 +1,116 @@
+"""Company Analyzer: annual results of five US retailers, from the SEC (10-K reports).
+
+Writes one flat file, data/company/fact_company.csv, with one row per year, company and
+metric. If the SEC fails or its data looks wrong, the old file is kept.
+"""
+import sys
+import time
+
+import pandas as pd
+
+from common import ROOT, http, redact, write_csv
+
+OUT = ROOT / "data" / "company" / "fact_company.csv"
+FIRST_YEAR = 2015
+COMPANIES = {"Walmart": 104169, "Costco": 909832, "Target": 27419, "Kroger": 56873, "Dollar General": 29534}
+
+# Companies can use different names for the same line, and change them over time.
+TAGS = {
+    "revenue": ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet"],
+    "operating_income": ["OperatingIncomeLoss"],
+    "net_income": ["NetIncomeLoss"],
+    "assets": ["Assets"],
+    "equity": ["StockholdersEquity"],
+    "operating_cash": ["NetCashProvidedByUsedInOperatingActivities",
+                       "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"],
+    "capex": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"],
+}
+
+# metric: (order, unit)
+METRICS = {"Revenue growth": (1, "%"), "Operating margin": (2, "%"), "Return on equity": (3, "%"),
+           "Free cash flow margin": (4, "%"), "Net margin": (5, "%"), "Asset turnover": (6, "x"),
+           "Leverage": (7, "x")}
+
+
+def fiscal_year(end):
+    """A year that ends in January 2026 is mostly 2025, so it is called 2025."""
+    return end.year if end.month >= 6 else end.year - 1
+
+
+def annual(facts, tags):
+    """Series per fiscal year from 10-K reports. The latest filing wins, so restatements are used."""
+    parts = []
+    for tag in tags:
+        rows = facts.get(tag, {}).get("units", {}).get("USD", [])
+        rows = [r for r in rows if r["form"] in ("10-K", "10-K/A")]
+        df = pd.DataFrame(rows, columns=["start", "end", "val", "filed"])
+        df["end"] = pd.to_datetime(df["end"])
+        if df["start"].notna().any():  # results cover a period: keep full years only
+            days = (df["end"] - pd.to_datetime(df["start"])).dt.days
+            df = df[days.between(350, 380)]
+        df = df.sort_values("filed").drop_duplicates("end", keep="last")
+        parts.append(df.set_index("end")["val"])
+    s = pd.concat(parts, axis=1).max(axis=1).dropna()  # total revenue is the largest revenue line
+    return s
+
+
+def company_table(facts):
+    revenue = annual(facts, TAGS["revenue"])
+    t = pd.DataFrame({k: annual(facts, v) for k, v in TAGS.items()}).reindex(revenue.index)
+    t.index = [fiscal_year(d) for d in t.index]
+    t = t[~t.index.duplicated(keep="last")].sort_index()
+    cash = t["operating_cash"] - t["capex"]
+    return pd.DataFrame({
+        "Revenue growth": (t["revenue"] / t["revenue"].shift() - 1) * 100,
+        "Operating margin": t["operating_income"] / t["revenue"] * 100,
+        "Return on equity": t["net_income"] / t["equity"] * 100,
+        "Free cash flow margin": cash / t["revenue"] * 100,
+        "Net margin": t["net_income"] / t["revenue"] * 100,
+        "Asset turnover": t["revenue"] / t["assets"],
+        "Leverage": t["assets"] / t["equity"]})
+
+
+def build(tables, today):
+    parts = [t.rename_axis("year").reset_index().melt("year", var_name="metric").assign(company=name)
+             for name, t in tables.items()]
+    df = pd.concat(parts).query("year >= @FIRST_YEAR")
+    # Only years that every company has reported, so the comparison is fair.
+    complete = df.dropna().groupby("year").size() == len(COMPANIES) * len(METRICS)
+    years = complete[complete].index
+    missing = set(range(FIRST_YEAR, max(years, default=0) + 1)) - set(years)
+    if missing or not len(years):
+        gaps = df[df["value"].isna()][["year", "company", "metric"]].values.tolist()
+        raise ValueError(f"Incomplete years {sorted(missing)}: {gaps[:8]}")
+    if max(years) < today.year - 2:
+        raise ValueError(f"Stale, last complete year is {max(years)}")
+    df = df[df["year"].isin(years)]
+    if not df[df["metric"].str.contains("margin|growth")]["value"].between(-40, 40).all():
+        raise ValueError("A margin or growth rate is outside -40% to 40%")
+    df["metric_order"] = df["metric"].map(lambda m: METRICS[m][0])
+    df["unit"] = df["metric"].map(lambda m: METRICS[m][1])
+    df["value"] = df["value"].round(2)
+    return df[["year", "company", "metric", "metric_order", "unit", "value"]].sort_values(
+        ["metric_order", "company", "year"])
+
+
+def main(today=None):
+    today = today or pd.Timestamp.now()
+    try:
+        tables = {}
+        for name, cik in COMPANIES.items():
+            r = http("GET", f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json").json()
+            tables[name] = company_table(r["facts"]["us-gaap"])
+            time.sleep(0.5)  # the SEC allows 10 requests per second
+        df = build(tables, today)
+        if OUT.exists() and df["year"].nunique() < pd.read_csv(OUT)["year"].nunique():
+            raise ValueError("Fewer years than before")
+        write_csv(df, OUT)
+        print(f"Company  OK  rows={len(df)} latest={df['year'].max()}")
+        return 0
+    except Exception as e:  # keep the old file
+        print(f"Company  FAILED  {type(e).__name__}: {redact(e)}")
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

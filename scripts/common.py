@@ -9,7 +9,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 START = pd.Timestamp("2000-01-01")
-HEADERS = {"User-Agent": "powerbi-portfolio-data/1.0 (+https://rodrigofloresayala.com)"}
+HEADERS = {"User-Agent": "powerbi-portfolio-data/1.0 (rodrigofloresayala.com; contact@rodrigofloresayala.com)"}
 SECRETS = ("BEA_API_KEY", "EIA_API_KEY")
 
 

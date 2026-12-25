@@ -1,7 +1,7 @@
 # Power BI portfolio data
 
 Public economic data, fetched monthly by Python on GitHub Actions and read by Power BI as CSV files.
-This repo feeds the **Macro Monitor** and **Industry Monitor** reports. Company Analyzer will follow.
+This repo feeds three reports: **Macro Monitor**, **Industry Monitor** and **Company Analyzer**.
 
 ## Files in `data/macro`
 
@@ -23,6 +23,15 @@ This repo feeds the **Macro Monitor** and **Industry Monitor** reports. Company 
 
 The report compares the median growth in "Up" and "Down" quarters. The median is used so that the extreme quarters of 2020 do not decide the result. It shows what happened at the same time, not what caused it.
 
+## File in `data/company`
+
+`fact_company.csv` has one row per year, company and metric, for Walmart, Costco, Target, Kroger and Dollar General. The numbers come from their annual reports (10-K) at the SEC.
+
+- Return on equity = net margin x asset turnover x leverage (DuPont). It uses assets and equity at the end of the year.
+- Free cash flow is operating cash flow minus capital spending.
+- A financial year that ends in January 2026 is called 2025. Costco's year ends around August.
+- Only years that all five companies have reported are included. If a company corrects an old number, the corrected number is used.
+
 ## Method
 
 - History starts in January 2000. Dates are the first day of the month.
@@ -38,6 +47,7 @@ The report compares the median growth in "Up" and "Down" quarters. The median is
 - U.S. Bureau of Economic Analysis, NIPA table 1.1.1 and GDP by industry, table 9
 - U.S. Bureau of Labor Statistics, CUUR0000SA0 and LNS14000000
 - U.S. Department of the Treasury, daily par yield curve rates
+- U.S. Securities and Exchange Commission (SEC), EDGAR company facts
 - U.S. Energy Information Administration, WTI Cushing spot price
 - Bank for International Settlements (BIS), effective exchange rates
 - European Central Bank (ECB) and Eurostat, HICP, deposit facility rate and EUR/USD
@@ -57,6 +67,7 @@ Set `BEA_API_KEY` and `EIA_API_KEY` as environment variables (both free), then:
 pip install -r requirements.txt
 python scripts/fetch_macro.py
 python scripts/fetch_industry.py
+python scripts/fetch_company.py
 ```
 
 Tests, no internet needed: `pip install pytest`, then `pytest`.
