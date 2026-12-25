@@ -1,57 +1,16 @@
 name: Refresh data
-
 on:
-  schedule:
-    - cron: "17 6 20 * *"   # 20th of each month, 06:17 UTC
-  workflow_dispatch:         # adds a "Run workflow" button
-
-permissions:
-  contents: write
-
-concurrency: refresh-macro
-
+  workflow_dispatch:
 jobs:
-  refresh:
+  look:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.13"
-          cache: pip
-      - run: pip install -r requirements.txt
-
-      - name: Fetch data
-        id: fetch
-        continue-on-error: true
-        env:
-          BEA_API_KEY: ${{ secrets.BEA_API_KEY }}
-          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
-        run: python scripts/fetch_macro.py
-
-      - name: Fetch industry data
-        id: industry
-        continue-on-error: true
-        env:
-          BEA_API_KEY: ${{ secrets.BEA_API_KEY }}
-        run: python scripts/fetch_industry.py
-
-      - name: Fetch company data
-        id: company
-        continue-on-error: true
-        run: python scripts/fetch_company.py
-
-      - name: Commit CSVs
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || git commit -m "Refresh data"
-          git push
-
-      - name: Mark the run as failed if a source failed
-        if: steps.fetch.outcome == 'failure' || steps.industry.outcome == 'failure' || steps.company.outcome == 'failure'
-        run: |
-          cat data/macro/refresh_log.csv
-          exit 1
+      - run: |
+          curl -s -H "User-Agent: powerbi-portfolio-data (rodrigofloresayala.com; contact@rodrigofloresayala.com)" https://data.sec.gov/api/xbrl/companyfacts/CIK0000027419.json > t.json
+          python3 -c "
+          import json
+          f=json.load(open('t.json'))['facts']['us-gaap']
+          for t,v in f.items():
+            for r in v['units'].get('USD',[]):
+              if r['form']=='10-K' and r.get('start') and r['end'][:4]=='2019' and r['end'][5:7]=='02' and 2.5e9<abs(r['val'])<3.3e9: print('TAG',t,r['start'],r['end'],r['val'],r['fy'])
+          "
