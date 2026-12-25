@@ -11,7 +11,7 @@ import pandas as pd
 from common import ROOT, http, redact, write_csv
 
 OUT = ROOT / "data" / "company" / "fact_company.csv"
-FIRST_YEAR = 2015
+FIRST_YEAR = 2016
 COMPANIES = {"Walmart": 104169, "Costco": 909832, "Target": 27419, "Kroger": 56873, "Dollar General": 29534}
 
 # Companies can use different names for the same line, and change them over time.
@@ -20,7 +20,7 @@ TAGS = {
     "operating_income": ["OperatingIncomeLoss"],
     "net_income": ["NetIncomeLoss"],
     "assets": ["Assets"],
-    "equity": ["StockholdersEquity"],
+    "equity": ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"],
     "operating_cash": ["NetCashProvidedByUsedInOperatingActivities",
                        "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"],
     "capex": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"],
@@ -50,8 +50,10 @@ def annual(facts, tags):
             df = df[days.between(350, 380)]
         df = df.sort_values("filed").drop_duplicates("end", keep="last")
         parts.append(df.set_index("end")["val"])
-    s = pd.concat(parts, axis=1).max(axis=1).dropna()  # total revenue is the largest revenue line
-    return s
+    table = pd.concat(parts, axis=1)
+    if tags is TAGS["revenue"]:
+        return table.max(axis=1).dropna()  # total revenue is the largest revenue line
+    return table.bfill(axis=1).iloc[:, 0].dropna()  # otherwise the first name that has a value
 
 
 def company_table(facts):
@@ -79,8 +81,8 @@ def build(tables, today):
     years = complete[complete].index
     missing = set(range(FIRST_YEAR, max(years, default=0) + 1)) - set(years)
     if missing or not len(years):
-        gaps = df[df["value"].isna()][["year", "company", "metric"]].values.tolist()
-        raise ValueError(f"Incomplete years {sorted(missing)}: {gaps[:8]}")
+        gaps = df[df["value"].isna()].groupby(["company", "metric"])["year"].agg(["min", "max"])
+        raise ValueError(f"Incomplete years {sorted(missing)}: {gaps.to_records().tolist()}")
     if max(years) < today.year - 2:
         raise ValueError(f"Stale, last complete year is {max(years)}")
     df = df[df["year"].isin(years)]

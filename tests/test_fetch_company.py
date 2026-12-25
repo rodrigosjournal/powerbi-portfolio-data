@@ -46,5 +46,5 @@ def test_only_years_that_all_companies_have():
     tables = {n: fc.company_table(facts()) for n in fc.COMPANIES}
     tables["Costco"] = fc.company_table(facts(last=2025))
     df = fc.build(tables, TODAY)
-    assert df["year"].min() == 2015 and df["year"].max() == 2024
-    assert len(df) == 10 * 5 * 7
+    assert df["year"].min() == 2016 and df["year"].max() == 2024
+    assert len(df) == 9 * 5 * 7
