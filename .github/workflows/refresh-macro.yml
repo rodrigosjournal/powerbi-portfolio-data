@@ -1,4 +1,4 @@
-name: Refresh macro data
+name: Refresh data
 
 on:
   schedule:
@@ -30,16 +30,23 @@ jobs:
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
         run: python scripts/fetch_macro.py
 
+      - name: Fetch industry data
+        id: industry
+        continue-on-error: true
+        env:
+          BEA_API_KEY: ${{ secrets.BEA_API_KEY }}
+        run: python scripts/fetch_industry.py
+
       - name: Commit CSVs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/macro
-          git diff --cached --quiet || git commit -m "Refresh macro data"
+          git add data
+          git diff --cached --quiet || git commit -m "Refresh data"
           git push
 
       - name: Mark the run as failed if a source failed
-        if: steps.fetch.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.industry.outcome == 'failure'
         run: |
           cat data/macro/refresh_log.csv
           exit 1

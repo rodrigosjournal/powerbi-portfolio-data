@@ -1,7 +1,7 @@
 # Power BI portfolio data
 
 Public economic data, fetched monthly by Python on GitHub Actions and read by Power BI as CSV files.
-This repo feeds the **Macro Monitor** report. Industry Monitor and Company Analyzer will follow.
+This repo feeds the **Macro Monitor** and **Industry Monitor** reports. Company Analyzer will follow.
 
 ## Files in `data/macro`
 
@@ -12,6 +12,15 @@ This repo feeds the **Macro Monitor** report. Industry Monitor and Company Analy
 | `dim_series.csv` | series |
 | `recessions.csv` | US recession |
 | `refresh_log.csv` | source, for the last run |
+
+## File in `data/industry`
+
+`fact_industry.csv` has one row per quarter, industry and indicator:
+
+- `growth`: real value added of the industry, % change from the previous quarter, annualised (BEA).
+- `indicator` and `direction`: whether GDP growth, the 10-year Treasury yield (quarter average) or the WTI oil price (quarter average) was higher or lower than in the previous quarter.
+
+The report compares the median growth in "Up" and "Down" quarters. The median is used so that the extreme quarters of 2020 do not decide the result. It shows what happened at the same time, not what caused it.
 
 ## Method
 
@@ -25,7 +34,7 @@ This repo feeds the **Macro Monitor** report. Industry Monitor and Company Analy
 
 ## Sources
 
-- U.S. Bureau of Economic Analysis, NIPA table 1.1.1
+- U.S. Bureau of Economic Analysis, NIPA table 1.1.1 and GDP by industry, table 9
 - U.S. Bureau of Labor Statistics, CUUR0000SA0 and LNS14000000
 - U.S. Department of the Treasury, daily par yield curve rates
 - U.S. Energy Information Administration, WTI Cushing spot price
@@ -46,6 +55,7 @@ Set `BEA_API_KEY` and `EIA_API_KEY` as environment variables (both free), then:
 ```
 pip install -r requirements.txt
 python scripts/fetch_macro.py
+python scripts/fetch_industry.py
 ```
 
 Tests, no internet needed: `pip install pytest`, then `pytest`.
