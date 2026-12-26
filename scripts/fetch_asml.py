@@ -19,7 +19,7 @@ from fetch_company import TAGS, fiscal_year
 
 OUT = ROOT / "data" / "asml"
 ASML = 937966
-FIRST_YEAR = 2016
+FIRST_YEAR = 2015  # one year before the first ratio, because ratios use average balances
 FIRST_QUARTER = pd.Timestamp("2018-03-31")
 
 COMPANIES = {  # name: (cik, role)
@@ -108,6 +108,17 @@ def fetch_annual():
         r = http("GET", f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json").json()
         if name == "TSMC":
             add_new_filings(cik, r["facts"]["ifrs-full"])
+        if role != "Customer":  # TEMP
+            for tag, f in r["facts"]["us-gaap"].items():
+                if ("InterestExpense" in tag or "InterestAndDebt" in tag or tag.startswith("IncomeTaxExpenseBenefit") or "Nonoperating" in tag or "NonOperating" in tag or "EquityMethodInvestments" in tag):
+                    for u in f["units"]:
+                        try:
+                            v = yearly(r["facts"]["us-gaap"], [tag], u)
+                            v = v[v.index >= 2015]
+                            if len(v) > 2:
+                                print("   TAG", name, tag, u, {int(k): round(x) for k, x in v.items()})
+                        except Exception:
+                            pass
         parts.append(company_rows(name, role, r["facts"]))
         time.sleep(0.5)
     return pd.concat(parts, ignore_index=True).round(1)
