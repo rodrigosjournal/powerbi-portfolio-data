@@ -34,7 +34,7 @@ FULL = {"revenue": TAGS["revenue"], "ebit": TAGS["operating_income"], "pretax_in
 CAPEX = {"capex": TAGS["capex"] + ["PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"]}
 
 # Row name in the press release: column in the file.
-ROWS = {"total net sales": "net_sales", "installed base management sales": "installed_base_sales",
+ROWS = {"total net sales": "net_sales", "net sales": "net_sales", "installed base management sales": "installed_base_sales",
         "net bookings": "net_bookings", "backlog": "backlog", "gross profit": "gross_profit",
         "net income": "net_income"}
 
@@ -53,7 +53,7 @@ def yearly(facts, tags, currency):
             df = df[(df["end"] - pd.to_datetime(df["start"])).dt.days.between(350, 380)]
         df = df.sort_values("filed").drop_duplicates("end", keep="last")
         parts.append(df.set_index("end")["val"].astype(float))
-    t = pd.concat(parts, axis=1)
+    t = pd.concat(parts, axis=1, sort=True)
     s = (t.max(axis=1) if tags is TAGS["revenue"] else t.bfill(axis=1).iloc[:, 0]).dropna().sort_index()
     s.index = [fiscal_year(d) for d in s.index]
     return s[~s.index.duplicated(keep="last")] / 1e6
@@ -79,6 +79,13 @@ def fetch_annual():
     for name, (cik, role) in COMPANIES.items():
         r = http("GET", f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json").json()
         parts.append(company_rows(name, role, r["facts"]))
+        if name == "TSMC":  # TEMP
+            for ns, f in r["facts"].items():
+                for tag, v in f.items():
+                    for u, rows in v["units"].items():
+                        last = max(x["end"] for x in rows)
+                        if "PropertyPlantAndEquipment" in tag and "Purchase" in tag or tag in ("Revenue", "Assets"):
+                            print("   TSMC", ns, tag, u, last, rows[-1])
         time.sleep(0.5)
     return pd.concat(parts, ignore_index=True).round(1)
 
@@ -125,11 +132,11 @@ def read_release(page):
 
 
 def euv_bookings(page):
-    """(quarter, EUR millions of EUV orders) from the text; older releases do not give the amount."""
+    """EUV orders of the newest quarter, EUR millions, from the text. Older releases do not give them."""
     text = " ".join(html.fromstring(page).text_content().split()).replace("EU V", "EUV")
-    m = re.search(r"net bookings (?:in|of|for)?[^.]{0,20}?Q([1-4])[^€]{0,30}€ ?[\d.]+ billion,?2? ?,? ?of which "
-                  r"€ ?([\d.]+) billion (?:is|was|are|were)?[^.]{0,12}EUV", text, re.I)
-    return (int(m[1]), float(m[2]) * 1000) if m else None
+    m = re.search(r"net bookings[^€]{0,40}€ ?[\d.,]+ [bm]illion[ ,\d]{0,4} ?of which "
+                  r"€ ?([\d.,]+) (b|m)illion[^.€]{0,20}EUV", text, re.I)
+    return float(m[1].replace(",", "")) * (1000 if m[2].lower() == "b" else 1) if m else None
 
 
 def release_pages(since):
@@ -141,7 +148,7 @@ def release_pages(since):
             lists.append(http("GET", f"https://data.sec.gov/submissions/{f['name']}").json())
     df = pd.concat([pd.DataFrame(x)[["form", "filingDate", "accessionNumber"]] for x in lists])
     d = pd.to_datetime(df["filingDate"])
-    df = df[(df["form"] == "6-K") & (d > since) & d.dt.month.isin([1, 4, 7, 10]) & d.dt.day.between(10, 28)]
+    df = df[(df["form"] == "6-K") & (d > since) & d.dt.month.isin([1, 4, 7, 10]) & (d.dt.day >= 10)]
     for date, acc in sorted(zip(df["filingDate"], df["accessionNumber"])):
         base = f"https://www.sec.gov/Archives/edgar/data/{ASML}/{acc.replace('-', '')}"
         files = http("GET", f"{base}/index.json").json()["directory"]["item"]
@@ -160,7 +167,9 @@ def release_pages(since):
 
 def fetch_quarters(old):
     """Old quarters are kept; only new releases are read."""
-    since = old["quarter_end"].max() if len(old) else FIRST_QUARTER
+    complete = len(old) and old["quarter_end"].min() == FIRST_QUARTER
+    old = old if complete else pd.DataFrame()
+    since = old["quarter_end"].max() if complete else FIRST_QUARTER
     data = {}
     for date, name, page in release_pages(since):
         release = read_release(page)
@@ -175,10 +184,13 @@ def fetch_quarters(old):
             data.setdefault(end, {}).update(values)
         euv = euv_bookings(page)
         latest = max((h for h in release if h[0] == "Q"), key=lambda h: (h[-4:], h[1]), default=None)
-        if euv and latest and int(latest[1]) == euv[0]:
-            end = pd.Timestamp(int(latest[-4:]), euv[0] * 3, 1) + pd.offsets.MonthEnd(0)
-            data[end]["euv_bookings"] = euv[1]
+        if euv and latest:
+            end = pd.Timestamp(int(latest[-4:]), int(latest[1]) * 3, 1) + pd.offsets.MonthEnd(0)
+            data[end]["euv_bookings"] = euv
         print(f"ASML release {date} {name}: {sorted(release)} EUV={euv}")
+        if not euv:  # TEMP
+            tx = " ".join(html.fromstring(page).text_content().split())
+            print("   TEXT", [tx[max(0, m.start() - 60):m.start() + 170] for m in re.finditer("bookings", tx)][:3])
     columns = ["net_sales", "installed_base_sales", "system_sales", "net_bookings", "euv_bookings", "backlog",
                "gross_profit", "net_income"]
     new = pd.DataFrame.from_dict(data, orient="index").reindex(columns=columns)
@@ -192,6 +204,8 @@ def check_quarters(t, annual, today):
     ends = pd.date_range(t["quarter_end"].min(), t["quarter_end"].max(), freq="QE")
     if list(ends) != list(t["quarter_end"]):
         raise ValueError(f"Quarters missing: {[str(d.date()) for d in ends.difference(t['quarter_end'])]}")
+    if ends[0] != FIRST_QUARTER:
+        raise ValueError(f"History starts late, at {ends[0].date()}")
     if (today - ends[-1]).days > 125:
         raise ValueError(f"Stale, last quarter is {ends[-1].date()}")
     if t[["net_sales", "installed_base_sales", "gross_profit", "net_income"]].isna().any().any():

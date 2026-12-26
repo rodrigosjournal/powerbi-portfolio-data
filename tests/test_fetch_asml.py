@@ -24,7 +24,8 @@ def test_summary_table():
 
 
 def test_euv_orders_from_the_text():
-    assert fa.euv_bookings("<p>" + PAGE.split("<p>")[1]) == (4, 7400)
+    assert fa.euv_bookings("<p>" + PAGE.split("<p>")[1]) == 7400
+    assert fa.euv_bookings("<p>Q1 net bookings of €3.6 billion of which €656 million is EUV</p>") == 656
 
 
 def test_missing_quarter_is_refused():
