@@ -1,0 +1,307 @@
+date,bank,metric,metric_order,unit,value
+2021-12-01,ABN AMRO,CET1 ratio,1,%,16.3189
+2022-06-01,ABN AMRO,CET1 ratio,1,%,15.4943
+2022-12-01,ABN AMRO,CET1 ratio,1,%,15.1696
+2023-06-01,ABN AMRO,CET1 ratio,1,%,14.9093
+2023-12-01,ABN AMRO,CET1 ratio,1,%,14.2691
+2024-06-01,ABN AMRO,CET1 ratio,1,%,13.8067
+2024-12-01,ABN AMRO,CET1 ratio,1,%,14.4506
+2025-06-01,ABN AMRO,CET1 ratio,1,%,14.5371
+2021-12-01,BNG Bank,CET1 ratio,1,%,31.9735
+2022-06-01,BNG Bank,CET1 ratio,1,%,36.7833
+2022-12-01,BNG Bank,CET1 ratio,1,%,34.7686
+2023-06-01,BNG Bank,CET1 ratio,1,%,38.5278
+2023-12-01,BNG Bank,CET1 ratio,1,%,42.835
+2024-06-01,BNG Bank,CET1 ratio,1,%,40.0637
+2024-12-01,BNG Bank,CET1 ratio,1,%,40.2153
+2025-06-01,BNG Bank,CET1 ratio,1,%,40.0529
+2021-12-01,ING,CET1 ratio,1,%,15.8944
+2022-06-01,ING,CET1 ratio,1,%,14.7111
+2022-12-01,ING,CET1 ratio,1,%,14.4669
+2023-06-01,ING,CET1 ratio,1,%,14.9029
+2023-12-01,ING,CET1 ratio,1,%,14.6806
+2024-06-01,ING,CET1 ratio,1,%,13.9665
+2024-12-01,ING,CET1 ratio,1,%,13.5628
+2025-06-01,ING,CET1 ratio,1,%,13.2619
+2021-12-01,NWB Bank,CET1 ratio,1,%,37.9705
+2022-06-01,NWB Bank,CET1 ratio,1,%,35.9704
+2022-12-01,NWB Bank,CET1 ratio,1,%,38.2855
+2023-06-01,NWB Bank,CET1 ratio,1,%,37.9197
+2023-12-01,NWB Bank,CET1 ratio,1,%,41.0894
+2024-06-01,NWB Bank,CET1 ratio,1,%,38.2814
+2024-12-01,NWB Bank,CET1 ratio,1,%,35.6507
+2025-06-01,NWB Bank,CET1 ratio,1,%,35.2562
+2024-06-01,RBS Holdings,CET1 ratio,1,%,20.0408
+2024-12-01,RBS Holdings,CET1 ratio,1,%,19.0659
+2025-06-01,RBS Holdings,CET1 ratio,1,%,25.1105
+2021-12-01,Rabobank,CET1 ratio,1,%,17.3921
+2022-06-01,Rabobank,CET1 ratio,1,%,15.0568
+2022-12-01,Rabobank,CET1 ratio,1,%,15.9633
+2023-06-01,Rabobank,CET1 ratio,1,%,16.6846
+2023-12-01,Rabobank,CET1 ratio,1,%,17.145
+2024-06-01,Rabobank,CET1 ratio,1,%,16.3275
+2024-12-01,Rabobank,CET1 ratio,1,%,16.8917
+2025-06-01,Rabobank,CET1 ratio,1,%,19.8758
+2021-12-01,de Volksbank (ASN),CET1 ratio,1,%,22.7381
+2022-06-01,de Volksbank (ASN),CET1 ratio,1,%,20.7858
+2022-12-01,de Volksbank (ASN),CET1 ratio,1,%,20.2598
+2023-06-01,de Volksbank (ASN),CET1 ratio,1,%,20.359
+2023-12-01,de Volksbank (ASN),CET1 ratio,1,%,20.1502
+2024-06-01,de Volksbank (ASN),CET1 ratio,1,%,19.7088
+2024-12-01,de Volksbank (ASN),CET1 ratio,1,%,20.1772
+2025-06-01,de Volksbank (ASN),CET1 ratio,1,%,19.996
+2021-12-01,ABN AMRO,Return on equity,2,%,5.6078
+2022-06-01,ABN AMRO,Return on equity,2,%,7.3895
+2022-12-01,ABN AMRO,Return on equity,2,%,8.1852
+2023-06-01,ABN AMRO,Return on equity,2,%,10.8041
+2023-12-01,ABN AMRO,Return on equity,2,%,11.1578
+2024-06-01,ABN AMRO,Return on equity,2,%,10.4802
+2024-12-01,ABN AMRO,Return on equity,2,%,9.2023
+2025-06-01,ABN AMRO,Return on equity,2,%,8.4119
+2021-12-01,BNG Bank,Return on equity,2,%,4.6638
+2022-06-01,BNG Bank,Return on equity,2,%,5.6259
+2022-12-01,BNG Bank,Return on equity,2,%,6.4993
+2023-06-01,BNG Bank,Return on equity,2,%,5.1128
+2023-12-01,BNG Bank,Return on equity,2,%,5.3897
+2024-06-01,BNG Bank,Return on equity,2,%,5.7576
+2024-12-01,BNG Bank,Return on equity,2,%,6.1623
+2025-06-01,BNG Bank,Return on equity,2,%,5.8375
+2021-12-01,ING,Return on equity,2,%,8.9745
+2022-06-01,ING,Return on equity,2,%,7.8179
+2022-12-01,ING,Return on equity,2,%,7.4912
+2023-06-01,ING,Return on equity,2,%,11.5347
+2023-12-01,ING,Return on equity,2,%,14.4134
+2024-06-01,ING,Return on equity,2,%,14.0329
+2024-12-01,ING,Return on equity,2,%,12.9599
+2025-06-01,ING,Return on equity,2,%,12.8221
+2024-12-01,RBS Holdings,Return on equity,2,%,7.7478
+2025-06-01,RBS Holdings,Return on equity,2,%,7.446
+2021-12-01,Rabobank,Return on equity,2,%,8.5059
+2022-06-01,Rabobank,Return on equity,2,%,6.7568
+2022-12-01,Rabobank,Return on equity,2,%,6.0096
+2023-06-01,Rabobank,Return on equity,2,%,7.7353
+2023-12-01,Rabobank,Return on equity,2,%,8.8181
+2024-06-01,Rabobank,Return on equity,2,%,9.0632
+2024-12-01,Rabobank,Return on equity,2,%,9.6598
+2025-06-01,Rabobank,Return on equity,2,%,9.2014
+2021-12-01,de Volksbank (ASN),Return on equity,2,%,4.6478
+2022-06-01,de Volksbank (ASN),Return on equity,2,%,4.4373
+2022-12-01,de Volksbank (ASN),Return on equity,2,%,5.1545
+2023-06-01,de Volksbank (ASN),Return on equity,2,%,8.9178
+2023-12-01,de Volksbank (ASN),Return on equity,2,%,10.528
+2024-06-01,de Volksbank (ASN),Return on equity,2,%,9.9947
+2024-12-01,de Volksbank (ASN),Return on equity,2,%,3.5565
+2025-06-01,de Volksbank (ASN),Return on equity,2,%,1.2052
+2021-12-01,ABN AMRO,Cost-to-income,3,%,74.5366
+2022-06-01,ABN AMRO,Cost-to-income,3,%,68.7023
+2022-12-01,ABN AMRO,Cost-to-income,3,%,67.9855
+2023-06-01,ABN AMRO,Cost-to-income,3,%,60.9357
+2023-12-01,ABN AMRO,Cost-to-income,3,%,59.3847
+2024-06-01,ABN AMRO,Cost-to-income,3,%,58.5471
+2024-12-01,ABN AMRO,Cost-to-income,3,%,59.7125
+2025-06-01,ABN AMRO,Cost-to-income,3,%,62.0899
+2021-12-01,BNG Bank,Cost-to-income,3,%,30.756
+2022-06-01,BNG Bank,Cost-to-income,3,%,34.052
+2022-12-01,BNG Bank,Cost-to-income,3,%,27.1792
+2023-06-01,BNG Bank,Cost-to-income,3,%,31.1822
+2023-12-01,BNG Bank,Cost-to-income,3,%,34.8753
+2024-06-01,BNG Bank,Cost-to-income,3,%,32.4311
+2024-12-01,BNG Bank,Cost-to-income,3,%,33.1934
+2025-06-01,BNG Bank,Cost-to-income,3,%,34.9358
+2021-12-01,ING,Cost-to-income,3,%,57.65
+2022-06-01,ING,Cost-to-income,3,%,57.5828
+2022-12-01,ING,Cost-to-income,3,%,58.0232
+2023-06-01,ING,Cost-to-income,3,%,53.2724
+2023-12-01,ING,Cost-to-income,3,%,50.1878
+2024-06-01,ING,Cost-to-income,3,%,50.8983
+2024-12-01,ING,Cost-to-income,3,%,52.8763
+2025-06-01,ING,Cost-to-income,3,%,54.2462
+2024-12-01,RBS Holdings,Cost-to-income,3,%,60.2695
+2025-06-01,RBS Holdings,Cost-to-income,3,%,62.0264
+2021-12-01,Rabobank,Cost-to-income,3,%,60.6586
+2022-06-01,Rabobank,Cost-to-income,3,%,62.7758
+2022-12-01,Rabobank,Cost-to-income,3,%,63.1923
+2023-06-01,Rabobank,Cost-to-income,3,%,57.6336
+2023-12-01,Rabobank,Cost-to-income,3,%,56.9061
+2024-06-01,Rabobank,Cost-to-income,3,%,56.0367
+2024-12-01,Rabobank,Cost-to-income,3,%,54.6519
+2025-06-01,Rabobank,Cost-to-income,3,%,55.2903
+2021-12-01,de Volksbank (ASN),Cost-to-income,3,%,79.4035
+2022-06-01,de Volksbank (ASN),Cost-to-income,3,%,76.9093
+2022-12-01,de Volksbank (ASN),Cost-to-income,3,%,69.4581
+2023-06-01,de Volksbank (ASN),Cost-to-income,3,%,57.9208
+2023-12-01,de Volksbank (ASN),Cost-to-income,3,%,56.2456
+2024-06-01,de Volksbank (ASN),Cost-to-income,3,%,58.4341
+2024-12-01,de Volksbank (ASN),Cost-to-income,3,%,58.2207
+2025-06-01,de Volksbank (ASN),Cost-to-income,3,%,63.9138
+2021-12-01,ABN AMRO,Bad loans,4,%,2.388
+2022-06-01,ABN AMRO,Bad loans,4,%,1.9773
+2022-12-01,ABN AMRO,Bad loans,4,%,1.8498
+2023-06-01,ABN AMRO,Bad loans,4,%,1.634
+2023-12-01,ABN AMRO,Bad loans,4,%,1.6825
+2024-06-01,ABN AMRO,Bad loans,4,%,1.6231
+2024-12-01,ABN AMRO,Bad loans,4,%,1.8314
+2025-06-01,ABN AMRO,Bad loans,4,%,1.7528
+2021-12-01,BNG Bank,Bad loans,4,%,0.5325
+2022-06-01,BNG Bank,Bad loans,4,%,0.6327
+2022-12-01,BNG Bank,Bad loans,4,%,0.9003
+2023-06-01,BNG Bank,Bad loans,4,%,0.7443
+2023-12-01,BNG Bank,Bad loans,4,%,0.6238
+2024-06-01,BNG Bank,Bad loans,4,%,0.5972
+2024-12-01,BNG Bank,Bad loans,4,%,0.4649
+2025-06-01,BNG Bank,Bad loans,4,%,0.3061
+2021-12-01,ING,Bad loans,4,%,1.7421
+2022-06-01,ING,Bad loans,4,%,1.6701
+2022-12-01,ING,Bad loans,4,%,1.6351
+2023-06-01,ING,Bad loans,4,%,1.5623
+2023-12-01,ING,Bad loans,4,%,1.6661
+2024-06-01,ING,Bad loans,4,%,1.7445
+2024-12-01,ING,Bad loans,4,%,1.8076
+2025-06-01,ING,Bad loans,4,%,1.6171
+2024-06-01,RBS Holdings,Bad loans,4,%,0.0
+2024-12-01,RBS Holdings,Bad loans,4,%,1.7925
+2025-06-01,RBS Holdings,Bad loans,4,%,0.4379
+2021-12-01,Rabobank,Bad loans,4,%,1.9923
+2022-06-01,Rabobank,Bad loans,4,%,1.7182
+2022-12-01,Rabobank,Bad loans,4,%,1.8594
+2023-06-01,Rabobank,Bad loans,4,%,1.9866
+2023-12-01,Rabobank,Bad loans,4,%,1.8783
+2024-06-01,Rabobank,Bad loans,4,%,1.9284
+2024-12-01,Rabobank,Bad loans,4,%,2.0041
+2025-06-01,Rabobank,Bad loans,4,%,1.8113
+2021-12-01,de Volksbank (ASN),Bad loans,4,%,1.0922
+2022-06-01,de Volksbank (ASN),Bad loans,4,%,0.8906
+2022-12-01,de Volksbank (ASN),Bad loans,4,%,0.938
+2023-06-01,de Volksbank (ASN),Bad loans,4,%,0.9985
+2023-12-01,de Volksbank (ASN),Bad loans,4,%,0.9685
+2024-06-01,de Volksbank (ASN),Bad loans,4,%,0.9302
+2024-12-01,de Volksbank (ASN),Bad loans,4,%,0.8931
+2025-06-01,de Volksbank (ASN),Bad loans,4,%,0.8697
+2021-12-01,ABN AMRO,Total assets,5,EUR bn,399.4538
+2022-06-01,ABN AMRO,Total assets,5,EUR bn,421.8855
+2022-12-01,ABN AMRO,Total assets,5,EUR bn,379.9623
+2023-06-01,ABN AMRO,Total assets,5,EUR bn,403.767
+2023-12-01,ABN AMRO,Total assets,5,EUR bn,378.2951
+2024-06-01,ABN AMRO,Total assets,5,EUR bn,393.8156
+2024-12-01,ABN AMRO,Total assets,5,EUR bn,385.4503
+2025-06-01,ABN AMRO,Total assets,5,EUR bn,414.2951
+2021-12-01,BNG Bank,Total assets,5,EUR bn,149.0565
+2022-06-01,BNG Bank,Total assets,5,EUR bn,138.267
+2022-12-01,BNG Bank,Total assets,5,EUR bn,112.074
+2023-06-01,BNG Bank,Total assets,5,EUR bn,128.3177
+2023-12-01,BNG Bank,Total assets,5,EUR bn,115.5406
+2024-06-01,BNG Bank,Total assets,5,EUR bn,125.5592
+2024-12-01,BNG Bank,Total assets,5,EUR bn,127.9414
+2025-06-01,BNG Bank,Total assets,5,EUR bn,132.224
+2021-12-01,ING,Total assets,5,EUR bn,951.2897
+2022-06-01,ING,Total assets,5,EUR bn,1020.0641
+2022-12-01,ING,Total assets,5,EUR bn,967.8174
+2023-06-01,ING,Total assets,5,EUR bn,1029.1809
+2023-12-01,ING,Total assets,5,EUR bn,975.5831
+2024-06-01,ING,Total assets,5,EUR bn,1041.3711
+2024-12-01,ING,Total assets,5,EUR bn,1020.5451
+2025-06-01,ING,Total assets,5,EUR bn,1086.7598
+2024-06-01,RBS Holdings,Total assets,5,EUR bn,32.1607
+2024-12-01,RBS Holdings,Total assets,5,EUR bn,30.2669
+2025-06-01,RBS Holdings,Total assets,5,EUR bn,40.6772
+2021-12-01,Rabobank,Total assets,5,EUR bn,639.575
+2022-06-01,Rabobank,Total assets,5,EUR bn,666.8445
+2022-12-01,Rabobank,Total assets,5,EUR bn,628.513
+2023-06-01,Rabobank,Total assets,5,EUR bn,630.203
+2023-12-01,Rabobank,Total assets,5,EUR bn,613.7957
+2024-06-01,Rabobank,Total assets,5,EUR bn,621.6414
+2024-12-01,Rabobank,Total assets,5,EUR bn,629.2525
+2025-06-01,Rabobank,Total assets,5,EUR bn,635.8652
+2021-12-01,de Volksbank (ASN),Total assets,5,EUR bn,72.0806
+2022-06-01,de Volksbank (ASN),Total assets,5,EUR bn,74.8581
+2022-12-01,de Volksbank (ASN),Total assets,5,EUR bn,73.1553
+2023-06-01,de Volksbank (ASN),Total assets,5,EUR bn,73.0279
+2023-12-01,de Volksbank (ASN),Total assets,5,EUR bn,71.0596
+2024-06-01,de Volksbank (ASN),Total assets,5,EUR bn,72.5196
+2024-12-01,de Volksbank (ASN),Total assets,5,EUR bn,73.6911
+2025-06-01,de Volksbank (ASN),Total assets,5,EUR bn,75.6849
+2021-12-01,ABN AMRO,Net interest margin,6,%,1.2489
+2022-06-01,ABN AMRO,Net interest margin,6,%,1.2496
+2022-12-01,ABN AMRO,Net interest margin,6,%,1.397
+2023-06-01,ABN AMRO,Net interest margin,6,%,1.6459
+2023-12-01,ABN AMRO,Net interest margin,6,%,1.5486
+2024-06-01,ABN AMRO,Net interest margin,6,%,1.5825
+2024-12-01,ABN AMRO,Net interest margin,6,%,1.5926
+2025-06-01,ABN AMRO,Net interest margin,6,%,1.447
+2021-12-01,BNG Bank,Net interest margin,6,%,0.2275
+2022-06-01,BNG Bank,Net interest margin,6,%,0.3036
+2022-12-01,BNG Bank,Net interest margin,6,%,0.4184
+2023-06-01,BNG Bank,Net interest margin,6,%,0.4454
+2023-12-01,BNG Bank,Net interest margin,6,%,0.4838
+2024-06-01,BNG Bank,Net interest margin,6,%,0.4229
+2024-12-01,BNG Bank,Net interest margin,6,%,0.4328
+2025-06-01,BNG Bank,Net interest margin,6,%,0.374
+2021-12-01,ING,Net interest margin,6,%,1.3435
+2022-06-01,ING,Net interest margin,6,%,1.3891
+2022-12-01,ING,Net interest margin,6,%,1.3559
+2023-06-01,ING,Net interest margin,6,%,1.6019
+2023-12-01,ING,Net interest margin,6,%,1.5012
+2024-06-01,ING,Net interest margin,6,%,1.4931
+2024-12-01,ING,Net interest margin,6,%,1.4117
+2025-06-01,ING,Net interest margin,6,%,1.3488
+2024-12-01,RBS Holdings,Net interest margin,6,%,0.3305
+2025-06-01,RBS Holdings,Net interest margin,6,%,0.213
+2021-12-01,Rabobank,Net interest margin,6,%,1.3169
+2022-06-01,Rabobank,Net interest margin,6,%,1.3408
+2022-12-01,Rabobank,Net interest margin,6,%,1.4724
+2023-06-01,Rabobank,Net interest margin,6,%,1.8316
+2023-12-01,Rabobank,Net interest margin,6,%,1.8994
+2024-06-01,Rabobank,Net interest margin,6,%,1.9799
+2024-12-01,Rabobank,Net interest margin,6,%,1.9577
+2025-06-01,Rabobank,Net interest margin,6,%,1.8545
+2021-12-01,de Volksbank (ASN),Net interest margin,6,%,1.1128
+2022-06-01,de Volksbank (ASN),Net interest margin,6,%,1.0119
+2022-12-01,de Volksbank (ASN),Net interest margin,6,%,1.3141
+2023-06-01,de Volksbank (ASN),Net interest margin,6,%,1.8135
+2023-12-01,de Volksbank (ASN),Net interest margin,6,%,1.7591
+2024-06-01,de Volksbank (ASN),Net interest margin,6,%,1.5688
+2024-12-01,de Volksbank (ASN),Net interest margin,6,%,1.5401
+2025-06-01,de Volksbank (ASN),Net interest margin,6,%,1.364
+2021-12-01,ABN AMRO,Net interest income,7,EUR bn,2.533
+2022-06-01,ABN AMRO,Net interest income,7,EUR bn,2.5658
+2022-12-01,ABN AMRO,Net interest income,7,EUR bn,2.8004
+2023-06-01,ABN AMRO,Net interest income,7,EUR bn,3.2249
+2023-12-01,ABN AMRO,Net interest income,7,EUR bn,3.0277
+2024-06-01,ABN AMRO,Net interest income,7,EUR bn,3.0547
+2024-12-01,ABN AMRO,Net interest income,7,EUR bn,3.1026
+2025-06-01,ABN AMRO,Net interest income,7,EUR bn,2.893
+2021-12-01,BNG Bank,Net interest income,7,EUR bn,0.1757
+2022-06-01,BNG Bank,Net interest income,7,EUR bn,0.2181
+2022-12-01,BNG Bank,Net interest income,7,EUR bn,0.2618
+2023-06-01,BNG Bank,Net interest income,7,EUR bn,0.2677
+2023-12-01,BNG Bank,Net interest income,7,EUR bn,0.295
+2024-06-01,BNG Bank,Net interest income,7,EUR bn,0.2549
+2024-12-01,BNG Bank,Net interest income,7,EUR bn,0.2743
+2025-06-01,BNG Bank,Net interest income,7,EUR bn,0.2432
+2021-12-01,ING,Net interest income,7,EUR bn,6.4809
+2022-06-01,ING,Net interest income,7,EUR bn,6.8461
+2022-12-01,ING,Net interest income,7,EUR bn,6.7384
+2023-06-01,ING,Net interest income,7,EUR bn,7.9977
+2023-12-01,ING,Net interest income,7,EUR bn,7.5236
+2024-06-01,ING,Net interest income,7,EUR bn,7.5288
+2024-12-01,ING,Net interest income,7,EUR bn,7.2768
+2025-06-01,ING,Net interest income,7,EUR bn,7.1059
+2024-06-01,RBS Holdings,Net interest income,7,EUR bn,0.0654
+2024-12-01,RBS Holdings,Net interest income,7,EUR bn,0.0516
+2025-06-01,RBS Holdings,Net interest income,7,EUR bn,0.0378
+2021-12-01,Rabobank,Net interest income,7,EUR bn,4.249
+2022-06-01,Rabobank,Net interest income,7,EUR bn,4.3791
+2022-12-01,Rabobank,Net interest income,7,EUR bn,4.7681
+2023-06-01,Rabobank,Net interest income,7,EUR bn,5.7637
+2023-12-01,Rabobank,Net interest income,7,EUR bn,5.907
+2024-06-01,Rabobank,Net interest income,7,EUR bn,6.1151
+2024-12-01,Rabobank,Net interest income,7,EUR bn,6.1222
+2025-06-01,Rabobank,Net interest income,7,EUR bn,5.8653
+2021-12-01,de Volksbank (ASN),Net interest income,7,EUR bn,0.3966
+2022-06-01,de Volksbank (ASN),Net interest income,7,EUR bn,0.3717
+2022-12-01,de Volksbank (ASN),Net interest income,7,EUR bn,0.4863
+2023-06-01,de Volksbank (ASN),Net interest income,7,EUR bn,0.6627
+2023-12-01,de Volksbank (ASN),Net interest income,7,EUR bn,0.6337
+2024-06-01,de Volksbank (ASN),Net interest income,7,EUR bn,0.5631
+2024-12-01,de Volksbank (ASN),Net interest income,7,EUR bn,0.5629
+2025-06-01,de Volksbank (ASN),Net interest income,7,EUR bn,0.5094
