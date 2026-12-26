@@ -32,3 +32,13 @@ def test_missing_quarter_is_refused():
     t = pd.DataFrame({"quarter_end": pd.to_datetime(["2025-03-31", "2025-09-30"])})
     with pytest.raises(ValueError, match="2025-06-30"):
         fa.check_quarters(t, pd.DataFrame(), pd.Timestamp("2025-11-01"))
+
+
+def test_capital_spending_from_a_filing():
+    xml = b"""<x xmlns="http://www.xbrl.org/2003/instance" xmlns:i="urn:i" xmlns:d="urn:d">
+    <context id="a"><period><startDate>2025-01-01</startDate><endDate>2025-12-31</endDate></period></context>
+    <context id="b"><segment><d:explicitMember>P</d:explicitMember></segment>
+    <period><startDate>2025-01-01</startDate><endDate>2025-12-31</endDate></period></context>
+    <i:Capex contextRef="a" unitRef="U_TWD">100</i:Capex><i:Capex contextRef="b" unitRef="U_TWD">7</i:Capex>
+    <i:Capex contextRef="a" unitRef="U_USD">3</i:Capex></x>"""
+    assert [r["val"] for r in fa.read_xbrl(xml, "Capex", "2026-04-16")] == [100]

@@ -12,7 +12,7 @@ import sys
 import time
 
 import pandas as pd
-from lxml import html
+from lxml import etree, html
 
 from common import ROOT, http, write_csv
 from fetch_company import TAGS, fiscal_year
@@ -27,9 +27,8 @@ COMPANIES = {  # name: (cik, role)
     "TSMC": (1046179, "Customer"), "Intel": (50863, "Customer"), "Micron": (723125, "Customer")}
 
 PRETAX = ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
-          "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments",
-          "IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic"]
-FULL = {"revenue": TAGS["revenue"], "ebit": TAGS["operating_income"], "pretax_income": PRETAX[:2],
+          "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"]
+FULL = {"revenue": TAGS["revenue"], "ebit": TAGS["operating_income"], "pretax_income": PRETAX,
         "net_income": TAGS["net_income"], "assets": TAGS["assets"], "equity": TAGS["equity"]}
 CAPEX = {"capex": TAGS["capex"] + ["PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"]}
 
@@ -74,18 +73,42 @@ def company_rows(name, role, facts):
     return t
 
 
+def add_new_filings(cik, facts, tag=CAPEX["capex"][-1]):
+    """The SEC data service can miss a new 20-F, so its capital spending is read from the filing itself."""
+    rows = facts[tag]["units"]["TWD"]
+    sub = http("GET", f"https://data.sec.gov/submissions/CIK{cik:010d}.json").json()["filings"]["recent"]
+    for form, date, acc in zip(sub["form"], sub["filingDate"], sub["accessionNumber"]):
+        if form == "20-F" and date > max(r["filed"] for r in rows):
+            base = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}"
+            files = [f["name"] for f in http("GET", f"{base}/index.json").json()["directory"]["item"]]
+            found = [f for f in files if f.endswith("_htm.xml")]
+            print(f"TSMC 20-F of {date}: {found or files[:30]}")
+            if found:
+                rows += read_xbrl(http("GET", f"{base}/{found[0]}").content, tag, date)
+                return
+
+
+def read_xbrl(xml, tag, filed):
+    root = etree.fromstring(xml)
+    name = lambda e: etree.QName(e).localname
+    periods = {}
+    for c in root.iter("{http://www.xbrl.org/2003/instance}context"):
+        parts = {name(e): (e.text or "").strip() for e in c.iter() if isinstance(e.tag, str)}
+        if "explicitMember" not in parts and "startDate" in parts:  # group totals only
+            periods[c.get("id")] = (parts["startDate"], parts["endDate"])
+    return [{"start": periods[e.get("contextRef")][0], "end": periods[e.get("contextRef")][1],
+             "val": float(e.text), "filed": filed, "form": "20-F"}
+            for e in root.iter() if isinstance(e.tag, str) and name(e) == tag and e.text
+            and e.get("contextRef") in periods and "TWD" in e.get("unitRef", "").upper()]
+
+
 def fetch_annual():
     parts = []
     for name, (cik, role) in COMPANIES.items():
         r = http("GET", f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json").json()
+        if name == "TSMC":
+            add_new_filings(cik, r["facts"]["ifrs-full"])
         parts.append(company_rows(name, role, r["facts"]))
-        if name == "TSMC":  # TEMP
-            for ns, f in r["facts"].items():
-                for tag, v in f.items():
-                    for u, rows in v["units"].items():
-                        last = max(x["end"] for x in rows)
-                        if "PropertyPlantAndEquipment" in tag and "Purchase" in tag or tag in ("Revenue", "Assets"):
-                            print("   TSMC", ns, tag, u, last, rows[-1])
         time.sleep(0.5)
     return pd.concat(parts, ignore_index=True).round(1)
 
@@ -188,9 +211,6 @@ def fetch_quarters(old):
             end = pd.Timestamp(int(latest[-4:]), int(latest[1]) * 3, 1) + pd.offsets.MonthEnd(0)
             data[end]["euv_bookings"] = euv
         print(f"ASML release {date} {name}: {sorted(release)} EUV={euv}")
-        if not euv:  # TEMP
-            tx = " ".join(html.fromstring(page).text_content().split())
-            print("   TEXT", [tx[max(0, m.start() - 60):m.start() + 170] for m in re.finditer("bookings", tx)][:3])
     columns = ["net_sales", "installed_base_sales", "system_sales", "net_bookings", "euv_bookings", "backlog",
                "gross_profit", "net_income"]
     new = pd.DataFrame.from_dict(data, orient="index").reindex(columns=columns)
