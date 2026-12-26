@@ -42,6 +42,11 @@ jobs:
         continue-on-error: true
         run: python scripts/fetch_company.py
 
+      - name: Fetch bank data
+        id: bank
+        continue-on-error: true
+        run: python scripts/fetch_banks.py
+
       - name: Commit CSVs
         run: |
           git config user.name "github-actions[bot]"
@@ -51,7 +56,7 @@ jobs:
           git push
 
       - name: Mark the run as failed if a source failed
-        if: steps.fetch.outcome == 'failure' || steps.industry.outcome == 'failure' || steps.company.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.industry.outcome == 'failure' || steps.company.outcome == 'failure' || steps.bank.outcome == 'failure'
         run: |
           cat data/macro/refresh_log.csv
           exit 1
