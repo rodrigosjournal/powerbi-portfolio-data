@@ -1,7 +1,7 @@
 """Bank Monitor: Dutch banks compared, from the EBA EU-wide transparency exercise.
 
 The banks are listed in config/banks.csv. Writes one flat file, data/bank/fact_bank.csv, with one
-row per quarter, bank and metric.
+row per half-year, bank and metric.
 
 The EBA stopped this series after June 2025, so the data is final: once the file exists, nothing
 is downloaded again. Delete the file to rebuild it.
@@ -102,9 +102,11 @@ def check_control(t):
 
 def build(t, banks):
     df = bank_table(t).reset_index().melt(["LEI_Code", "Period"], var_name="metric").dropna()
-    df = df[df["Period"] >= 202109]  # the first quarter with a full 12 months of results
+    # Unlisted banks such as Rabobank only report in June and December. 2021-12 is the first half-year
+    # with 12 months of results for every bank.
+    df = df[(df["Period"] >= 202112) & (df["Period"] % 100).isin([6, 12])]
     if set(df[df["Period"] == df["Period"].max()]["LEI_Code"]) != set(banks):
-        raise ValueError("A bank is missing in the last quarter")
+        raise ValueError("A bank is missing in the last half-year")
     df["date"] = pd.to_datetime(df["Period"].astype(str), format="%Y%m").dt.strftime("%Y-%m-%d")
     df["bank"] = df["LEI_Code"].map(banks)
     df["metric_order"] = df["metric"].map(lambda m: METRICS[m][0])
