@@ -42,3 +42,9 @@ def test_capital_spending_from_a_filing():
     <i:Capex contextRef="a" unitRef="U_TWD">100</i:Capex><i:Capex contextRef="b" unitRef="U_TWD">7</i:Capex>
     <i:Capex contextRef="a" unitRef="U_USD">3</i:Capex></x>"""
     assert [r["val"] for r in fa.read_xbrl(xml, "Capex", "2026-04-16")] == [100]
+
+
+def test_year_end_comes_from_the_filing():
+    rows = [{"start": "2024-07-01", "end": "2025-06-29", "val": 5e6, "filed": "2025-08-01", "form": "10-K"}]
+    facts = {"Revenues": {"units": {"USD": rows}}}
+    assert fa.yearly(facts, ["Revenues"], "USD", dates=True)[2025] == pd.Timestamp("2025-06-29")

@@ -29,6 +29,7 @@ COMPANIES = {  # name: (cik, role)
 PRETAX = ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
           "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"]
 FULL = {"revenue": TAGS["revenue"], "ebit": TAGS["operating_income"], "pretax_income": PRETAX,
+        "income_tax": ["IncomeTaxExpenseBenefit"], "interest_expense": ["InterestExpense", "InterestExpenseNonoperating"],
         "net_income": TAGS["net_income"], "assets": TAGS["assets"], "equity": TAGS["equity"]}
 CAPEX = {"capex": TAGS["capex"] + ["PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"]}
 
@@ -40,7 +41,7 @@ ROWS = {"total net sales": "net_sales", "net sales": "net_sales", "installed bas
 
 # ---------- Yearly results ----------
 
-def yearly(facts, tags, currency):
+def yearly(facts, tags, currency, dates=False):
     """One value per financial year from annual reports. The latest filing wins."""
     parts = []
     for tag in tags:
@@ -54,7 +55,11 @@ def yearly(facts, tags, currency):
         parts.append(df.set_index("end")["val"].astype(float))
     t = pd.concat(parts, axis=1, sort=True)
     s = (t.max(axis=1) if tags is TAGS["revenue"] else t.bfill(axis=1).iloc[:, 0]).dropna().sort_index()
+    if dates:  # the last day of each financial year
+        s = pd.Series(s.index, index=s.index)
     s.index = [fiscal_year(d) for d in s.index]
+    if dates:
+        return s[~s.index.duplicated(keep="last")]
     return s[~s.index.duplicated(keep="last")] / 1e6
 
 
@@ -63,6 +68,7 @@ def company_rows(name, role, facts):
     currency = {"ASML": "EUR", "TSMC": "TWD"}.get(name, "USD")
     wanted = CAPEX if role == "Customer" else {**FULL, **CAPEX}
     t = pd.DataFrame({k: yearly(facts, tags, currency) for k, tags in wanted.items()})
+    t["year_end"] = yearly(facts, wanted.get("revenue", CAPEX["capex"]), currency, dates=True)
     t = t[t.index >= FIRST_YEAR]
     if t.empty or t.isna().any().any():
         raise ValueError(f"{name}: missing {t.isna().sum().to_dict()} in {list(t.index)}")
@@ -108,17 +114,6 @@ def fetch_annual():
         r = http("GET", f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json").json()
         if name == "TSMC":
             add_new_filings(cik, r["facts"]["ifrs-full"])
-        if role != "Customer":  # TEMP
-            for tag, f in r["facts"]["us-gaap"].items():
-                if ("InterestExpense" in tag or "InterestAndDebt" in tag or tag.startswith("IncomeTaxExpenseBenefit") or "Nonoperating" in tag or "NonOperating" in tag or "EquityMethodInvestments" in tag):
-                    for u in f["units"]:
-                        try:
-                            v = yearly(r["facts"]["us-gaap"], [tag], u)
-                            v = v[v.index >= 2015]
-                            if len(v) > 2:
-                                print("   TAG", name, tag, u, {int(k): round(x) for k, x in v.items()})
-                        except Exception:
-                            pass
         parts.append(company_rows(name, role, r["facts"]))
         time.sleep(0.5)
     return pd.concat(parts, ignore_index=True).round(1)
