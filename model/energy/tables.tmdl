@@ -173,7 +173,7 @@ createOrReplace
 
 		column hour
 			dataType: int64
-			formatString: 0\:00
+			formatString: 0":00"
 			summarizeBy: none
 			sourceColumn: hour
 
