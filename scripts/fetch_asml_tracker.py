@@ -18,6 +18,7 @@ from fetch_asml import ASML, OUT
 from fetch_macro import sdmx_csv
 
 FIRST_RELEASE = pd.Timestamp("2023-01-01")  # its table starts at the last quarter of 2021
+FIRST_QUARTER = pd.Timestamp("2022-03-31")  # the quarter before it includes the sale of a subsidiary
 RATE = "https://data-api.ecb.europa.eu/service/data/IRS/M.DE.L.L40.CI.0000.EUR.N.Z"
 
 # Row in the quarterly tables: (column, sign). Costs and investments are printed as negative numbers.
@@ -111,6 +112,7 @@ def fetch_releases(old_s, old_o):
     s = pd.concat([x for x in (old_s, s) if len(x)]).drop_duplicates("quarter_end", keep="last").sort_values("quarter_end")
     o = pd.concat([x for x in (old_o, pd.DataFrame(outlook)) if len(x)])
     o = o.drop_duplicates(["release_date", "period"], keep="last").sort_values(["release_date", "period"])
+    s = s[s["quarter_end"] >= FIRST_QUARTER]
     return s.reset_index(drop=True), o.reset_index(drop=True)
 
 

@@ -37,7 +37,7 @@ The report compares the median growth in "Up" and "Down" quarters. The median is
 
 - `fact_annual.csv`: one row per company and financial year (SEC).
 - `fact_quarter.csv`: one row per ASML quarter: sales, orders until 2025, gross profit and net income (SEC).
-- `fact_statement.csv`: one row per ASML quarter since the end of 2021: costs, operating cash flow, capital spending and long-term payments in advance by customers (SEC).
+- `fact_statement.csv`: one row per ASML quarter since 2022: costs, operating cash flow, capital spending and long-term payments in advance by customers (SEC).
 - `fact_outlook.csv`: what ASML itself expects for sales and gross margin, one row per release and period (SEC).
 - `fact_rate.csv`: German 10-year government bond yield, monthly average (ECB).
 
