@@ -3,6 +3,7 @@ name: Refresh data
 on:
   schedule:
     - cron: "17 6 20 * *"   # 20th of each month, 06:17 UTC
+    - cron: "17 6 30 1 *"   # 30 January, after ASML's full-year results
   workflow_dispatch:         # adds a "Run workflow" button
 
 permissions:
@@ -52,6 +53,11 @@ jobs:
         continue-on-error: true
         run: python scripts/fetch_asml.py
 
+      - name: Fetch ASML tracker data
+        id: tracker
+        continue-on-error: true
+        run: python scripts/fetch_asml_tracker.py
+
       - name: Commit CSVs
         run: |
           git config user.name "github-actions[bot]"
@@ -61,7 +67,7 @@ jobs:
           git push
 
       - name: Mark the run as failed if a source failed
-        if: steps.fetch.outcome == 'failure' || steps.industry.outcome == 'failure' || steps.company.outcome == 'failure' || steps.bank.outcome == 'failure' || steps.asml.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.industry.outcome == 'failure' || steps.company.outcome == 'failure' || steps.bank.outcome == 'failure' || steps.asml.outcome == 'failure' || steps.tracker.outcome == 'failure'
         run: |
           cat data/macro/refresh_log.csv
           exit 1

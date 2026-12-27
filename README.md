@@ -33,6 +33,14 @@ The report compares the median growth in "Up" and "Down" quarters. The median is
 - Nvidia has no free cash flow before 2021, because the SEC data leaves out its capital spending for those years. The gap is left empty, not estimated.
 - Only years that all companies have reported are included. If a company corrects an old number, the corrected number is used.
 
+## Files in `data/asml`
+
+- `fact_annual.csv`: one row per company and financial year (SEC).
+- `fact_quarter.csv`: one row per ASML quarter: sales, orders until 2025, gross profit and net income (SEC).
+- `fact_statement.csv`: one row per ASML quarter since the end of 2021: costs, operating cash flow, capital spending and long-term payments in advance by customers (SEC).
+- `fact_outlook.csv`: what ASML itself expects for sales and gross margin, one row per release and period (SEC).
+- `fact_rate.csv`: German 10-year government bond yield, monthly average (ECB).
+
 ## Method
 
 - History starts in January 2000. Dates are the first day of the month.
