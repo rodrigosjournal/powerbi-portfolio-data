@@ -159,8 +159,6 @@ createOrReplace
 
 		measure 'Year colour' = VAR y = SELECTEDVALUE(dim_date[year]) VAR a = ADDCOLUMNS(ALL(dim_date[year]), "c", [Cost by year]) RETURN IF(y = [Cost year], "#1429E1", IF([Cost by year] = MAXX(a, [c]), "#D64541", "#B9BDC9"))
 
-		measure 'Year label this' = [Cost year] & " prices"
-
 		measure 'Title cost' = VAR d = [Cost change] RETURN "You pay " & FORMAT([Cost this year], "€#,##0", "en-US") & IF(d >= 0, ", up ", ", down ") & FORMAT(ABS(d), "€#,##0", "en-US") & ". Moving " & FORMAT([Moved], "0%") & " could save " & FORMAT([Saving in a year], "€#,##0", "en-US")
 
 		measure 'Card cost title' = "Your cost in " & [Cost year]
@@ -241,6 +239,37 @@ createOrReplace
 		measure 'Chart summer' = "Production and price by hour, average of June to August " & [Selected year]
 
 		measure 'Chart heat' = "Average market price per kWh by month and hour, " & [Selected year]
+
+		measure 'Heat price' = [Price]
+			formatString: 0.00
+
+		measure 'Text Today average' = FORMAT([Today 10 kWh], "€0.00", "en-US")
+
+		measure 'Text Today cheapest' = FORMAT([Today cheapest], "€0.00", "en-US")
+
+		measure 'Text Today highest' = FORMAT([Today highest], "€0.00", "en-US")
+
+		measure 'Text Year average' = FORMAT([Year 10 kWh], "€0.00", "en-US")
+
+		measure 'Text Cost this year' = FORMAT([Cost this year], "€#,##0", "en-US")
+
+		measure 'Text Cost after' = FORMAT([Cost after moving], "€#,##0", "en-US")
+
+		measure 'Text Saving' = FORMAT([Saving in a year], "€#,##0", "en-US")
+
+		measure 'Text Busy effect' = FORMAT([Effect of busy hours], "+€#,##0;-€#,##0;€0", "en-US")
+
+		measure 'Label this year' = [Cost year] & " prices"
+
+		measure 'Label last year' = ([Cost year] - 1) & " prices"
+
+		measure 'Chart months' = "Your cost by month: " & [Cost year] - 1 & " (grey) and " & [Cost year] & " (blue)"
+
+		measure 'Chart bridge' = "From " & [Cost year] - 1 & " to " & [Cost year] & ", and after moving use"
+
+		measure 'Chart 30 days' = "Average price of 10 kWh by day, last 30 days (blue) and a year earlier (grey)"
+
+		measure 'Note until' = "Prices until " & FORMAT([Today], "d mmmm yyyy", "en-US") & ". Tax, supplier and grid costs are not included"
 
 		column x
 			dataType: int64
