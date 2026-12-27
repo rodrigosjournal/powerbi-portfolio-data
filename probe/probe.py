@@ -9,18 +9,29 @@ def save(name, url, **params):
     try:
         r = http("GET", url, params=params or None)
         (out / name).write_bytes(r.content); print("ok", name, len(r.content))
+        return r
     except Exception as e:
         print("FAILED", name, str(e)[:200])
-for y, n in [("2027", "stcrt-2026-38415"), ("2026", "stcrt-2025-36471")]:
-    save(f"norms_{y}.html", f"https://zoek.officielebekendmakingen.nl/{n}.html")
-    save(f"norms_{y}.xml", f"https://zoek.officielebekendmakingen.nl/{n}.xml")
-save("wetten.html", "https://wetten.overheid.nl/BWBR0032503")
-for t in ["83625NED", "86380NED", "85792NED", "83932NED", "84493NED"]:
-    for part in ["TableInfos", "DataProperties"]:
-        save(f"{t}_{part}.json", f"{CBS}{t}/{part}")
-save("83625NED_data.json", CBS + "83625NED/TypedDataSet")
-save("83625NED_RegioS.json", CBS + "83625NED/RegioS")
-for d in ["RegioS", "Perioden", "KenmerkenVanHuishoudens", "Populatie"]:
-    save(f"86380NED_{d}.json", f"{CBS}86380NED/{d}")
-for k in "AOP":
-    save(f"ecb_{k}.csv", f"https://data-api.ecb.europa.eu/service/data/MIR/M.NL.B.A2C.{k}.R.A.2250.EUR.N", format="csvdata")
+def many(name, table, years, extra="", select=None):
+    rows = []
+    for y in years:
+        p = {"$filter": f"Perioden eq '{y}JJ00'" + extra}
+        if select: p["$select"] = select
+        rows += http("GET", f"{CBS}{table}/TypedDataSet", params=p).json()["value"]
+    (out / name).write_text(json.dumps(rows)); print("ok", name, len(rows))
+many("prices.json", "83625NED", range(1995, 2026))
+many("income.json", "86380NED", range(2011, 2026), " and KenmerkenVanHuishoudens eq '1050010'",
+     "Populatie,RegioS,Perioden,ParticuliereHuishoudens_1,GemiddeldBesteedbaarInkomen_5,MediaanBesteedbaarInkomen_6")
+save("index.json", CBS + "85792NED/TypedDataSet")
+save("index_RegioS.json", CBS + "85792NED/RegioS")
+save("gross.json", CBS + "84493NED/TypedDataSet", **{"$filter": "substringof('2025',Perioden) or substringof('2024',Perioden)"})
+save("deciles.json", CBS + "83932NED/TypedDataSet", **{"$filter": "substringof('2025',Perioden)"})
+for d in ["Inkomensbegrippen", "Inkomensklassen", "KenmerkenVanHuishoudens"]: save(f"dec_{d}.json", f"{CBS}83932NED/{d}")
+r = save("catalog.json", "https://opendata.cbs.nl/ODataCatalog/Tables", **{"$format": "json", "$filter": "substringof('Gebieden in Nederland',Title)", "$select": "Identifier,Title,Modified"})
+if r:
+    for t in r.json()["value"]:
+        if "2026" in t["Title"] or "2025" in t["Title"]:
+            save(f"areas_{t['Title'][-4:]}.json", f"{CBS}{t['Identifier']}/TypedDataSet")
+for y in (2025, 2026):
+    save(f"points_{y}.json", f"https://service.pdok.nl/cbs/gebiedsindelingen/{y}/wfs/v1_0", request="GetFeature", service="WFS", version="2.0.0",
+         typeName="gebiedsindelingen:gemeente_labelpoint", outputFormat="json")
