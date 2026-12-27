@@ -1,0 +1,22 @@
+createOrReplace
+
+	relationship hour_date
+		fromColumn: fact_hour.date
+		toColumn: dim_date.date
+
+	relationship hour_hour
+		fromColumn: fact_hour.hour
+		toColumn: dim_hour.hour
+
+	relationship hour_band
+		fromColumn: fact_hour.wind_sun_band
+		toColumn: dim_band.no
+
+	relationship production_hour
+		fromColumn: fact_production.hour_utc
+		toColumn: fact_hour.hour_utc
+
+	relationship production_source
+		fromColumn: fact_production.source_key
+		toColumn: dim_source.source_key
+
