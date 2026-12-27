@@ -1,0 +1,55 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/86380NED/$metadata#Cbs.OData.WebAPI.KenmerkenVanHuishoudens","value":[
+    {
+      "Key":"1050010","Title":"Particuliere huishoudens","Description":"E\u00e9n of meer personen die samen een woonruimte bewonen en zichzelf, dus niet-bedrijfsmatig, voorzien in de dagelijkse levensbehoeften.","CategoryGroupID":1
+    },{
+      "Key":"1050015","Title":"Type: Eenpersoonshuishouden","Description":"Particulier huishouden bestaande uit \u00e9\u00e9n persoon.\r\n\r\nTot eenpersoonshuishoudens, ook wel alleenstaanden genoemd, worden ook personen gerekend die met anderen op eenzelfde adres wonen maar een eigen huishouding voeren. Alleenstaanden worden in alle burgerlijke staten aangetroffen; zo kunnen gehuwden na het stuklopen van hun relatie (in afwachting van een scheiding) alleen wonen.","CategoryGroupID":2
+    },{
+      "Key":"1016010","Title":"Type: Meerpersoonshuishouden","Description":"Een particulier huishouden bestaande uit twee of meer personen.","CategoryGroupID":2
+    },{
+      "Key":"1050190","Title":"Type: Eenoudergezin","Description":"Particulier huishouden bestaande uit \u00e9\u00e9n ouder met \u00e9\u00e9n of meer thuiswonende kinderen.","CategoryGroupID":2
+    },{
+      "Key":"1050055","Title":"Type: Paar, totaal","Description":"Meerpersoonshuishouden bestaande uit een paar met of zonder thuiswonend(e) kind(eren)\r\n\r\n\r\n\r\nMeerpersoonshuishouden:\r\n\r\nEen particulier huishouden bestaande uit twee of meer personen.\r\n\r\n\r\n\r\nPaar:\r\n\r\nTwee op basis van huwelijk, partnerschapsregistratie of samenwoonrelatie bij elkaar behorende personen.\r\n\r\n\r\n\r\nThuiswonend kind:\r\n\r\nPersoon ongeacht leeftijd of burgerlijke staat die een kind-ouder relatie heeft met \u00e9\u00e9n of twee tot het huishouden behorende ouders.\r\n\r\nOnder thuiswonende kinderen worden ook begrepen adoptie- en stiefkinderen maar geen pleegkinderen.","CategoryGroupID":2
+    },{
+      "Key":"1017780","Title":"Type: Paar, zonder kind","Description":"Meerpersoonshuishouden bestaande uit een paar zonder thuiswonend(e) kind(eren)\r\n\r\n\r\n\r\nMeerpersoonshuishouden:\r\n\r\nEen particulier huishouden bestaande uit twee of meer personen.\r\n\r\n\r\n\r\nPaar:\r\n\r\nTwee op basis van huwelijk, partnerschapsregistratie of samenwoonrelatie bij elkaar behorende personen.\r\n\r\n\r\n\r\nThuiswonend kind:\r\n\r\nPersoon ongeacht leeftijd of burgerlijke staat die een kind-ouder relatie heeft met \u00e9\u00e9n of twee tot het huishouden behorende ouders.\r\n\r\nOnder thuiswonende kinderen worden ook begrepen adoptie- en stiefkinderen maar geen pleegkinderen.","CategoryGroupID":2
+    },{
+      "Key":"1016090","Title":"Type: Paar, met kind(eren)","Description":"Meerpersoonshuishouden bestaande uit een paar met (een) thuiswonend(e) kind(eren)\r\n\r\n\r\n\r\nMeerpersoonshuishouden:\r\n\r\nEen particulier huishouden bestaande uit twee of meer personen.\r\n\r\n\r\n\r\nPaar:\r\n\r\nTwee op basis van huwelijk, partnerschapsregistratie of samenwoonrelatie bij elkaar behorende personen.\r\n\r\n\r\n\r\nThuiswonend kind:\r\n\r\nPersoon ongeacht leeftijd of burgerlijke staat die een kind-ouder relatie heeft met \u00e9\u00e9n of twee tot het huishouden behorende ouders.\r\n\r\nOnder thuiswonende kinderen worden ook begrepen adoptie- en stiefkinderen maar geen pleegkinderen.","CategoryGroupID":2
+    },{
+      "Key":"1050220","Title":"Type: Meerpersoonshuishouden, overig","Description":"Particulier huishouden waarvan nog andere personen dan de hoofdkostwinner of referentiepersoon en zijn/haar eventuele partner en/of inwonende kinderen deel uitmaken. Het gaat hier bijvoorbeeld om huishoudens met inwonende verwanten.","CategoryGroupID":2
+    },{
+      "Key":"A025340","Title":"Hoofdkostwinner: tot 25 jaar","Description":"De hoofdkostwinner is de persoon in het huishouden met de belangrijkste sociaaleconomische positie.","CategoryGroupID":3
+    },{
+      "Key":"A025343","Title":"Hoofdkostwinner: 25 tot 45 jaar","Description":"De hoofdkostwinner is de persoon in het huishouden met de belangrijkste sociaaleconomische positie.","CategoryGroupID":3
+    },{
+      "Key":"A025351","Title":"Hoofdkostwinner: 45 tot 65 jaar","Description":"De hoofdkostwinner is de persoon in het huishouden met de belangrijkste sociaaleconomische positie.","CategoryGroupID":3
+    },{
+      "Key":"A025359","Title":"Hoofdkostwinner: 65 jaar of ouder","Description":"De hoofdkostwinner is de persoon in het huishouden met de belangrijkste sociaaleconomische positie.","CategoryGroupID":3
+    },{
+      "Key":"1013400","Title":"Bron: Inkomen als werknemer","Description":"Huishoudens waarvoor het loon van werknemer de voornaamste inkomensbron vormt.","CategoryGroupID":4
+    },{
+      "Key":"1013601","Title":"Bron: Inkomen als zelfstandige (totaal)","Description":"Huishoudens waarvoor het inkomen als zelfstandig ondernemer, directeur-grootaandeelhouder en overig zelfstandige de voornaamste inkomensbron vormt.","CategoryGroupID":4
+    },{
+      "Key":"1013650","Title":"Bron: Overdrachtsinkomen","Description":"Huishoudens waarvoor een uitkering, pensioen of studiefinanciering de voornaamste inkomensbron vormt.","CategoryGroupID":4
+    },{
+      "Key":"1013700","Title":"Bron: Uitkering inkomensverzekering","Description":"Huishoudens waarvoor een uitkering inkomensverzekering wegens werkloosheid, ziekte, arbeidsongeschiktheid en pensioen de voornaamste inkomensbron vormt.","CategoryGroupID":4
+    },{
+      "Key":"1013750","Title":"Bron: Uitkering werkloosheid","Description":"Huishoudens waarvoor een uitkering inkomensverzekering wegens werkloosheid de voornaamste inkomensbron vormt.","CategoryGroupID":4
+    },{
+      "Key":"1013800","Title":"Bron: Uitkering arbeidsongeschiktheid","Description":"Huishoudens waarvoor een uitkering inkomensverzekering wegens ziekte of arbeidsongeschiktheid de voornaamste inkomensbron vormt.","CategoryGroupID":4
+    },{
+      "Key":"1013850","Title":"Bron: Uitkering pensioen","Description":"Huishoudens waarvoor een uitkering inkomensverzekering wegens pensioen of inkomen uit vermogen de voornaamste inkomensbron vormt.","CategoryGroupID":4
+    },{
+      "Key":"1013900","Title":"Bron: Uitkering sociale voorziening","Description":"Huishoudens waarvoor een uitkering sociale voorziening (bijstand en overige uitkering sociale voorziening) de voornaamste inkomensbron vormt.","CategoryGroupID":4
+    },{
+      "Key":"1014050","Title":"Bron: Studiefinanciering","Description":"Huishoudens waarvoor studiefinanciering de voornaamste inkomensbron vormt.","CategoryGroupID":4
+    },{
+      "Key":"1014800","Title":"Woningbezit: eigen woning","Description":"Een huishouden woont in een eigen woning of in een gehuurde woning. Van de huishoudens die een woning huren, is bepaald of zij wel of geen huurtoeslag ontvangen hebben.\r\n","CategoryGroupID":5
+    },{
+      "Key":"1014850","Title":"Woningbezit: huurwoning","Description":"Een huishouden woont in een eigen woning of in een gehuurde woning. Van de huishoudens die een woning huren, is bepaald of zij wel of geen huurtoeslag ontvangen hebben.\r\n","CategoryGroupID":5
+    },{
+      "Key":"1014950","Title":"Woningbezit: huurwoning geen huurtoeslag","Description":"Een huishouden woont in een eigen woning of in een gehuurde woning. Van de huishoudens die een woning huren, is bepaald of zij wel of geen huurtoeslag ontvangen hebben.\r\n","CategoryGroupID":5
+    },{
+      "Key":"1014900","Title":"Woningbezit: huurwoning met huurtoeslag","Description":"Een huishouden woont in een eigen woning of in een gehuurde woning. Van de huishoudens die een woning huren, is bepaald of zij wel of geen huurtoeslag ontvangen hebben.\r\n","CategoryGroupID":5
+    }
+  ]
+}

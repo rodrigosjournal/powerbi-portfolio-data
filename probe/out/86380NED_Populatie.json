@@ -1,0 +1,9 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/86380NED/$metadata#Cbs.OData.WebAPI.Populatie","value":[
+    {
+      "Key":"1050010","Title":"Particuliere huishoudens incl. studenten","Description":"E\u00e9n of meer personen die samen een woonruimte bewonen en zichzelf, dus niet-bedrijfsmatig, voorzien in de dagelijkse levensbehoeften.","CategoryGroupID":null
+    },{
+      "Key":"3000870","Title":"Particuliere huishoudens excl. studenten","Description":"E\u00e9n of meer personen die samen een woonruimte bewonen en zichzelf, dus niet-bedrijfsmatig, voorzien in de dagelijkse levensbehoeften (exclusief studentenhuishoudens).","CategoryGroupID":null
+    }
+  ]
+}

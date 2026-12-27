@@ -1,0 +1,24 @@
+ok norms_2027.html 1214000
+ok norms_2027.xml 915807
+ok norms_2026.html 1268994
+ok norms_2026.xml 1136512
+ok wetten.html 1595455
+ok 83625NED_TableInfos.json 9596
+ok 83625NED_DataProperties.json 1730
+ok 86380NED_TableInfos.json 6656
+ok 86380NED_DataProperties.json 11826
+ok 85792NED_TableInfos.json 10060
+ok 85792NED_DataProperties.json 4583
+ok 83932NED_TableInfos.json 6986
+ok 83932NED_DataProperties.json 2706
+ok 84493NED_TableInfos.json 5258
+ok 84493NED_DataProperties.json 3151
+FAILED 83625NED_data.json HTTP 500 from https://opendata.cbs.nl/ODataApi/OData/83625NED/TypedDataSet
+ok 83625NED_RegioS.json 102775
+ok 86380NED_RegioS.json 77480
+ok 86380NED_Perioden.json 1452
+ok 86380NED_KenmerkenVanHuishoudens.json 7781
+ok 86380NED_Populatie.json 686
+ok ecb_A.csv 201260
+ok ecb_O.csv 223812
+ok ecb_P.csv 191686

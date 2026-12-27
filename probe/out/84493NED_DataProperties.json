@@ -1,0 +1,23 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/84493NED/$metadata#Cbs.OData.WebAPI.DataProperties","value":[
+    {
+      "odata.type":"Cbs.OData.Dimension","ID":0,"Position":0,"ParentID":null,"Type":"Dimension","Key":"Inkomensbestanddelen","Title":"Inkomensbestanddelen","Description":""
+    },{
+      "odata.type":"Cbs.OData.Dimension","ID":1,"Position":1,"ParentID":null,"Type":"Dimension","Key":"KenmerkenVanHuishoudens","Title":"Kenmerken van huishoudens","Description":""
+    },{
+      "odata.type":"Cbs.OData.TimeDimension","ID":2,"Position":2,"ParentID":null,"Type":"TimeDimension","Key":"Perioden","Title":"Perioden","Description":"","ReleasePolicy":true
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":3,"Position":3,"ParentID":null,"Type":"Topic","Key":"ParticuliereHuishoudens_1","Title":"Particuliere huishoudens","Description":"Aantal particuliere huishoudens met inkomen(sbestanddeel) per 1 januari van het verslagjaar.\r\nEen particulier huishouden bestaat uit \u00e9\u00e9n of meer personen die samen een woonruimte bewonen en zichzelf niet-bedrijfsmatig voorzien van de dagelijkse behoeften.\r\n","Datatype":"Double","Unit":"x 1 000","Decimals":1,"Default":"Impossible"
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":4,"Position":4,"ParentID":null,"Type":"Topic","Key":"ParticuliereHuishoudensRelatief_2","Title":"Particuliere huishoudens, relatief","Description":"Het percentage huishoudens met het betreffende inkomensbestanddeel. ","Datatype":"Double","Unit":"%","Decimals":1,"Default":"Impossible"
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":5,"Position":5,"ParentID":null,"Type":"Topic","Key":"TotaalInkomen_3","Title":"Totaal inkomen","Description":"Totale som van het inkomen(sbestanddeel) van particuliere huishoudens.","Datatype":"Long","Unit":"mln euro","Decimals":0,"Default":"Impossible"
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":6,"Position":6,"ParentID":null,"Type":"Topic","Key":"GemiddeldInkomen_4","Title":"Gemiddeld inkomen","Description":"Gemiddeld inkomen(sbestanddeel) van particuliere huishoudens.","Datatype":"Double","Unit":"1 000 euro","Decimals":1,"Default":"Impossible"
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":7,"Position":7,"ParentID":null,"Type":"Topic","Key":"MediaanInkomen_5","Title":"Mediaan inkomen","Description":"Mediaan inkomen(sbestanddeel) van particuliere huishoudens.\r\nDe mediaan is het middelste getal wanneer alle getallen van laag naar hoog worden gesorteerd.\r\n","Datatype":"Double","Unit":"1 000 euro","Decimals":1,"Default":"Impossible"
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":8,"Position":8,"ParentID":null,"Type":"Topic","Key":"AandeelVanBrutoInkomen_6","Title":"Aandeel van bruto-inkomen","Description":"Aandeel van het betreffende inkomensbestanddeel in het bruto-inkomen.\r\nHet bruto-inkomen omvat het primair inkomen (inkomen werknemer, zelfstandige en vermogen), verhoogd met uitkering inkomensverzekeringen, uitkering sociale voorzieningen, ontvangen gebonden overdrachten en overdrachten ontvangen van huishoudens. \r\n","Datatype":"Double","Unit":"%","Decimals":1,"Default":"Impossible"
+    }
+  ]
+}
