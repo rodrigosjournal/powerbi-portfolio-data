@@ -92,7 +92,7 @@ createOrReplace
 
 		partition moved = calculated
 			mode: import
-			source = SELECTCOLUMNS({0, 5, 10, 20, 30, 50}, "share", [Value] / 100, "share_label", [Value] & "%")
+			source = SELECTCOLUMNS({5, 10, 20, 30, 50}, "share", [Value] / 100, "share_label", [Value] & "%")
 
 	table price_group
 
@@ -147,6 +147,12 @@ createOrReplace
 
 	ref table dim_date
 
+		column date
+			dataType: dateTime
+			formatString: d mmm
+			summarizeBy: none
+			sourceColumn: date
+
 		column year
 			dataType: int64
 			summarizeBy: none
@@ -167,6 +173,7 @@ createOrReplace
 
 		column hour
 			dataType: int64
+			formatString: 0\:00
 			summarizeBy: none
 			sourceColumn: hour
 

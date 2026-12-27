@@ -177,7 +177,7 @@ createOrReplace
 
 		measure 'Note months' = VAR a = ADDCOLUMNS(ALL(dim_date[month], dim_date[month_no]), "c", [Cost this year]) VAR hi = TOPN(1, a, [c], DESC, dim_date[month_no], ASC) VAR lo = TOPN(1, a, [c], ASC, dim_date[month_no], ASC) RETURN "Most expensive month in " & [Cost year] & ": " & MAXX(hi, dim_date[month]) & ", " & FORMAT(MAXX(hi, [c]), "€#,##0", "en-US") & ". Cheapest: " & MAXX(lo, dim_date[month]) & ", " & FORMAT(MAXX(lo, [c]), "€#,##0", "en-US")
 
-		measure 'Note bridge' = VAR a = [Cost first half] VAR b = [Cost second half] RETURN IF(ABS(b) > ABS(a), "July to December", "January to June") & " made the biggest difference: " & FORMAT(IF(ABS(b) > ABS(a), b, a), "+€#,##0;-€#,##0", "en-US")
+		measure 'Note bridge' = "Jan–Jun: " & FORMAT([Cost first half], "+€#,##0;-€#,##0", "en-US") & ". Jul–Dec: " & FORMAT([Cost second half], "+€#,##0;-€#,##0", "en-US") & ". Saving: " & FORMAT([Saving in a year], "€#,##0", "en-US")
 
 		measure 'Note bad year' = VAR a = ADDCOLUMNS(ALL(dim_date[year]), "c", [Cost by year]) VAR hi = TOPN(1, a, [c], DESC) RETURN "A year like " & MAXX(hi, dim_date[year]) & " would cost you " & FORMAT(MAXX(hi, [c]), "€#,##0", "en-US")
 
@@ -243,6 +243,21 @@ createOrReplace
 		measure 'Heat price' = [Price]
 			formatString: 0.00
 
+		measure 'Price by cover' = IF(NOT ISBLANK(SELECTEDVALUE(dim_band[no])), [Price])
+			formatString: €0.000
+
+		measure 'Step grey' = IF([Step colour] = "#B9BDC9", [Step value])
+			formatString: €#,##0
+
+		measure 'Step red' = IF([Step colour] = "#D64541", [Step value])
+			formatString: €#,##0
+
+		measure 'Step green' = IF([Step colour] = "#2E9E5B", [Step value])
+			formatString: €#,##0
+
+		measure 'Step blue' = IF([Step colour] = "#1429E1", [Step value])
+			formatString: €#,##0
+
 		measure 'Text Today average' = FORMAT([Today 10 kWh], "€0.00", "en-US")
 
 		measure 'Text Today cheapest' = FORMAT([Today cheapest], "€0.00", "en-US")
@@ -267,7 +282,7 @@ createOrReplace
 
 		measure 'Chart bridge' = "From " & [Cost year] - 1 & " to " & [Cost year] & ", and after moving use"
 
-		measure 'Chart 30 days' = "Average price of 10 kWh by day, last 30 days (blue) and a year earlier (grey)"
+		measure 'Chart 30 days' = "10 kWh by day: last 30 days (blue), a year ago (grey)"
 
 		measure 'Note until' = "Prices until " & FORMAT([Today], "d mmmm yyyy", "en-US") & ". Tax, supplier and grid costs are not included"
 
