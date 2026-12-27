@@ -113,3 +113,8 @@ def test_update_time_is_kept_per_table():
     b = t.note_update(a, "price", df, pd.Timestamp("2026-07-01 15:17", tz="UTC"))
     assert b["table"].tolist() == ["price", "production"] and b["data_until"].tolist() == ["2026-12-28", "2026-12-27"]
     assert b["updated_dutch_time"].tolist() == ["2026-07-01 17:17", "2026-12-27 05:17"]
+
+
+def test_latest_hours_are_averages_from_today_on():
+    p = pd.DataFrame({"date": ["2026-12-26", "2026-12-27", "2026-12-27", "2026-12-28"], "hour": [5, 1, 1, 0], "price_eur_mwh": [9.0, 10.0, 30.0, -5.0], "interval_hours": [.25] * 4})
+    assert t.latest_hours(p, pd.Timestamp("2026-12-27")).values.tolist() == [["2026-12-27", 1, .02], ["2026-12-28", 0, -.005]]

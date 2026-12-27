@@ -2,6 +2,7 @@
 
   price_YYYY.csv       one row per price: 1 hour until 30 September 2025, 15 minutes since then
   production_YYYY.csv  one row per hour: electricity made per source, and the demand ("load"), in MWh
+  latest.csv           today and tomorrow only, a small copy for the phone page on the website
   updated.csv          when prices and production were last fetched without errors, and the last date they cover
   gaps.csv             every hour that is missing or incomplete. Gaps are listed, never filled in
 
@@ -195,6 +196,13 @@ def first_day(kind, old, today):
     return min(pd.Timestamp(old["date"].max()), today) - pd.Timedelta(days=OVERLAP)
 
 
+def latest_hours(prices, today):
+    """Average price per hour for today and later."""
+    p = prices[prices["date"] >= f"{today:%Y-%m-%d}"]
+    p = p.assign(w=p["price_eur_mwh"] * p["interval_hours"]).groupby(["date", "hour"], as_index=False)[["w", "interval_hours"]].sum()
+    return pd.DataFrame({"date": p["date"], "hour": p["hour"], "price_eur_kwh": (p["w"] / p["interval_hours"] / 1000).round(5)})
+
+
 def note_update(old, kind, df, now):
     """Only a successful fetch changes the time, so an old time on the dashboard means old data."""
     row = pd.DataFrame([{"table": kind, "updated_utc": now.tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -220,6 +228,8 @@ def main():
             if len(df) < len(old):
                 raise ValueError(f"{len(df)} rows, previously {len(old)}")
             save(kind, df)
+            if kind == "price":
+                write_csv(latest_hours(df, today), OUT / "latest.csv")
             log = OUT / "updated.csv"
             write_csv(note_update(pd.read_csv(log) if log.exists() else pd.DataFrame(), kind, df, pd.Timestamp.now(tz="UTC")), log)
             print(f"{kind}: {len(df)} rows, {df['date'].min()} to {df['date'].max()}")
