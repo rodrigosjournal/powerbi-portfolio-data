@@ -5,9 +5,8 @@
   gaps.csv             every hour that is missing or incomplete. Gaps are listed, never filled in
 
 Dates and hours are Dutch local time, so a day has 23 or 25 hours when the clock changes. timestamp_utc is always unique.
-Without arguments the job updates the last days. For history: python scripts/fetch_energy.py --prices-from 2019-01-01 --production-from 2025-01-01
+The job updates the last days. If the history is not complete yet, it fetches everything (about 25 minutes, because of the limit).
 """
-import argparse
 import json
 import sys
 import time
@@ -22,6 +21,7 @@ OUT = ROOT / "data" / "energy"
 RAW = ROOT / "raw"  # kept with the run on GitHub, not in the repository
 ZONE = "Europe/Amsterdam"
 PAUSE = 31          # the API allows 2 requests per minute per endpoint
+HISTORY = {"price": "2019-01-01", "production": "2025-01-01"}
 OVERLAP = 7         # days fetched again, because recent production figures are corrected
 
 SOURCES = {"Nuclear": "nuclear", "Biomass": "biomass", "Fossil hard coal": "coal", "Fossil gas": "gas", "Others": "other",
@@ -67,6 +67,8 @@ def to_frame(answer):
     rows = answer.get("data") or []
     df = pd.DataFrame([{names.get(str(k), str(k)): v for k, v in r["values"].items()} for r in rows],
                       index=pd.DatetimeIndex(pd.to_datetime([r["timestamp"] for r in rows], utc=True)), columns=list(names.values()))
+    if df.index.duplicated().any():
+        raise ValueError(f"Duplicate timestamps: {list(df.index[df.index.duplicated()][:3])}")
     return df.astype("float64").sort_index()
 
 
@@ -185,32 +187,26 @@ def download(endpoint, first, last, months, **params):
     return df[~df.index.duplicated(keep="last")]
 
 
-def first_day(kind, wanted, today):
-    if wanted:
-        return pd.Timestamp(wanted)
-    old = load(kind)
-    if old.empty:
-        return today - pd.DateOffset(months=1)
+def first_day(kind, old, today):
+    start = pd.Timestamp(HISTORY[kind])
+    if old.empty or pd.Timestamp(old["date"].min()) > start:
+        return start
     return min(pd.Timestamp(old["date"].max()), today) - pd.Timedelta(days=OVERLAP)
 
 
 def main():
-    p = argparse.ArgumentParser()
-    p.add_argument("--prices-from", default="")
-    p.add_argument("--production-from", default="")
-    a = p.parse_args()
     today = pd.Timestamp.now(tz=ZONE).tz_localize(None).normalize()
     yesterday = f"{today - pd.Timedelta(days=1):%Y-%m-%d}"
     failed = []
-    jobs = [("price", a.prices_from, today + pd.Timedelta(days=1), 6, "price", {"bzn": "NL"}, price_table),
-            ("production", a.production_from, today, 1, "public_power", {"country": "nl"}, production_table)]
-    for kind, wanted, last, months, endpoint, params, table in jobs:
+    jobs = [("price", today + pd.Timedelta(days=1), 6, "price", {"bzn": "NL"}, price_table),
+            ("production", today, 1, "public_power", {"country": "nl"}, production_table)]
+    for kind, last, months, endpoint, params, table in jobs:
         try:
-            first = first_day(kind, wanted, today)
+            old = load(kind)
+            first = first_day(kind, old, today)
             new = table(download(endpoint, first, last, months, **params))
             if new.empty:
                 raise ValueError("no data")
-            old = load(kind)
             df = merge(old, new)
             if len(df) < len(old):
                 raise ValueError(f"{len(df)} rows, previously {len(old)}")

@@ -92,3 +92,16 @@ def test_empty_new_value_does_not_remove_an_old_one():
     new = pd.DataFrame({"timestamp_utc": ["a", "b"], "hour": [1, 2], "sun": [None, 7.0]})
     m = t.merge(old, new)
     assert m["sun"].tolist() == [5, 7] and m["hour"].tolist() == [1, 2] and list(m.columns) == list(new.columns)
+
+
+def test_missing_history_is_fetched_completely():
+    today, full = pd.Timestamp("2026-12-27"), pd.DataFrame({"date": ["2019-01-01", "2026-12-28"]})
+    assert t.first_day("price", pd.DataFrame(), today) == pd.Timestamp("2019-01-01")
+    assert t.first_day("price", full.iloc[1:], today) == pd.Timestamp("2019-01-01")
+    assert t.first_day("price", full, today) == pd.Timestamp("2026-12-20")
+
+
+def test_duplicate_timestamps_are_refused():
+    ix = local("2026-12-26", "2026-12-27", "h")
+    with pytest.raises(ValueError, match="Duplicate"):
+        t.to_frame(answer(ix.append(ix[:1]), Price=[1.0] * 25))
