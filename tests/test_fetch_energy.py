@@ -105,3 +105,11 @@ def test_duplicate_timestamps_are_refused():
     ix = local("2026-12-26", "2026-12-27", "h")
     with pytest.raises(ValueError, match="Duplicate"):
         t.to_frame(answer(ix.append(ix[:1]), Price=[1.0] * 25))
+
+
+def test_update_time_is_kept_per_table():
+    df = pd.DataFrame({"date": ["2026-12-27", "2026-12-28"]})
+    a = t.note_update(pd.DataFrame(), "production", df.iloc[:1], pd.Timestamp("2026-12-27 04:17", tz="UTC"))
+    b = t.note_update(a, "price", df, pd.Timestamp("2026-07-01 15:17", tz="UTC"))
+    assert b["table"].tolist() == ["price", "production"] and b["data_until"].tolist() == ["2026-12-28", "2026-12-27"]
+    assert b["updated_dutch_time"].tolist() == ["2026-07-01 17:17", "2026-12-27 05:17"]

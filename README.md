@@ -47,6 +47,7 @@ Dutch electricity, updated twice a day. Source: Energy-Charts API (CC BY 4.0).
 
 - `price_YYYY.csv`: day-ahead price in EUR per MWh, before tax and supplier costs. One row per hour until 30 September 2025, one per 15 minutes since then; `interval_hours` gives the length. Tomorrow's prices are added in the afternoon.
 - `production_YYYY.csv`: one row per hour with the electricity made per source and the demand, in MWh. An hour with a missing part is left empty.
+- `updated.csv`: when prices and production were last fetched without errors, and the last date they cover.
 - `gaps.csv`: days with missing hours. Gaps are listed, never filled in.
 
 `date` and `hour` are Dutch local time, so a day has 23 or 25 hours when the clock changes.

@@ -2,6 +2,7 @@
 
   price_YYYY.csv       one row per price: 1 hour until 30 September 2025, 15 minutes since then
   production_YYYY.csv  one row per hour: electricity made per source, and the demand ("load"), in MWh
+  updated.csv          when prices and production were last fetched without errors, and the last date they cover
   gaps.csv             every hour that is missing or incomplete. Gaps are listed, never filled in
 
 Dates and hours are Dutch local time, so a day has 23 or 25 hours when the clock changes. timestamp_utc is always unique.
@@ -194,6 +195,14 @@ def first_day(kind, old, today):
     return min(pd.Timestamp(old["date"].max()), today) - pd.Timedelta(days=OVERLAP)
 
 
+def note_update(old, kind, df, now):
+    """Only a successful fetch changes the time, so an old time on the dashboard means old data."""
+    row = pd.DataFrame([{"table": kind, "updated_utc": now.tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%SZ"),
+                         "updated_dutch_time": now.tz_convert(ZONE).strftime("%Y-%m-%d %H:%M"), "data_until": df["date"].max()}])
+    rest = old[old["table"] != kind] if len(old) else old
+    return pd.concat([rest, row]).sort_values("table").reset_index(drop=True)
+
+
 def main():
     today = pd.Timestamp.now(tz=ZONE).tz_localize(None).normalize()
     yesterday = f"{today - pd.Timedelta(days=1):%Y-%m-%d}"
@@ -211,6 +220,8 @@ def main():
             if len(df) < len(old):
                 raise ValueError(f"{len(df)} rows, previously {len(old)}")
             save(kind, df)
+            log = OUT / "updated.csv"
+            write_csv(note_update(pd.read_csv(log) if log.exists() else pd.DataFrame(), kind, df, pd.Timestamp.now(tz="UTC")), log)
             print(f"{kind}: {len(df)} rows, {df['date'].min()} to {df['date'].max()}")
         except Exception as e:  # keep the old file, report at the end
             failed.append(kind)
