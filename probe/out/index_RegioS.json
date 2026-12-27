@@ -1,0 +1,47 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/85792NED/$metadata#Cbs.OData.WebAPI.RegioS","value":[
+    {
+      "Key":"NL01  ","Title":"Nederland","Description":"","CategoryGroupID":1
+    },{
+      "Key":"LD01  ","Title":"Noord-Nederland (LD)","Description":"Noord-Nederland: Groningen, Frysl\u00e2n, Drenthe\r\n\r\nLD = Landsdeel\r\n\r\nRegionale groepering van provincies. Nederland telt 4 landsdelen.","CategoryGroupID":2
+    },{
+      "Key":"LD02  ","Title":"Oost-Nederland (LD)","Description":"Oost-Nederland: Overijssel, Flevoland, Gelderland\r\n\r\nLD = Landsdeel\r\n\r\nRegionale groepering van provincies. Nederland telt 4 landsdelen.","CategoryGroupID":2
+    },{
+      "Key":"LD03  ","Title":"West-Nederland (LD)","Description":"West-Nederland: Utrecht, Noord-Holland, Zuid-Holland, Zeeland\r\n\r\nLD = Landsdeel\r\n\r\nRegionale groepering van provincies. Nederland telt 4 landsdelen.","CategoryGroupID":2
+    },{
+      "Key":"LD04  ","Title":"Zuid-Nederland (LD)","Description":"Zuid-Nederland: Noord-Brabant, Limburg\r\n\r\nLD = Landsdeel\r\n\r\nRegionale groepering van provincies. Nederland telt 4 landsdelen.","CategoryGroupID":2
+    },{
+      "Key":"PV20  ","Title":"Groningen (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"PV21  ","Title":"Frysl\u00e2n (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"PV22  ","Title":"Drenthe (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"PV23  ","Title":"Overijssel (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"PV24  ","Title":"Flevoland (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"PV25  ","Title":"Gelderland (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"PV26  ","Title":"Utrecht (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"PV27  ","Title":"Noord-Holland (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"PV28  ","Title":"Zuid-Holland (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"PV29  ","Title":"Zeeland (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"PV30  ","Title":"Noord-Brabant (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"PV31  ","Title":"Limburg (PV)","Description":"PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het\r\ninstellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12\r\nprovincies.","CategoryGroupID":3
+    },{
+      "Key":"GM0363","Title":"Amsterdam","Description":"Begindatum voor 1830","CategoryGroupID":4
+    },{
+      "Key":"GM0518","Title":"'s-Gravenhage (gemeente)","Description":"Begindatum voor 1830","CategoryGroupID":4
+    },{
+      "Key":"GM0599","Title":"Rotterdam","Description":"Begindatum voor 1830","CategoryGroupID":4
+    },{
+      "Key":"GM0344","Title":"Utrecht (gemeente)","Description":"Gemeentelijke herindeling per 01-01-2001\r\nBegindatum voor 1830","CategoryGroupID":4
+    }
+  ]
+}

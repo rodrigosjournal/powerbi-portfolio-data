@@ -1,0 +1,43 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/83932NED/$metadata#Cbs.OData.WebAPI.Inkomensklassen","value":[
+    {
+      "Key":"T001226","Title":"Totaal","Description":"","CategoryGroupID":1
+    },{
+      "Key":"A028632","Title":"Inkomen: minder dan 10 000 euro","Description":"","CategoryGroupID":3
+    },{
+      "Key":"A028633","Title":"Inkomen: 10 000 tot 20 000 euro","Description":"","CategoryGroupID":3
+    },{
+      "Key":"A028634","Title":"Inkomen: 20 000 tot 30 000 euro","Description":"","CategoryGroupID":3
+    },{
+      "Key":"A028635","Title":"Inkomen: 30 000 tot 40 000 euro","Description":"","CategoryGroupID":3
+    },{
+      "Key":"A028636","Title":"Inkomen: 40 000 tot 50 000 euro","Description":"","CategoryGroupID":3
+    },{
+      "Key":"A043958","Title":"Inkomen: 50 000 tot 100 000 euro","Description":"","CategoryGroupID":3
+    },{
+      "Key":"A028662","Title":"Inkomen: 100 000 tot 200 000 euro","Description":"","CategoryGroupID":3
+    },{
+      "Key":"A028664","Title":"Inkomen: 200 000 euro of meer","Description":"","CategoryGroupID":3
+    },{
+      "Key":"A028702","Title":"Inkomen: 1e 10%-groep (laag inkomen)","Description":"De huishoudens zijn naar hoogte van hun inkomen in tien groepen (decielen) met een gelijk aantal huishoudens verdeeld. De inkomensgrenzen tussen deze tien 10%-groepen verschillen van jaar tot jaar en zijn afhankelijk van het gehanteerde inkomensbegrip. ","CategoryGroupID":5
+    },{
+      "Key":"A028703","Title":"Inkomen: 2e 10%-groep","Description":"De huishoudens zijn naar hoogte van hun inkomen in tien groepen (decielen) met een gelijk aantal huishoudens verdeeld. De inkomensgrenzen tussen deze tien 10%-groepen verschillen van jaar tot jaar en zijn afhankelijk van het gehanteerde inkomensbegrip. ","CategoryGroupID":5
+    },{
+      "Key":"A028704","Title":"Inkomen: 3e 10%-groep","Description":"De huishoudens zijn naar hoogte van hun inkomen in tien groepen (decielen) met een gelijk aantal huishoudens verdeeld. De inkomensgrenzen tussen deze tien 10%-groepen verschillen van jaar tot jaar en zijn afhankelijk van het gehanteerde inkomensbegrip. ","CategoryGroupID":5
+    },{
+      "Key":"A028705","Title":"Inkomen: 4e 10%-groep","Description":"De huishoudens zijn naar hoogte van hun inkomen in tien groepen (decielen) met een gelijk aantal huishoudens verdeeld. De inkomensgrenzen tussen deze tien 10%-groepen verschillen van jaar tot jaar en zijn afhankelijk van het gehanteerde inkomensbegrip. ","CategoryGroupID":5
+    },{
+      "Key":"A028706","Title":"Inkomen: 5e 10%-groep","Description":"De huishoudens zijn naar hoogte van hun inkomen in tien groepen (decielen) met een gelijk aantal huishoudens verdeeld. De inkomensgrenzen tussen deze tien 10%-groepen verschillen van jaar tot jaar en zijn afhankelijk van het gehanteerde inkomensbegrip. ","CategoryGroupID":5
+    },{
+      "Key":"A028707","Title":"Inkomen: 6e 10%-groep","Description":"De huishoudens zijn naar hoogte van hun inkomen in tien groepen (decielen) met een gelijk aantal huishoudens verdeeld. De inkomensgrenzen tussen deze tien 10%-groepen verschillen van jaar tot jaar en zijn afhankelijk van het gehanteerde inkomensbegrip. ","CategoryGroupID":5
+    },{
+      "Key":"A028708","Title":"Inkomen: 7e 10%-groep","Description":"De huishoudens zijn naar hoogte van hun inkomen in tien groepen (decielen) met een gelijk aantal huishoudens verdeeld. De inkomensgrenzen tussen deze tien 10%-groepen verschillen van jaar tot jaar en zijn afhankelijk van het gehanteerde inkomensbegrip. ","CategoryGroupID":5
+    },{
+      "Key":"A028709","Title":"Inkomen: 8e 10%-groep","Description":"De huishoudens zijn naar hoogte van hun inkomen in tien groepen (decielen) met een gelijk aantal huishoudens verdeeld. De inkomensgrenzen tussen deze tien 10%-groepen verschillen van jaar tot jaar en zijn afhankelijk van het gehanteerde inkomensbegrip. ","CategoryGroupID":5
+    },{
+      "Key":"A028710","Title":"Inkomen: 9e 10%-groep","Description":"De huishoudens zijn naar hoogte van hun inkomen in tien groepen (decielen) met een gelijk aantal huishoudens verdeeld. De inkomensgrenzen tussen deze tien 10%-groepen verschillen van jaar tot jaar en zijn afhankelijk van het gehanteerde inkomensbegrip. ","CategoryGroupID":5
+    },{
+      "Key":"A028711","Title":"Inkomen: 10e 10%-groep (hoog inkomen)","Description":"De huishoudens zijn naar hoogte van hun inkomen in tien groepen (decielen) met een gelijk aantal huishoudens verdeeld. De inkomensgrenzen tussen deze tien 10%-groepen verschillen van jaar tot jaar en zijn afhankelijk van het gehanteerde inkomensbegrip. ","CategoryGroupID":5
+    }
+  ]
+}

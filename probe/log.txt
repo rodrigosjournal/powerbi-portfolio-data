@@ -1,0 +1,14 @@
+ok prices.json 23095
+ok income.json 13020
+ok index.json 1175066
+ok index_RegioS.json 5006
+ok gross.json 1756601
+ok deciles.json 1149652
+ok dec_Inkomensbegrippen.json 1742
+ok dec_Inkomensklassen.json 4683
+ok dec_KenmerkenVanHuishoudens.json 22047
+ok catalog.json 3179
+ok areas_2026.json 849201
+ok areas_2025.json 849200
+ok points_2025.json 118855
+ok points_2026.json 118855
