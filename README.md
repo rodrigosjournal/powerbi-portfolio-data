@@ -41,6 +41,16 @@ The report compares the median growth in "Up" and "Down" quarters. The median is
 - `fact_outlook.csv`: what ASML itself expects for sales and gross margin, one row per release and period (SEC).
 - `fact_rate.csv`: German 10-year government bond yield, monthly average (ECB).
 
+## Files in `data/energy`
+
+Dutch electricity, updated twice a day. Source: Energy-Charts API (CC BY 4.0).
+
+- `price_YYYY.csv`: day-ahead price in EUR per MWh, before tax and supplier costs. One row per hour until 30 September 2025, one per 15 minutes since then; `interval_hours` gives the length. Tomorrow's prices are added in the afternoon.
+- `production_YYYY.csv`: one row per hour with the electricity made per source and the demand, in MWh. An hour with a missing part is left empty.
+- `gaps.csv`: days with missing hours. Gaps are listed, never filled in.
+
+`date` and `hour` are Dutch local time, so a day has 23 or 25 hours when the clock changes.
+
 ## Method
 
 - History starts in January 2000. Dates are the first day of the month.
@@ -61,6 +71,7 @@ The report compares the median growth in "Up" and "Down" quarters. The median is
 - Bank for International Settlements (BIS), effective exchange rates
 - European Central Bank (ECB) and Eurostat, HICP, deposit facility rate and EUR/USD
 - International Monetary Fund, World Economic Outlook, https://www.imf.org/external/datamapper
+- Energy-Charts, https://energy-charts.info: prices from Bundesnetzagentur | SMARD.de, production from energy-charts.info, both CC BY 4.0 (https://creativecommons.org/licenses/by/4.0). Production was averaged per hour by this project
 - National Bureau of Economic Research (NBER), US business cycle dates
 - Federal Reserve Bank of New York, effective federal funds rate (EFFR), https://www.newyorkfed.org/markets/reference-rates/effr
 
@@ -77,6 +88,7 @@ pip install -r requirements.txt
 python scripts/fetch_macro.py
 python scripts/fetch_industry.py
 python scripts/fetch_company.py
+python scripts/fetch_energy.py
 ```
 
 Tests, no internet needed: `pip install pytest`, then `pytest`.
