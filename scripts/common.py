@@ -31,10 +31,10 @@ def redact(text):
     return " ".join(text.split())[:250]
 
 
-def http(method, url, tries=4, **kwargs):
+def http(method, url, tries=4, headers=None, **kwargs):
     for attempt in range(1, tries + 1):
         try:
-            r = requests.request(method, url, headers=HEADERS, timeout=60, **kwargs)
+            r = requests.request(method, url, headers={**HEADERS, **(headers or {})}, timeout=60, **kwargs)
             if r.status_code == 429 or r.status_code >= 500:
                 raise requests.HTTPError(f"HTTP {r.status_code} from {url}")
             if r.status_code >= 400:
