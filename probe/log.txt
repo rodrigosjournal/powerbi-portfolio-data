@@ -1,0 +1,80 @@
+Service:RDT-ID                    int64
+Service:Date                        str
+Service:Type                        str
+Service:Company                     str
+Service:Train number              int64
+Service:Completely cancelled       bool
+Service:Partly cancelled           bool
+Service:Maximum delay             int64
+Stop:RDT-ID                       int64
+Stop:Station code                   str
+Stop:Station name                   str
+Stop:Arrival time                   str
+Stop:Arrival delay              float64
+Stop:Arrival cancelled           object
+Stop:Departure time                 str
+Stop:Departure delay            float64
+Stop:Departure cancelled         object
+Stop:Platform change               bool
+Stop:Planned platform               str
+Stop:Actual platform                str
+dtype: object
+                                                      0                          1                          2                          3
+Service:RDT-ID                                 19102256                   19102256                   19102256                   19102256
+Service:Date                                 2026-09-01                 2026-09-01                 2026-09-01                 2026-09-01
+Service:Type                                  Stoptrein                  Stoptrein                  Stoptrein                  Stoptrein
+Service:Company                                      DB                         DB                         DB                         DB
+Service:Train number                              20236                      20236                      20236                      20236
+Service:Completely cancelled                      False                      False                      False                      False
+Service:Partly cancelled                          False                      False                      False                      False
+Service:Maximum delay                              1470                         24                          0                          0
+Stop:RDT-ID                                   173431642                  173431643                  173431644                  173431645
+Stop:Station code                                 MUNST                       ENHF                       ENBE                       EABG
+Stop:Station name                   Münster (Westf) Hbf   Münster (W) Zentrum Nord              Münster-Häger                 Altenberge
+Stop:Arrival time                                   NaN  2026-08-31T23:13:00+02:00  2026-08-31T23:19:00+02:00  2026-08-31T23:25:00+02:00
+Stop:Arrival delay                                  NaN                     1450.0                     1449.0                     1449.0
+Stop:Arrival cancelled                              NaN                      False                      False                      False
+Stop:Departure time           2026-08-31T23:08:00+02:00  2026-08-31T23:14:00+02:00  2026-08-31T23:20:00+02:00  2026-08-31T23:26:00+02:00
+Stop:Departure delay                             1448.0                     1450.0                     1449.0                     1449.0
+Stop:Departure cancelled                          False                      False                      False                      False
+Stop:Platform change                              False                      False                      False                      False
+Stop:Planned platform                                 4                          2                          1                          2
+Stop:Actual platform                                  4                          2                          1                          2
+Service:Type
+Sprinter             875719
+Stoptrein            437288
+Intercity            393955
+Sneltrein             70156
+Stopbus ipv trein     23069
+Intercity direct      20020
+ICE                   10687
+EuroCity               9534
+Snelbus ipv trein      7438
+Eurocity Direct        6452
+Eurostar               5764
+Nightjet               1700
+Taxibus ipv trein       489
+GoVolta                 448
+European Sleeper        436
+Belbus ipv trein        157
+Nachttrein              155
+Bus                       3
+Name: count, dtype: int64
+Service:Company
+NS            1219018
+Arriva         266075
+RRReis A        75630
+Blauwnet A      51349
+Blauwnet K      35694
+R-net Qb        35577
+NS Int          34605
+DB              34437
+Eurobahn        28972
+RRReis K        25327
+R-net NS        24052
+NMBS            19798
+Name: count, dtype: int64
+2026-09 1863470 189757 2026-09-01 2026-09-30
+2026-10 1951428 213763 2026-10-01 2026-10-31
+2026-11 1909750 208338 2026-11-01 2026-11-30
+stops 580800
