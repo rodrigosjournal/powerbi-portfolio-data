@@ -49,15 +49,18 @@ createOrReplace
 		measure 'Text weekend days' = FORMAT([Weekend days counted], "0")
 			displayFolder: 1 Period and update\Texts and colours
 
-		measure 'Text timetable' =
+		measure 'Text timetable' = "These trains are from the " & MAX(period[timetable]) & " timetable."
+			displayFolder: 1 Period and update\Texts and colours
+
+		measure 'Text new timetable' =
 				VAR n = MAX(period[new_timetable])
 				RETURN
-				  "These trains are from the " & MAX(period[timetable]) & " timetable."
-				    & IF(
-				        NOT ISBLANK(n),
-				        " A new timetable started on " & FORMAT(n, "d mmmm yyyy", "en-US")
-				          & ", so some times have changed."
-				      )
+				  IF(
+				    NOT ISBLANK(n),
+				    "A new timetable started on " & FORMAT(n, "d mmmm yyyy", "en-US")
+				      & ". Some times have changed.",
+				    " "
+				  )
 			displayFolder: 1 Period and update\Texts and colours
 
 		measure 'Text not counted' =
@@ -771,6 +774,14 @@ createOrReplace
 			formatString: 0
 			displayFolder: 5 Last day\Numbers
 
+		measure 'Axis low' = -0.05 * [Day top]
+			formatString: 0
+			displayFolder: 5 Last day\Numbers
+
+		measure 'Axis high' = 1.18 * [Day top]
+			formatString: 0
+			displayFolder: 5 Last day\Numbers
+
 		measure 'Minutes late' =
 				IF(
 				  [One route] = 1 && [Day trains] > 0,
@@ -796,27 +807,35 @@ createOrReplace
 			displayFolder: 5 Last day\Texts and colours
 
 		measure 'Longest delays' =
-				VAR d = [Last day]
-				VAR t =
-				  CALCULATETABLE(
-				    FILTER(ADDCOLUMNS(ALL(dim_time), "x", [Day longest delay]), NOT ISBLANK([x])),
-				    REMOVEFILTERS(dim_type)
-				  )
-				VAR s = SELECTCOLUMNS(TOPN(4, t, [x], DESC, dim_time[dep], ASC), "dep", dim_time[dep])
+				VAR x = [Day longest delay]
+				VAR p = SELECTEDVALUE(dim_time[dep])
 				RETURN
-				  IF([One route] = 1 && SELECTEDVALUE(dim_time[dep]) IN s, [Day longest delay])
+				  IF(
+				    [One route] = 1 && NOT ISBLANK(x) && NOT ISBLANK(p),
+				    VAR t = FILTER(ADDCOLUMNS(ALL(dim_time), "x", [Day longest delay]), NOT ISBLANK([x]))
+				    VAR s = SELECTCOLUMNS(TOPN(4, t, [x], DESC, dim_time[dep], ASC), "dep", dim_time[dep])
+				    RETURN
+				      IF(p IN s, x)
+				  )
 			formatString: 0" min"
 			displayFolder: 5 Last day\Numbers
 
-		measure 'Normally on time' =
-				IF(
-				  NOT ISBLANK([Longest delays]),
-				  IF(
-				    CALCULATE([Trains], REMOVEFILTERS(dim_type)) >= 20,
-				    CALCULATE([Normal on time], REMOVEFILTERS(dim_type))
-				  )
-				)
+		measure 'Normally on time' = IF(NOT ISBLANK([Longest delays]), IF([Trains] >= 20, [Normal on time]))
 			formatString: 0%
+			displayFolder: 5 Last day\Numbers
+
+		measure 'Delayed train' =
+				VAR d = [Last day]
+				RETURN
+				  IF(
+				    NOT ISBLANK([Longest delays]),
+				    CALCULATE(
+				      MAXX(SUMMARIZE(fact_trip, dim_type[type]), dim_type[type]),
+				      REMOVEFILTERS(dim_date),
+				      dim_date[date] = d,
+				      fact_trip[result_no] <> 5
+				    )
+				  )
 			displayFolder: 5 Last day\Numbers
 
 		measure 'Netherlands on time' =
