@@ -3,6 +3,7 @@
   trips_YYYY-MM.csv.gz  one row per direct train between two stations of config/train_stations.csv
   days_YYYY-MM.csv      one row per day: arrivals of all trains at Dutch stations, late and cancelled
   routes.csv, types.csv numbers used in the trips files, so that these stay small
+  files.csv             the files above with their first and last day, so that Power BI knows what to read
   updated.csv           time of the last successful run and the last day in the data
 
 The archive publishes a month in the first days of the next month. Nothing is estimated: a train without a time is left out.
@@ -97,6 +98,14 @@ def add_month(month, stations, dutch):
     print(f"{month}: {len(t)} trips, {t['route'].nunique()} routes, {n['arrivals'].sum()} arrivals")
 
 
+def file_list():
+    rows = []
+    for p in sorted([*OUT.glob("trips_*.csv.gz"), *OUT.glob("days_*.csv")]):
+        d = pd.read_csv(p, usecols=["date"])["date"]
+        rows.append({"file": p.name, "kind": p.name.split("_")[0], "first": d.min(), "last": d.max()})
+    return pd.DataFrame(rows)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     now = pd.Timestamp.now(tz=ZONE)
@@ -112,7 +121,9 @@ def main():
                 if month != todo[-1] or "404" not in str(e):
                     raise
                 print(f"{month}: not published yet")
-    last = max(pd.read_csv(p)["date"].max() for p in OUT.glob("days_*.csv"))
+    files = file_list()
+    write_csv(files, OUT / "files.csv")
+    last = files.loc[files["kind"].eq("trips"), "last"].max()
     write_csv(pd.DataFrame([{"table": "archive", "updated_utc": now.tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%SZ"),
                              "updated_dutch_time": now.strftime("%Y-%m-%d %H:%M"), "data_until": last}]), OUT / "updated.csv")
 
