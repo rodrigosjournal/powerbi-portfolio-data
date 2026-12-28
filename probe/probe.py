@@ -1,19 +1,16 @@
-"""One-time search in the CBS catalogue: home size, type and price per m2. Side branch only."""
+"""One-time look: official WOZ value and average size of all homes, per municipality. Side branch only."""
 import json, sys
 from pathlib import Path
 sys.path.insert(0, "scripts")
 from common import http
-out = Path("probe/out"); out.mkdir(parents=True, exist_ok=True)
-seen = {}
-for w in ["oppervlakte", "koopwoningen", "Koopwoningen", "verkoopprij", "woningtype", "vierkante meter", "m2", "WOZ", "Voorraad woningen"]:
+out = Path("probe/out"); C = "https://opendata.cbs.nl/ODataApi/OData/"
+def save(n, u, **p):
     try:
-        r = http("GET", "https://opendata.cbs.nl/ODataCatalog/Tables", params={"$format": "json", "$filter": f"substringof('{w}',Title) or substringof('{w}',ShortDescription)", "$select": "Identifier,Title,Modified,Period"})
-        for t in r.json()["value"]: seen[t["Identifier"]] = t
-    except Exception as e: print("FAILED", w, str(e)[:150])
-for t in sorted(seen.values(), key=lambda t: t["Modified"], reverse=True):
-    if t["Modified"] >= "2024": print(t["Identifier"], "|", t["Title"], "|", t["Period"], "|", t["Modified"][:10])
-for i in ["82550NED", "85791NED", "85036NED"]:
-    try:
-        d = http("GET", f"https://opendata.cbs.nl/ODataApi/OData/{i}/DataProperties").json()["value"]
-        print("==", i, [(x["Key"], x["Title"], x.get("Unit")) for x in d])
-    except Exception as e: print("FAILED", i, str(e)[:150])
+        r = http("GET", C + u, params=p or None); (out / n).write_bytes(r.content); print("ok", n, len(r.content))
+    except Exception as e: print("FAILED", n, str(e)[:200])
+for d in ["Eigendom", "Perioden", "TableInfos"]: save(f"woz_{d}.json", f"85036NED/{d}")
+for d in ["Woningtype", "Bouwjaarklasse", "Perioden", "TableInfos"]: save(f"size_{d}.json", f"82550NED/{d}")
+save("woz.json", "85036NED/TypedDataSet", **{"$filter": "Perioden eq '2026JJ00'"})
+tot = json.loads((out / "size_Bouwjaarklasse.json").read_text())["value"][0]["Key"]
+save("size.json", "82550NED/TypedDataSet", **{"$filter": f"Perioden eq '2026JJ00' and Bouwjaarklasse eq '{tot}'"})
+for d in ["TableInfos", "DataProperties"]: save(f"k86079_{d}.json", f"86079NED/{d}")
