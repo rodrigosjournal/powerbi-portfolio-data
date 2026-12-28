@@ -1,34 +1,22 @@
-"""One-time look at free train data. Side branch only."""
-import sys, collections, time
+"""One-time look at the train archive. Side branch only. Source: Rijden de Treinen, CC BY 4.0."""
+import io, sys
 from pathlib import Path
-import requests
-from google.transit import gtfs_realtime_pb2 as g
+import pandas as pd, requests
 H = {"User-Agent": "powerbi-portfolio-data/1.0 (rodrigofloresayala.com; contact@rodrigofloresayala.com)"}
 out = Path("probe/out"); out.mkdir(parents=True, exist_ok=True)
-def get(u, **k):
-    try:
-        r = requests.get(u, headers=H, timeout=60, **k); print(r.status_code, u, len(r.content), r.headers.get("last-modified")); return r
-    except Exception as e: print("FAILED", u, str(e)[:160])
-for u in ["http://gtfs.ovapi.nl/", "http://gtfs.ovapi.nl/README", "http://gtfs.ovapi.nl/nl/"]:
-    r = get(u)
-    if r is not None and r.ok: print(r.text[:2500])
-r = get("http://gtfs.ovapi.nl/nl/trainUpdates.pb")
-if r is not None and r.ok:
-    (out / "trainUpdates.pb").write_bytes(r.content)
-    f = g.FeedMessage(); f.ParseFromString(r.content)
-    print("made", time.strftime("%F %T", time.gmtime(f.header.timestamp)), "entities", len(f.entity))
-    c = collections.Counter(); days = collections.Counter(); past = 0; now = f.header.timestamp
-    for e in f.entity:
-        t = e.trip_update; days[t.trip.start_date] += 1; c[t.trip.schedule_relationship] += 1
-        past += sum(1 for s in t.stop_time_update if 0 < s.departure.time < now)
-    print("days", days, "trip status", c, "stops already passed", past)
-    for e in f.entity[:2]: print(str(e)[:1800])
-for u in ["http://gtfs.ovapi.nl/nl/gtfs-nl.zip"]:
-    try:
-        r = requests.head(u, headers=H, timeout=60, allow_redirects=True); print("HEAD", r.status_code, u, r.headers.get("content-length"), r.headers.get("last-modified"))
-    except Exception as e: print("FAILED", u, str(e)[:160])
-for m in ("2026-11", "2026-12"):
-    for u in (f"https://opendata.rijdendetreinen.nl/public/services/services-{m}.csv.gz",):
-        try:
-            r = requests.head(u, headers=H, timeout=60); print("HEAD", r.status_code, u, r.headers.get("content-length"), r.headers.get("last-modified"))
-        except Exception as e: print("FAILED", u, str(e)[:160])
+ST = ["ASD", "ZD", "SHL", "UT", "LEDN", "GVC", "RTD", "HLM"]
+trips, days = [], []
+for m in ("2026-09", "2026-10", "2026-11"):
+    r = requests.get(f"https://opendata.rijdendetreinen.nl/public/services/services-{m}.csv.gz", headers=H, timeout=300); r.raise_for_status()
+    d = pd.read_csv(io.BytesIO(r.content), compression="gzip", low_memory=False)
+    if m == "2026-09":
+        print(d.dtypes); print(d.head(4).T.to_string())
+        print(d["Service:Type"].value_counts().head(20)); print(d["Service:Company"].value_counts().head(12))
+    print(m, len(d), d["Service:RDT-ID"].nunique(), d["Service:Date"].min(), d["Service:Date"].max())
+    c = {k: k.split(":")[1].lower().replace(" ", "_") for k in d.columns}
+    arr = d[d["Stop:Arrival time"].notna()]
+    g = arr.assign(x=arr["Stop:Arrival cancelled"].astype(str).str.lower().eq("true"), dl=pd.to_numeric(arr["Stop:Arrival delay"], errors="coerce").fillna(0))
+    days.append(g.groupby("Service:Date").agg(arrivals=("x", "size"), cancelled=("x", "sum"), late3=("dl", lambda v: (v >= 3).sum()), late5=("dl", lambda v: (v >= 5).sum())).reset_index())
+    s = d[d["Stop:Station code"].isin(ST)]
+    trips.append(s[["Service:RDT-ID", "Service:Date", "Service:Type", "Service:Company", "Service:Train number", "Stop:RDT-ID", "Stop:Station code", "Stop:Station name", "Stop:Arrival time", "Stop:Arrival delay", "Stop:Arrival cancelled", "Stop:Departure time", "Stop:Departure delay", "Stop:Departure cancelled"]])
+t = pd.concat(trips); t.to_csv(out / "stops.csv.gz", index=False); pd.concat(days).to_csv(out / "days.csv", index=False); print("stops", len(t))
