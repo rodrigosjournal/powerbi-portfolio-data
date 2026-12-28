@@ -1,0 +1,26 @@
+createOrReplace
+
+	relationship trip_date
+		fromColumn: fact_trip.date
+		toColumn: dim_date.date
+
+	relationship trip_route
+		fromColumn: fact_trip.route
+		toColumn: dim_route.route
+
+	relationship trip_time
+		fromColumn: fact_trip.dep
+		toColumn: dim_time.dep
+
+	relationship trip_type
+		fromColumn: fact_trip.type_no
+		toColumn: dim_type.type_no
+
+	relationship trip_result
+		fromColumn: fact_trip.result_no
+		toColumn: dim_result.result_no
+
+	relationship day_date
+		fromColumn: fact_day.date
+		toColumn: dim_date.date
+
