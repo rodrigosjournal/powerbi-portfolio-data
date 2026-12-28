@@ -18,7 +18,7 @@ createOrReplace
 				CALCULATE(
 				  COUNTROWS(dim_date),
 				  REMOVEFILTERS(dim_date),
-				  dim_date[in_period] = 1,
+				  dim_date[counted] = 1,
 				  dim_date[days] = "Mon–Fri"
 				)
 			formatString: 0
@@ -28,7 +28,7 @@ createOrReplace
 				CALCULATE(
 				  COUNTROWS(dim_date),
 				  REMOVEFILTERS(dim_date),
-				  dim_date[in_period] = 1,
+				  dim_date[counted] = 1,
 				  dim_date[days] = "Sat–Sun"
 				)
 			formatString: 0
@@ -60,11 +60,23 @@ createOrReplace
 				      )
 			displayFolder: 1 Period and update\Texts and colours
 
+		measure 'Text not counted' =
+				VAR t = FILTER(dim_date, dim_date[in_period] = 1 && dim_date[counted] = 0)
+				RETURN
+				  IF(
+				    COUNTROWS(t) > 0,
+				    "Not counted: "
+				      & CONCATENATEX(t, FORMAT(dim_date[date], "d mmm", "en-US"), ", ", dim_date[date])
+				      & " (more than half of all trains cancelled)",
+				    " "
+				  )
+			displayFolder: 1 Period and update\Texts and colours
+
 		measure 'Late limit' = SELECTEDVALUE(late_from[minutes], 3)
 			formatString: 0
 			displayFolder: 2 On time\Numbers
 
-		measure 'Trains' = CALCULATE(COUNTROWS(fact_trip), KEEPFILTERS(dim_date[in_period] = 1))
+		measure 'Trains' = CALCULATE(COUNTROWS(fact_trip), KEEPFILTERS(dim_date[counted] = 1))
 			formatString: #,##0
 			displayFolder: 2 On time\Numbers
 
@@ -95,12 +107,12 @@ createOrReplace
 				)
 			displayFolder: 2 On time\Texts and colours
 
-		measure 'Days this train ran' = CALCULATE(DISTINCTCOUNT(fact_trip[date]), KEEPFILTERS(dim_date[in_period] = 1))
+		measure 'Days this train ran' = CALCULATE(DISTINCTCOUNT(fact_trip[date]), KEEPFILTERS(dim_date[counted] = 1))
 			formatString: 0
 			displayFolder: 3 Which train\Numbers
 
 		measure 'Minimum days' =
-				VAR d = CALCULATE(COUNTROWS(dim_date), KEEPFILTERS(dim_date[in_period] = 1))
+				VAR d = CALCULATE(COUNTROWS(dim_date), KEEPFILTERS(dim_date[counted] = 1))
 				RETURN
 				  MAX(d / 2, IF(SELECTEDVALUE(dim_date[days]) = "Sat–Sun", 8, 20))
 			formatString: 0.0
@@ -487,7 +499,7 @@ createOrReplace
 			displayFolder: 3 Which train\Numbers
 
 		measure 'Note weeks' =
-				VAR w = CALCULATETABLE(VALUES(dim_date[week_start]), dim_date[in_period] = 1)
+				VAR w = CALCULATETABLE(VALUES(dim_date[week_start]), dim_date[counted] = 1)
 				VAR a = CALCULATE([On time], TOPN(4, w, dim_date[week_start], ASC))
 				VAR b = CALCULATE([On time], TOPN(4, w, dim_date[week_start], DESC))
 				RETURN
