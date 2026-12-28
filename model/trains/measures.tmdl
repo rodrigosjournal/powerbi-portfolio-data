@@ -149,7 +149,7 @@ createOrReplace
 			formatString: 0%
 			displayFolder: 3 Which train\Numbers
 
-		measure 'Highest departure' =
+		measure 'Trains sharing highest' =
 				VAR a = [Leave after]
 				VAR b = [Leave before]
 				VAR t =
@@ -169,11 +169,11 @@ createOrReplace
 				    REMOVEFILTERS(dim_result)
 				  )
 				RETURN
-				  MAXX(TOPN(1, t, [v], DESC, dim_time[dep], ASC), dim_time[dep])
+				  COUNTROWS(TOPN(1, t, [v], DESC))
 			formatString: 0
 			displayFolder: 3 Which train\Numbers
 
-		measure 'Lowest departure' =
+		measure 'Trains sharing lowest' =
 				VAR a = [Leave after]
 				VAR b = [Leave before]
 				VAR t =
@@ -193,7 +193,7 @@ createOrReplace
 				    REMOVEFILTERS(dim_result)
 				  )
 				RETURN
-				  MAXX(TOPN(1, t, [v], ASC, dim_time[dep], DESC), dim_time[dep])
+				  COUNTROWS(TOPN(1, t, [v], ASC))
 			formatString: 0
 			displayFolder: 3 Which train\Numbers
 
@@ -217,7 +217,7 @@ createOrReplace
 				    REMOVEFILTERS(dim_result)
 				  )
 				RETURN
-				  MAXX(TOPN(1, t, [v], DESC, dim_time[dep], ASC), [v])
+				  MAXX(TOPN(1, t, [v], DESC), [v])
 			formatString: 0%
 			displayFolder: 3 Which train\Numbers
 
@@ -241,7 +241,7 @@ createOrReplace
 				    REMOVEFILTERS(dim_result)
 				  )
 				RETURN
-				  MAXX(TOPN(1, t, [v], ASC, dim_time[dep], DESC), [v])
+				  MAXX(TOPN(1, t, [v], ASC), [v])
 			formatString: 0%
 			displayFolder: 3 Which train\Numbers
 
@@ -312,8 +312,21 @@ createOrReplace
 				    ),
 				    REMOVEFILTERS(dim_result)
 				  )
+				VAR x = TOPN(1, t, [v], DESC)
+				VAR n = COUNTROWS(x)
+				VAR one = MAXX(TOPN(1, x, dim_time[dep], ASC), dim_time[leaves_at])
+				VAR other = MAXX(TOPN(1, x, dim_time[dep], DESC), dim_time[leaves_at])
 				RETURN
-				  COALESCE(MAXX(TOPN(1, t, [v], DESC, dim_time[dep], ASC), dim_time[leaves_at]), "–")
+				  SWITCH(
+				    TRUE(),
+				    n = 0,
+				    "–",
+				    n = 1,
+				    one,
+				    n = 2,
+				    one & " and " & other,
+				    one & " and " & n - 1 & " more"
+				  )
 			displayFolder: 3 Which train\Texts and colours
 
 		measure 'Lowest train' =
@@ -335,8 +348,21 @@ createOrReplace
 				    ),
 				    REMOVEFILTERS(dim_result)
 				  )
+				VAR x = TOPN(1, t, [v], ASC)
+				VAR n = COUNTROWS(x)
+				VAR one = MAXX(TOPN(1, x, dim_time[dep], ASC), dim_time[leaves_at])
+				VAR other = MAXX(TOPN(1, x, dim_time[dep], DESC), dim_time[leaves_at])
 				RETURN
-				  COALESCE(MAXX(TOPN(1, t, [v], ASC, dim_time[dep], DESC), dim_time[leaves_at]), "–")
+				  SWITCH(
+				    TRUE(),
+				    n = 0,
+				    "–",
+				    n = 1,
+				    one,
+				    n = 2,
+				    one & " and " & other,
+				    one & " and " & n - 1 & " more"
+				  )
 			displayFolder: 3 Which train\Texts and colours
 
 		measure 'Card highest' =
@@ -358,11 +384,12 @@ createOrReplace
 				    ),
 				    REMOVEFILTERS(dim_result)
 				  )
-				VAR x = TOPN(1, t, [v], DESC, dim_time[dep], ASC)
+				VAR x = TOPN(1, t, [v], DESC)
 				RETURN
 				  IF(
 				    COUNTROWS(t) > 0,
-				    FORMAT(MAXX(x, [v]), "0%", "en-US") & " on time, " & MAXX(x, [n]) & " trains counted",
+				    FORMAT(MAXX(x, [v]), "0%", "en-US") & " on time, " & SUMX(x, [n])
+				      & " trains counted" & IF(COUNTROWS(x) > 1, " together", ""),
 				    " "
 				  )
 			displayFolder: 3 Which train\Texts and colours
@@ -386,11 +413,12 @@ createOrReplace
 				    ),
 				    REMOVEFILTERS(dim_result)
 				  )
-				VAR x = TOPN(1, t, [v], ASC, dim_time[dep], DESC)
+				VAR x = TOPN(1, t, [v], ASC)
 				RETURN
 				  IF(
 				    COUNTROWS(t) > 0,
-				    FORMAT(MAXX(x, [v]), "0%", "en-US") & " on time, " & MAXX(x, [n]) & " trains counted",
+				    FORMAT(MAXX(x, [v]), "0%", "en-US") & " on time, " & SUMX(x, [n])
+				      & " trains counted" & IF(COUNTROWS(x) > 1, " together", ""),
 				    " "
 				  )
 			displayFolder: 3 Which train\Texts and colours
@@ -434,8 +462,8 @@ createOrReplace
 				  IF(
 				    ISBLANK([Share highest]),
 				    "No regular direct trains at this time",
-				    "The " & [Highest train] & " was most often on time: "
-				      & FORMAT([Share highest], "0%", "en-US")
+				    "The " & [Highest train] & IF([Trains sharing highest] > 1, " were", " was")
+				      & " most often on time: " & FORMAT([Share highest], "0%", "en-US")
 				  )
 				)
 			displayFolder: 3 Which train\Texts and colours
@@ -476,9 +504,9 @@ createOrReplace
 				    REMOVEFILTERS(dim_result)
 				  )
 				VAR c = SELECTEDVALUE(compare[no])
-				VAR hi = MAXX(TOPN(1, t, [v], DESC, dim_time[dep], ASC), dim_time[dep])
-				VAR lo = MAXX(TOPN(1, t, [v], ASC, dim_time[dep], DESC), dim_time[dep])
-				VAR s = FILTER(t, c = 2 || (c = 1 && dim_time[dep] = hi) || (c = 3 && dim_time[dep] = lo))
+				VAR hi = MAXX(t, [v])
+				VAR lo = MINX(t, [v])
+				VAR s = FILTER(t, c = 2 || (c = 1 && [v] = hi) || (c = 3 && [v] = lo))
 				RETURN
 				  DIVIDE(SUMX(s, [Trains]), SUMX(s, [n]))
 			formatString: 0%
