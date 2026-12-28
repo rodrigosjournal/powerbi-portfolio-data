@@ -6,10 +6,12 @@ let
     LastDay = List.Max(Updated[data_until]),
     Starts = Table.Sort(Table.TransformColumnTypes(Read("config/timetables.csv"), {{"start_date", type date}, {"timetable", type text}}, "en-US"), {{"start_date", Order.Ascending}}),
     Now = Table.Last(Table.SelectRows(Starts, each [start_date] <= LastDay)),
-    // Weekdays with data since the last timetable change. 25 weekdays = 5 weeks, so also 10 weekend days
+    // Weekdays with data since the last timetable change. 25 weekdays = 5 weeks
+    Days = Table.Combine(List.Transform(Table.SelectRows(Read("data/trains/files.csv"), each [kind] = "days")[file], each Table.SelectColumns(Read("data/trains/" & _), {"date"}))),
+    Dates = Table.TransformColumnTypes(Days, {{"date", type date}}, "en-US")[date],
     FirstFile = #date(2026, 9, 1),
     Since = List.Max({Now[start_date], FirstFile}),
-    Weekdays = List.Count(List.Select(List.Dates(Since, Duration.Days(LastDay - Since) + 1, #duration(1, 0, 0, 0)), each Date.DayOfWeek(_, Day.Monday) < 5)),
+    Weekdays = List.Count(List.Select(List.Distinct(Dates), each _ >= Since and Date.DayOfWeek(_, Day.Monday) < 5)),
     Enough = Weekdays >= 25,
     Used = if Enough then Now else Table.Last(Table.SelectRows(Starts, each [start_date] < Now[start_date])),
     Last = if Enough then LastDay else Date.AddDays(Now[start_date], -1),

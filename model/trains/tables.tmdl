@@ -87,7 +87,7 @@ createOrReplace
 
 	ref table dim_date
 
-		column counted = IF(dim_date[in_period] = 1 && DIVIDE(SUMX(RELATEDTABLE(fact_day), fact_day[cancelled]), SUMX(RELATEDTABLE(fact_day), fact_day[arrivals]), 0) <= 0.5, 1, 0)
+		column counted = IF(dim_date[in_period] = 1 && SUMX(RELATEDTABLE(fact_day), fact_day[arrivals]) > 0 && DIVIDE(SUMX(RELATEDTABLE(fact_day), fact_day[cancelled]), SUMX(RELATEDTABLE(fact_day), fact_day[arrivals]), 0) <= 0.5, 1, 0)
 			dataType: int64
 			summarizeBy: none
 

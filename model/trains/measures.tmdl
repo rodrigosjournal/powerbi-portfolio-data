@@ -64,15 +64,22 @@ createOrReplace
 			displayFolder: 1 Period and update\Texts and colours
 
 		measure 'Text not counted' =
-				VAR t = FILTER(dim_date, dim_date[in_period] = 1 && dim_date[counted] = 0)
+				VAR p = FILTER(dim_date, dim_date[in_period] = 1 && dim_date[counted] = 0)
+				VAR c = FILTER(p, CALCULATE(SUM(fact_day[arrivals])) > 0)
+				VAR n = FILTER(p, CALCULATE(SUM(fact_day[arrivals])) + 0 = 0)
 				RETURN
 				  IF(
-				    COUNTROWS(t) > 0,
-				    "Not counted: "
-				      & CONCATENATEX(t, FORMAT(dim_date[date], "d mmm", "en-US"), ", ", dim_date[date])
-				      & " (more than half of all trains cancelled)",
-				    " "
-				  )
+				        COUNTROWS(c) > 0,
+				        "Not counted: "
+				          & CONCATENATEX(c, FORMAT(dim_date[date], "d mmm", "en-US"), ", ", dim_date[date])
+				          & " (more than half of all trains cancelled) ",
+				        " "
+				      )
+				    & IF(
+				        COUNTROWS(n) > 0,
+				        "No data: "
+				          & CONCATENATEX(n, FORMAT(dim_date[date], "d mmm", "en-US"), ", ", dim_date[date])
+				      )
 			displayFolder: 1 Period and update\Texts and colours
 
 		measure 'Late limit' = SELECTEDVALUE(late_from[minutes], 3)
