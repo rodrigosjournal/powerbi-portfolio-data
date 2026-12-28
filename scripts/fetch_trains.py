@@ -3,10 +3,11 @@
   trips_YYYY-MM.csv.gz  one row per direct train between two stations of config/train_stations.csv
   days_YYYY-MM.csv      one row per day: arrivals of all trains at Dutch stations, late and cancelled
   routes.csv, types.csv numbers used in the trips files, so that these stay small
+  live_check.csv        how our own daily results (live_trains.py) compare with the archive, for days that are in both
   files.csv             the files above with their first and last day, so that Power BI knows what to read
   updated.csv           time of the last successful run and the last day in the data
 
-The archive publishes a month in the first days of the next month. Nothing is estimated: a train without a time is left out.
+The archive publishes a month in the first days of the next month. Until then live_trains.py adds the days one by one. Nothing is estimated: a train without a time is left out.
 """
 import io
 import sys
@@ -98,12 +99,47 @@ def add_month(month, stations, dutch):
     print(f"{month}: {len(t)} trips, {t['route'].nunique()} routes, {n['arrivals'].sum()} arrivals")
 
 
+def replace_live(month):
+    """The archive has the month now: compare our own daily results with it, then remove them."""
+    live = OUT / f"trips_live_{month}.csv.gz"
+    if live.exists():
+        key = ["date", "route", "minute", "type_no"]
+        a, b = (read(n).drop_duplicates(key, keep=False) for n in (f"trips_{month}.csv.gz", live.name))
+        a = a[a["date"].isin(b["date"])]
+        m = a.merge(b, on=key, how="outer", suffixes=("", "_live"), indicator=True)
+        both = m["_merge"].eq("both")
+        on_time = lambda x: m[f"delay{x}"].lt(3) & m[f"cancelled{x}"].eq(0)
+        m = m.assign(archive=m["_merge"].ne("right_only"), live=m["_merge"].ne("left_only"), both=both, same_cancelled=both & m["cancelled"].eq(m["cancelled_live"]),
+                     same_on_time=both & on_time("").eq(on_time("_live")), within_1_min=both & (m["delay"] - m["delay_live"]).abs().le(1))
+        cols = ["archive", "live", "both", "same_cancelled", "same_on_time", "within_1_min"]
+        check = m.groupby("date", as_index=False)[cols].sum()
+        old = read("live_check.csv")
+        write_csv(pd.concat([old, check], ignore_index=True), OUT / "live_check.csv")
+        print(check.to_string())
+    for p in (live, OUT / f"days_live_{month}.csv"):
+        p.unlink(missing_ok=True)
+
+
 def file_list():
     rows = []
     for p in sorted([*OUT.glob("trips_*.csv.gz"), *OUT.glob("days_*.csv")]):
         d = pd.read_csv(p, usecols=["date"])["date"]
         rows.append({"file": p.name, "kind": p.name.split("_")[0], "first": d.min(), "last": d.max()})
-    return pd.DataFrame(rows)
+    files = pd.DataFrame(rows)
+    # Our own daily results only count when they follow the archive: a gap of weeks would look like days without trains
+    live = files["file"].str.contains("_live_")
+    end = pd.Timestamp(files.loc[~live, "last"].max())
+    return files[~live | pd.to_datetime(files["first"]).le(end + pd.Timedelta(days=4))].reset_index(drop=True)
+
+
+def write_lists(source):
+    """files.csv, and in updated.csv the row of this source."""
+    files, now = file_list(), pd.Timestamp.now(tz=ZONE)
+    write_csv(files, OUT / "files.csv")
+    row = pd.DataFrame([{"table": source, "updated_utc": now.tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%SZ"),
+                         "updated_dutch_time": now.strftime("%Y-%m-%d %H:%M"), "data_until": files.loc[files["kind"].eq("trips"), "last"].max()}])
+    old = read("updated.csv")
+    write_csv(pd.concat([old[old["table"].ne(source)] if len(old) else old, row], ignore_index=True).sort_values("table"), OUT / "updated.csv")
 
 
 def main():
@@ -117,15 +153,12 @@ def main():
         for month in todo:
             try:
                 add_month(month, stations, dutch)
+                replace_live(month)
             except RuntimeError as e:  # the newest month is not published yet
                 if month != todo[-1] or "404" not in str(e):
                     raise
                 print(f"{month}: not published yet")
-    files = file_list()
-    write_csv(files, OUT / "files.csv")
-    last = files.loc[files["kind"].eq("trips"), "last"].max()
-    write_csv(pd.DataFrame([{"table": "archive", "updated_utc": now.tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%SZ"),
-                             "updated_dutch_time": now.strftime("%Y-%m-%d %H:%M"), "data_until": last}]), OUT / "updated.csv")
+    write_lists("archive")
 
 
 if __name__ == "__main__":

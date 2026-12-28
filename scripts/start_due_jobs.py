@@ -8,6 +8,7 @@ from common import http
 API = "https://api.github.com/repos/{repo}/actions/workflows/{job}/{what}"
 PLANNED = {  # UTC
     "refresh-energy.yml": [time(4, 17), time(15, 17)],
+    "live-trains.yml": [time(3, 30)],  # the last trains of the day before have arrived
     "refresh-trains.yml": [time(4, 37)],
 }
 
