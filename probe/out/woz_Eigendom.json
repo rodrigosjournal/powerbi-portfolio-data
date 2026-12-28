@@ -1,0 +1,13 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/85036NED/$metadata#Cbs.OData.WebAPI.Eigendom","value":[
+    {
+      "Key":"T001132","Title":"Totaal","Description":"Woning; de kleinste binnen \u00e9\u00e9n of meer panden gelegen en voor woondoeleinden geschikte eenheid van gebruik, ontsloten via een eigen toegang vanaf de openbare weg, een erf of een gedeelde verkeersruimte.\r\nVoorbeelden zijn vrijstaande woningen, eengezinswoningen, flat- of portiekwoningen, studentenhuizen.\r\nAlle verblijfsobjecten in de Basisregistratie Adressen en Gebouwen (BAG)met minimaal een woonfunctie en eventueel een of meer andere gebruiksfuncties worden als woning aangemerkt.","CategoryGroupID":null
+    },{
+      "Key":"1014800","Title":"Koopwoningen","Description":"Woningen die eigendom zijn van de (toekomstige) bewoner(s) of in gebruik als tweede woning.","CategoryGroupID":null
+    },{
+      "Key":"A047047","Title":"Huurwoning in bezit woningcorporatie","Description":"Huurwoningen in eigendom van 'toegelaten instellingen volkshuisvesting'. Het betreft het aantal huurwoningen waarvan is vastgesteld dat de eigenaar een toegelaten instelling is. Het betreft niet het aantal sociale huurwoningen, omdat er alleen is vastgesteld wie de eigenaar is en er niet is gekeken naar de hoogte van de huurprijs.\r\nToegelaten instellingen: woningbouwvereniging, woningstichting, woningcorporatie. \r\nSociale huurwoningen: woningen met een huur onder de liberalisatiegrens.","CategoryGroupID":null
+    },{
+      "Key":"A047048","Title":"Eigendom overige verhuurders","Description":"Een huurwoning in eigendom van onder andere bedrijven, particulieren en institutionele beleggers. Huurwoningen waarvan het eigendom wel kon worden vastgesteld maar de eigenaar niet vallen hier ook onder. \r\nBedrijven: alle instellingen met een bedrijfsmatig karakter zoals bv's en nv's, zelfstandige ondernemers, makelaars en vastgoedhandelsmaatschappijen.\r\nParticulieren: alle natuurlijke personen.\r\nInstitutionele beleggers: pensioenfondsen, beurs-, beleggings- en verzekeringsmaatschappijen.","CategoryGroupID":null
+    }
+  ]
+}

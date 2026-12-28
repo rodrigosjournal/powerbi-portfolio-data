@@ -1,0 +1,11 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/82550NED/$metadata#Cbs.OData.WebAPI.Woningtype","value":[
+    {
+      "Key":"T001100","Title":"Totaal","Description":"Eengezinswoningen en meergezinswoningen totaal","CategoryGroupID":null
+    },{
+      "Key":"ZW10290","Title":"Eengezinswoning","Description":"Elke woning die tevens een geheel pand vormt. Hieronder vallen vrijstaande woningen, aaneengebouwde woningen, zoals twee onder \u00e9\u00e9n kap gebouwde hele huizen, boerderijen met woningen en voorts alle rijenhuizen.","CategoryGroupID":null
+    },{
+      "Key":"ZW10340","Title":"Meergezinswoning","Description":"Elke woning die samen met andere woonruimten c.q. bedrijfsruimten een geheel pand vormt. Hieronder vallen flats, galerij-, portiek-, beneden- en\r\nbovenwoningen, appartementen en woningen boven bedrijfsruimten, voor zover deze zijn voorzien van een buiten de bedrijfsruimte gelegen toegangsdeur.","CategoryGroupID":null
+    }
+  ]
+}

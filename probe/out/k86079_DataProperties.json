@@ -1,0 +1,19 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/86079NED/$metadata#Cbs.OData.WebAPI.DataProperties","value":[
+    {
+      "odata.type":"Cbs.OData.GeoDimension","ID":0,"Position":0,"ParentID":null,"Type":"GeoDimension","Key":"RegioS","Title":"Regio's","Description":"","MapYear":2015
+    },{
+      "odata.type":"Cbs.OData.Dimension","ID":1,"Position":1,"ParentID":null,"Type":"Dimension","Key":"Woningtype","Title":"Woningtype","Description":""
+    },{
+      "odata.type":"Cbs.OData.Dimension","ID":2,"Position":2,"ParentID":null,"Type":"Dimension","Key":"EigendomWoning","Title":"Eigendom woning","Description":""
+    },{
+      "odata.type":"Cbs.OData.Dimension","ID":3,"Position":3,"ParentID":null,"Type":"Dimension","Key":"Bouwjaar","Title":"Bouwjaar","Description":""
+    },{
+      "odata.type":"Cbs.OData.Dimension","ID":4,"Position":4,"ParentID":null,"Type":"Dimension","Key":"BewoningWoonruimte","Title":"Bewoning woonruimte","Description":""
+    },{
+      "odata.type":"Cbs.OData.TimeDimension","ID":5,"Position":5,"ParentID":null,"Type":"TimeDimension","Key":"Perioden","Title":"Perioden","Description":"","ReleasePolicy":false
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":6,"Position":6,"ParentID":null,"Type":"Topic","Key":"Woningvoorraad_1","Title":"Woningvoorraad","Description":"Aantal bewoonde woningen en niet-woningen in Nederland die er in de Basisregistraties Adressen en Gebouwen (BAG)  zitten, maar ook bewoonde objecten die buiten deze registratie vallen. \r\nDe bewoonde stand- en ligplaatsen zijn ook opgenomen in de tabel. Bij standplaatsen kan worden gedacht aan stacaravans. Bij ligplaatsen gaat het meestal om woonboten. ","Datatype":"Long","Unit":"aantal","Decimals":0,"Default":"Impossible","PresentationType":"Absolute"
+    }
+  ]
+}

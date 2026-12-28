@@ -1,0 +1,21 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/85036NED/$metadata#Cbs.OData.WebAPI.Perioden","value":[
+    {
+      "Key":"2019JJ00","Title":"2019","Description":"Definitieve cijfers \r\nDe WOZ-waarde van 2019 is de feitelijke waarde van het object op 1 januari 2018.","Status":"Definitief"
+    },{
+      "Key":"2020JJ00","Title":"2020","Description":"Definitieve cijfers \r\nDe WOZ-waarde van 2020 is de feitelijke waarde van het object op 1 januari 2019.","Status":"Definitief"
+    },{
+      "Key":"2021JJ00","Title":"2021","Description":"Definitieve cijfers \r\nDe WOZ-waarde van 2021 is de feitelijke waarde van het object op 1 januari 2020.","Status":"Definitief"
+    },{
+      "Key":"2022JJ00","Title":"2022","Description":"Definitieve cijfers\r\nDe WOZ-waarde van 2022 is de feitelijke waarde van het object op 1 januari 2021.","Status":"Definitief"
+    },{
+      "Key":"2023JJ00","Title":"2023","Description":"Definitieve cijfers\r\nDe WOZ-waarde van 2023 is de feitelijke waarde van het object op 1 januari 2022.","Status":"Definitief"
+    },{
+      "Key":"2024JJ00","Title":"2024","Description":"Definitieve cijfers.\r\nDe WOZ-waarde van 2024 is de feitelijke waarde van het object op 1 januari 2023.","Status":"Definitief"
+    },{
+      "Key":"2025JJ00","Title":"2025","Description":"Definitieve cijfers.\r\nDe WOZ-waarde van 2025 is de feitelijke waarde van het object op 1 januari 2024.","Status":"Definitief"
+    },{
+      "Key":"2026JJ00","Title":"2026","Description":"Definitieve cijfers.\r\nDe WOZ-waarde van 2026 is de feitelijke waarde van het object op 1 januari 2025.","Status":"Definitief"
+    }
+  ]
+}

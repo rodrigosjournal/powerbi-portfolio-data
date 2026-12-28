@@ -1,0 +1,35 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/82550NED/$metadata#Cbs.OData.WebAPI.Bouwjaarklasse","value":[
+    {
+      "Key":"T001018","Title":"Totaal","Description":"","CategoryGroupID":null
+    },{
+      "Key":"ZW10401","Title":"1000 tot 1850","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW10402","Title":"1850 tot 1905","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW10403","Title":"1905 tot 1925","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW10404","Title":"1925 tot 1945","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW25794","Title":"1945 tot 1955","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW25795","Title":"1955 tot 1965","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW10406","Title":"1965 tot 1975","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW10407","Title":"1975 tot 1985","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW10408","Title":"1985 tot 1995","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW10409","Title":"1995 tot 2005","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW25796","Title":"2005 tot 2015","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW25825","Title":"2015 tot 2025","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW25824","Title":"Vanaf 2025","Description":"De aanduiding van het bouwjaar van een pand, waarin een woning zich bevindt. Oorspronkelijk als het pand bouwkundig gereed is of wordt opgeleverd. Latere wijziging aan een pand leidt niet tot wijziging van het bouwjaar. Bij een verblijfobject dat in meerdere panden is gelegen, wordt het oudste bouwjaar genomen.","CategoryGroupID":null
+    },{
+      "Key":"ZW25798","Title":"Onbekend","Description":"Het bouwjaar is onbekend.","CategoryGroupID":null
+    }
+  ]
+}
