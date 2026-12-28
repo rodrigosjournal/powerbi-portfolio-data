@@ -1,0 +1,134 @@
+86258NED | Arbeidsdeelname; wijken en buurten, 2024 | 2025-12-18
+86296NED | Sociaal-economische status; scores per wijk en buurt, regio-indeling 2025 | 2026-06-03
+86092NED | Sociaal-economische status; scores per wijk en buurt, regio-indeling 2024 | 2025-03-19
+86328NED | Personen met een uitkering; soort uitkering, wijken en buurten 2026 | 2026-11-27
+86113NED | Personen met een uitkering; soort uitkering, wijken en buurten 2025 | 2026-06-12
+86003NED | Personen met een uitkering; soort uitkering, wijken en buurten 2024 | 2025-06-30
+83502NED | Bevolking; geslacht, leeftijd en viercijferige postcode, 1 januari | 2026-09-02
+83504NED | Bevolking; geslacht, positie huishouden, viercijferige postcode, 1 januari | 2026-09-09
+83505NED | Huishoudens; huishoudenssamenstelling en viercijferige postcode, 1 januari | 2026-09-09
+86393NED | Caribisch Nederland; overlast in buurt, persoonskenmerken | 2026-09-22
+86333NED | Energieverbruik particuliere woningen; woningtype, wijken en buurten, 2025 | 2026-08-31
+86159NED | Energieverbruik particuliere woningen; woningtype, wijken en buurten, 2024 | 2025-09-26
+85999NED | Energieverbruik particuliere woningen; woningtype, wijken en buurten, 2023 | 2025-09-26
+85697NED | Energieverbruik particuliere woningen; woningtype, wijken en buurten, 2022 | 2025-09-26
+86211NED | Bodemgebruik, wijk- en buurtcijfers 2022 | 2026-03-13
+86210NED | Bodemgebruik, wijk- en buurtcijfers 2020 | 2025-12-18
+86358NED | Kerncijfers wijken en buurten 2026 | 2026-10-15
+86165NED | Kerncijfers wijken en buurten 2025 | 2026-10-15
+85984NED | Kerncijfers wijken en buurten 2024 | 2026-10-15
+85618NED | Kerncijfers wijken en buurten 2023 | 2026-03-31
+85318NED | Kerncijfers wijken en buurten 2022 | 2025-03-27
+84799NED | Kerncijfers wijken en buurten 2020 | 2025-09-16
+86270NED | Nabijheid voorzieningen; afstand locatie, wijk- en buurtcijfers 2025 | 2026-10-23
+86134NED | Nabijheid voorzieningen; afstand locatie, wijk- en buurtcijfers 2024 | 2026-07-10
+85830NED | Nabijheid voorzieningen; afstand locatie, wijk- en buurtcijfers 2023 | 2025-03-28
+85560NED | Nabijheid voorzieningen; afstand locatie, wijk- en buurtcijfers 2022 | 2025-03-28
+85231NED | Nabijheid voorzieningen; afstand locatie, wijk- en buurtcijfers 2021 | 2025-03-28
+86232NED | Bevolking 15 tot 75 jaar; opleidingsniveau, wijken en buurten, 2024 | 2025-12-23
+86052NED | Bevolking 15 tot 75 jaar; opleidingsniveau, wijken en buurten, 2023 | 2025-01-10
+86345NED | Leefbaarheid en overlast in woonbuurt; regio | 2026-09-25
+86362NED | Wegvoertuigen actief 1 januari 2026; wijken en buurten (indeling 2026) | 2026-11-05
+86344NED | Leefbaarheid en overlast in woonbuurt; persoonskenmerken | 2026-09-25
+86489NED | Wegvoertuigen actief 1 januari 2025; wijken en buurten (indeling 2025) | 2026-12-04
+86490NED | Wegvoertuigen actief 1 januari 2024; wijken en buurten (indeling 2024) | 2026-12-04
+86089NED | Arbeidsdeelname; wijken en buurten, 2023 | 2025-12-18
+85814NED | Arbeidsdeelname; wijken en buurten, 2022 | 2025-02-14
+85586NED | Personen met een uitkering; soort uitkering, wijken en buurten 2023 | 2025-07-31
+85317NED | Personen met een uitkering; soort uitkering, wijken en buurten 2022 | 2025-07-31
+85042NED | Personen met een uitkering; soort uitkering, wijken en buurten 2021 | 2025-07-31
+85236NED | Motorvoertuigen actief; voertuigtype, postcode, regio, 1 januari, 2019-2023 | 2025-02-27
+== {'Identifier': '86358NED', 'Title': 'Kerncijfers wijken en buurten 2026'}
+    Woningvoorraad_36 | Woningvoorraad | aantal
+    NieuwbouwWoningen_37 | Nieuwbouw woningen  | aantal
+    NietWoningvoorraad_38 | Niet-woningvoorraad | aantal
+    NieuwbouwNietWoningen_39 | Nieuwbouw niet-woningen | aantal
+    GemiddeldeWOZWaardeVanWoningen_40 | Gemiddelde WOZ-waarde van woningen | x 1 000 euro
+     | Woningen naar type | None
+    PercentageEengezinswoning_41 | Percentage eengezinswoning | %
+    PercentageTussenwoningEengezins_42 | Percentage tussenwoning (eengezins) | %
+    PercentageHoekwoningEengezins_43 | Percentage hoekwoning (eengezins) | %
+    PercentageTweeOnderEenKapWoningEe_44 | Percentage twee-onder-één-kap-woning (ee | %
+    PercentageVrijstaandeWoningEengezins_45 | Percentage vrijstaande woning (eengezins | %
+    PercentageMeergezinswoning_46 | Percentage meergezinswoning | %
+    OnbewoondeWoningen_47 | Onbewoonde woningen | %
+     | Woningen naar eigendom | None
+    Koopwoningen_48 | Koopwoningen | %
+     | Huurwoningen | None
+    HuurwoningenTotaal_49 | Huurwoningen totaal | %
+    InBezitWoningcorporatie_50 | In bezit woningcorporatie | %
+     | Woningen naar bouwjaar | None
+    PercentageWoningenMetStadsverwarming_57 | Percentage woningen met stadsverwarming | %
+    AardgasvrijeWoningen_58 | Aardgasvrije woningen | %
+    Aardgaswoningen_59 | Aardgaswoningen | %
+    WoningenMetZonnestroom_60 | Woningen met zonnestroom | %
+    WoningenHoofdzElektrischVerwarmd_61 | Woningen hoofdz. elektrisch verwarmd | %
+    PersonenautoSParticulierenOppervlakte_109 | Personenauto's particulieren;oppervlakte | per km²
+     | Oppervlakte | None
+    OppervlakteTotaal_116 | Oppervlakte totaal | ha
+    OppervlakteLand_117 | Oppervlakte land | ha
+    OppervlakteWater_118 | Oppervlakte water | ha
+   Amsterdam neighbourhoods 400 with WOZ 0
+== {'Identifier': '86165NED', 'Title': 'Kerncijfers wijken en buurten 2025'}
+    Woningvoorraad_35 | Woningvoorraad | aantal
+    NieuwbouwWoningen_36 | Nieuwbouw woningen  | aantal
+    NietWoningvoorraad_37 | Niet-woningvoorraad | aantal
+    NieuwbouwNietWoningen_38 | Nieuwbouw niet-woningen | aantal
+    GemiddeldeWOZWaardeVanWoningen_39 | Gemiddelde WOZ-waarde van woningen | x 1 000 euro
+     | Woningen naar type | None
+    PercentageEengezinswoning_40 | Percentage eengezinswoning | %
+    PercentageTussenwoningEengezins_41 | Percentage tussenwoning (eengezins) | %
+    PercentageHoekwoningEengezins_42 | Percentage hoekwoning (eengezins) | %
+    PercentageTweeOnderEenKapWoningEe_43 | Percentage twee-onder-één-kap-woning (ee | %
+    PercentageVrijstaandeWoningEengezins_44 | Percentage vrijstaande woning (eengezins | %
+    PercentageMeergezinswoning_45 | Percentage meergezinswoning | %
+    OnbewoondeWoningen_46 | Onbewoonde woningen | %
+     | Woningen naar eigendom | None
+    Koopwoningen_47 | Koopwoningen | %
+     | Huurwoningen | None
+    HuurwoningenTotaal_48 | Huurwoningen totaal | %
+    InBezitWoningcorporatie_49 | In bezit woningcorporatie | %
+     | Woningen naar bouwjaar | None
+    PercentageWoningenMetStadsverwarming_56 | Percentage woningen met stadsverwarming | %
+    AardgasvrijeWoningen_57 | Aardgasvrije woningen | %
+    Aardgaswoningen_58 | Aardgaswoningen | %
+    WoningenMetZonnestroom_59 | Woningen met zonnestroom | %
+    WoningenHoofdzElektrischVerwarmd_60 | Woningen hoofdz. elektrisch verwarmd | %
+    PersonenautoSParticulierenOppervlakte_108 | Personenauto's particulieren;oppervlakte | per km²
+     | Oppervlakte | None
+    OppervlakteTotaal_115 | Oppervlakte totaal | ha
+    OppervlakteLand_116 | Oppervlakte land | ha
+    OppervlakteWater_117 | Oppervlakte water | ha
+   Amsterdam neighbourhoods 400 with WOZ 332
+== {'Identifier': '85984NED', 'Title': 'Kerncijfers wijken en buurten 2024'}
+    Woningvoorraad_35 | Woningvoorraad | aantal
+    NieuwbouwWoningen_36 | Nieuwbouw woningen  | aantal
+    NietWoningvoorraad_37 | Niet-woningvoorraad | aantal
+    NieuwbouwNietWoningen_38 | Nieuwbouw niet-woningen | aantal
+    GemiddeldeWOZWaardeVanWoningen_39 | Gemiddelde WOZ-waarde van woningen | x 1 000 euro
+     | Woningen naar type | None
+    PercentageEengezinswoning_40 | Percentage eengezinswoning | %
+    PercentageTussenwoningEengezins_41 | Percentage tussenwoning (eengezins) | %
+    PercentageHoekwoningEengezins_42 | Percentage hoekwoning (eengezins) | %
+    PercentageTweeOnderEenKapWoningEe_43 | Percentage twee-onder-één-kap-woning (ee | %
+    PercentageVrijstaandeWoningEengezins_44 | Percentage vrijstaande woning (eengezins | %
+    PercentageMeergezinswoning_45 | Percentage meergezinswoning | %
+    OnbewoondeWoningen_46 | Onbewoonde woningen | %
+     | Woningen naar eigendom | None
+    Koopwoningen_47 | Koopwoningen | %
+     | Huurwoningen | None
+    HuurwoningenTotaal_48 | Huurwoningen totaal | %
+    InBezitWoningcorporatie_49 | In bezit woningcorporatie | %
+     | Woningen naar bouwjaar | None
+    PercentageWoningenMetStadsverwarming_56 | Percentage woningen met stadsverwarming | %
+    AardgasvrijeWoningen_57 | Aardgasvrije woningen | %
+    Aardgaswoningen_58 | Aardgaswoningen | %
+    WoningenMetZonnestroom_59 | Woningen met zonnestroom | %
+    WoningenHoofdzElektrischVerwarmd_60 | Woningen hoofdz. elektrisch verwarmd | %
+    PersonenautoSParticulierenOppervlakte_108 | Personenauto's particulieren;oppervlakte | per km²
+     | Oppervlakte | None
+    OppervlakteTotaal_115 | Oppervlakte totaal | ha
+    OppervlakteLand_116 | Oppervlakte land | ha
+    OppervlakteWater_117 | Oppervlakte water | ha
+   Amsterdam neighbourhoods 400 with WOZ 331
+COROP ['Oost-Groningen (CR)', 'Delfzijl en omgeving (CR)', 'Overig Groningen (CR)', 'Noord-Fryslân (CR)', 'Zuidwest-Fryslân (CR)', 'Zuidoost-Fryslân (CR)'] 2026 3e kwartaal
