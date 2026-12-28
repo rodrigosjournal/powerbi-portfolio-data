@@ -1,80 +1,224 @@
-Service:RDT-ID                    int64
-Service:Date                        str
-Service:Type                        str
-Service:Company                     str
-Service:Train number              int64
-Service:Completely cancelled       bool
-Service:Partly cancelled           bool
-Service:Maximum delay             int64
-Stop:RDT-ID                       int64
-Stop:Station code                   str
-Stop:Station name                   str
-Stop:Arrival time                   str
-Stop:Arrival delay              float64
-Stop:Arrival cancelled           object
-Stop:Departure time                 str
-Stop:Departure delay            float64
-Stop:Departure cancelled         object
-Stop:Platform change               bool
-Stop:Planned platform               str
-Stop:Actual platform                str
-dtype: object
-                                                      0                          1                          2                          3
-Service:RDT-ID                                 19102256                   19102256                   19102256                   19102256
-Service:Date                                 2026-09-01                 2026-09-01                 2026-09-01                 2026-09-01
-Service:Type                                  Stoptrein                  Stoptrein                  Stoptrein                  Stoptrein
-Service:Company                                      DB                         DB                         DB                         DB
-Service:Train number                              20236                      20236                      20236                      20236
-Service:Completely cancelled                      False                      False                      False                      False
-Service:Partly cancelled                          False                      False                      False                      False
-Service:Maximum delay                              1470                         24                          0                          0
-Stop:RDT-ID                                   173431642                  173431643                  173431644                  173431645
-Stop:Station code                                 MUNST                       ENHF                       ENBE                       EABG
-Stop:Station name                   Münster (Westf) Hbf   Münster (W) Zentrum Nord              Münster-Häger                 Altenberge
-Stop:Arrival time                                   NaN  2026-08-31T23:13:00+02:00  2026-08-31T23:19:00+02:00  2026-08-31T23:25:00+02:00
-Stop:Arrival delay                                  NaN                     1450.0                     1449.0                     1449.0
-Stop:Arrival cancelled                              NaN                      False                      False                      False
-Stop:Departure time           2026-08-31T23:08:00+02:00  2026-08-31T23:14:00+02:00  2026-08-31T23:20:00+02:00  2026-08-31T23:26:00+02:00
-Stop:Departure delay                             1448.0                     1450.0                     1449.0                     1449.0
-Stop:Departure cancelled                          False                      False                      False                      False
-Stop:Platform change                              False                      False                      False                      False
-Stop:Planned platform                                 4                          2                          1                          2
-Stop:Actual platform                                  4                          2                          1                          2
-Service:Type
-Sprinter             875719
-Stoptrein            437288
-Intercity            393955
-Sneltrein             70156
-Stopbus ipv trein     23069
-Intercity direct      20020
-ICE                   10687
-EuroCity               9534
-Snelbus ipv trein      7438
-Eurocity Direct        6452
-Eurostar               5764
-Nightjet               1700
-Taxibus ipv trein       489
-GoVolta                 448
-European Sleeper        436
-Belbus ipv trein        157
-Nachttrein              155
-Bus                       3
-Name: count, dtype: int64
-Service:Company
-NS            1219018
-Arriva         266075
-RRReis A        75630
-Blauwnet A      51349
-Blauwnet K      35694
-R-net Qb        35577
-NS Int          34605
-DB              34437
-Eurobahn        28972
-RRReis K        25327
-R-net NS        24052
-NMBS            19798
-Name: count, dtype: int64
-2026-09 1863470 189757 2026-09-01 2026-09-30
-2026-10 1951428 213763 2026-10-01 2026-10-31
-2026-11 1909750 208338 2026-11-01 2026-11-30
-stops 580800
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+
+<head>
+	<title>Index of /nl/</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="generator" content="Cherokee Web Server - http://www.cherokee-project.com" />
+	<link rel="stylesheet" type="text/css" media="screen" href="/cherokee_themes/default/theme.css" />
+</head>
+
+<body>
+	<div id="main" style="height: 100%; text-align: center;"><!-- BEGINOF main -->
+	<img src="/cherokee_themes/default/logo.png" alt="Cherokee" class="logo" />
+	<pre></pre>
+	<div id="dirlist"><!-- BEGINOF dirlist -->
+	<h1>Index of /nl/</h1>
+	<table>
+		<thead class="headings">
+		  <tr>
+			<td style="width: 1px;">&nbsp;</td>
+			<td>
+			<a href="?order=N">Name</a>
+			</td>
+			<td>
+			<a href="?order=d">Last Modification</a>
+			</td>
+			<td>
+			<a href="?order=s">Size</a>
+			</td>
+			
+			
+		  </tr>
+		</thead>
+		<tbody>
+<tr>
+	<td style="width: 1px;">
+	<img class="icon" src="/cherokee_icons/arrow_turn_left.png" alt="[DIR]" />
+	</td>
+	<td>
+	<a class="link" href="../">Parent Directory</a>
+	</td>
+	<td>
+	<span class="date"></span>
+	</td>
+	<td class="size">
+	<span class="size">-</span><span class="unit"></span>
+	</td>
+	
+	
+</tr>
+<tr>
+	<td style="width: 1px;">
+	<img class="icon" src="/cherokee_icons/folder.png" alt="[DIR]" />
+	</td>
+	<td>
+	<a class="link" href="archive/">archive</a>
+	</td>
+	<td>
+	<span class="date">28-Dec-2026 01:56</span>
+	</td>
+	<td class="size">
+	<span class="size">-</span><span class="unit"></span>
+	</td>
+	
+	
+</tr>
+<tr>
+	<td style="width: 1px;">
+	<img class="icon" src="/cherokee_icons/page_white.png" alt="[   ]" />
+	</td>
+	<td>
+	<a class="link" href="alerts.pb">alerts.pb</a>
+	</td>
+	<td>
+	<span class="date">28-Dec-2026 14:09</span>
+	</td>
+	<td class="size">
+	<span class="size">559</span><span class="unit">K</span>
+	</td>
+	
+	
+</tr>
+<tr>
+	<td style="width: 1px;">
+	<img class="icon" src="/cherokee_icons/package.png" alt="[   ]" />
+	</td>
+	<td>
+	<a class="link" href="gtfs-nl.zip">gtfs-nl.zip</a>
+	</td>
+	<td>
+	<span class="date">28-Dec-2026 01:56</span>
+	</td>
+	<td class="size">
+	<span class="size">218</span><span class="unit">M</span>
+	</td>
+	
+	
+</tr>
+<tr>
+	<td style="width: 1px;">
+	<img class="icon" src="/cherokee_icons/page_white.png" alt="[   ]" />
+	</td>
+	<td>
+	<a class="link" href="gtfs-realtime-OVapi.proto">gtfs-realtime-OVapi.proto</a>
+	</td>
+	<td>
+	<span class="date">22-Jun-2018 10:11</span>
+	</td>
+	<td class="size">
+	<span class="size">2</span><span class="unit">.5K</span>
+	</td>
+	
+	
+</tr>
+<tr>
+	<td style="width: 1px;">
+	<img class="icon" src="/cherokee_icons/page_white.png" alt="[   ]" />
+	</td>
+	<td>
+	<a class="link" href="gtfs-realtime.proto">gtfs-realtime.proto</a>
+	</td>
+	<td>
+	<span class="date">22-Jun-2018 10:11</span>
+	</td>
+	<td class="size">
+	<span class="size"></span><span class="unit"> 26K</span>
+	</td>
+	
+	
+</tr>
+<tr>
+	<td style="width: 1px
+{}
+[('agency.txt', 2994), ('calendar_dates.txt', 5223498), ('feed_info.txt', 155), ('routes.txt', 146207), ('shapes.txt', 260683985), ('stop_times.txt', 1070178225), ('stops.txt', 6097800), ('transfers.txt', 1776695), ('trips.txt', 67655306), ('licenses.txt', 159), ('ticketing_identifiers.txt', 36), ('ticketing_deep_links.txt', 73)]
+                                       0
+feed_publisher_name                OVapi
+feed_id                               NL
+feed_publisher_url   http://www.ovapi.nl
+feed_lang                             nl
+feed_start_date                 20261228
+feed_end_date                   20271211
+feed_version                        9804
+                                                  agency_id                           agency_name                            agency_url   agency_timezone     agency_phone
+0                                                     ALLGO                        allGo (Keolis)                http://www.allgobus.nl  Europe/Amsterdam   003188-0331360
+1                                                       ARR                                Arriva                 https://www.arriva.nl  Europe/Amsterdam  0031800-0232545
+2                                                        BN                              Blauwnet                http://www.blauwnet.nl  Europe/Amsterdam              NaN
+3                                                     BRAVO                                 Bravo                http://www.example.com  Europe/Amsterdam              NaN
+4                                                 BRAVO:ARR                        Bravo (Arriva)                https://www.bravo.info  Europe/Amsterdam  0031800-0232545
+5                                                 BRAVO:CXX                        Bravo (Hermes)                 http://www.bravo.info  Europe/Amsterdam  0031800-0222277
+6                                                       CXX                            Connexxion              http://www.connexxion.nl  Europe/Amsterdam  0031900-2666399
+7                                                    DELIJN                               De Lijn                 https://www.delijn.be  Europe/Amsterdam  0031900-7289965
+8                                                   DOEKSEN                       Rederij Doeksen       https://www.rederij-doeksen.nl/  Europe/Amsterdam     +31889000888
+9                                               DOORZEELAND                           doorZeeland         https://reizendoorzeeland.nl/  Europe/Amsterdam              NaN
+10                                                      EBS                                   EBS                  http://www.ebs-ov.nl  Europe/Amsterdam     0031800-0327
+11                                                      GVB                                   GVB      http://www.gvb.nl/klantenservice  Europe/Amsterdam       0900-80 11
+12                                                   HERMES                                Hermes                  http://www.hermes.nl  Europe/Amsterdam  0031800-0222277
+13                                                      HTM                                   HTM                     http://www.htm.nl  Europe/Amsterdam  0031900-4864636
+14                                                  IFF:BEA                  Bentheimer Eisenbahn  https://www.bentheimer-eisenbahn.de/  Europe/Amsterdam   00310592180390
+15                                                   IFF:DB                                    DB                      http://www.db.de  Europe/Amsterdam    +491806996633
+16                                             IFF:EUROBAHN                              Eurobahn               https://www.eurobahn.de  Europe/Amsterdam   +4934191354042
+17                                           IFF:EU_SLEEPER                      European Sleeper       https://www.europeansleeper.eu/  Europe/Amsterdam    0031302035833
+18                                                   IFF:GV                               GoVolta                 http://www.govolta.nl  Europe/Amsterdam              NaN
+19                                                 IFF:NMBS                                  NMBS                    http://www.nmbs.be  Europe/Amsterdam      +3225282828
+20                                                 IFF:VIAS                                  VIAS           https://www.vias-online.de/  Europe/Amsterdam  +49069450099650
+21                                                 MEERPLUS                              MeerPlus                http://www.meerplus.nl  Europe/Amsterdam     +31888628208
+22     NL:MLN:Operator:9f1641fb-e08a-41b9-bdaa-204918901704                         Miljoenenlijn          https://www.miljoenenlijn.nl  Europe/Amsterdam              NaN
+23    NL:OVCN:Operator:21a33b6a-7389-4c5d-99ea-904f7551694a  Electrische Museumtramlijn Amsterdam       https://www.museumtramlijn.org/  Europe/Amsterdam              NaN
+24  NL:REGEGO:Operator:17d35bbf-8d0b-4af2-aa33-4bacbad7cf33                        Regego Vervoer                http://www.example.com  Europe/Amsterdam              NaN
+25     NL:ZTM:Branding:7152632d-eda5-41c1-b7d7-7db3dc447824                             De Opstap       https://deopstapzuidholland.nl/  Europe/Amsterdam              NaN
+26                                                       NS                                    NS                      http://www.ns.nl  Europe/Amsterdam   003130-7515155
+27                                                      NSI                      NS International         http://www.nsinternational.nl  Europe/Amsterdam    0031302300023
+28                                                    QBUZZ                                 Qbuzz                   http://www.qbuzz.nl  Europe/Amsterdam  0031900-7289965
+29                                                      RET                                   RET                     http://www.ret.nl  Europe/Amsterdam  0031900-5006010
+30                                                     RNET                                 R-net                      https://rnet.nl/  Europe/Amsterdam  0031900-2666399
+31                                                   RRREIS                                RRReis                https://www.rrreis.nl/  Europe/Amsterdam   003185-2085212
+32                                                     TESO                                  TESO                   http://www.teso.nl/  Europe/Amsterdam    0031222369600
+33                                                 TRANSDEV                              Transdev                http://www.transdev.nl  Europe/Amsterdam      00319008686
+34                                                      UOV                                  U-OV                  http://www.u-ov.info  Europe/Amsterdam  0031900-5252241
+35                                                 WATERBUS                              Waterbus                http://www.example.com  Europe/Amsterdam              NaN
+36                                             WATERSHUTTLE                          WaterShuttle              https://watershuttle.nl/  Europe/Amsterdam     +31850407333
+37                                                      WPD          Wagenborg Passagiersdiensten                   https://www.wpd.nl/  Europe/Amsterdam     +31881031000
+38                                                      WSF                   Westerschelde Ferry        https://westerscheldeferry.nl/  Europe/Amsterdam     +31850401800
+agency_id                                             route_type
+ARR                                                   2             16
+BN                                                    2              7
+IFF:BEA                                               2              1
+IFF:DB                                                2              3
+IFF:EUROBAHN                                          2              1
+IFF:EU_SLEEPER                                        2              1
+IFF:GV                                                2              2
+IFF:NMBS                                              2              1
+IFF:VIAS                                              2              1
+NL:MLN:Operator:9f1641fb-e08a-41b9-bdaa-204918901704  2              3
+NS                                                    2             73
+NSI                                                   2             12
+RNET                                                  2              2
+RRREIS                                                2              6
+dtype: int64
+19653                             359403       359404       359405
+route_id                    161335       161335       161335
+service_id                    2409         2409         2409
+trip_id                  383836494    383836495    383836496
+realtime_trip_id       MLN:500:251  MLN:500:252  MLN:500:253
+trip_headsign             Kerkrade   Simpelveld     Kerkrade
+trip_short_name                251          252          253
+trip_long_name                 NaN          NaN          NaN
+direction_id                     1            1            1
+block_id                       NaN          NaN          NaN
+shape_id                   1670367      1670368      1670367
+wheelchair_accessible            0            0            0
+bikes_allowed                  NaN          NaN          NaN
+100354                              2          3          4
+trip_id              260634441  260634441  260634441
+stop_sequence                1          2          3
+stop_id                2993279    2992477    2992685
+stop_headsign              NaN        NaN        NaN
+arrival_time          24:31:00   24:33:00   24:36:00
+departure_time        24:31:00   24:33:00   24:36:00
+pickup_type                  0          0          0
+drop_off_type                1          0          0
+timepoint                    1          1          1
+shape_dist_traveled          1       1622       3617
+fare_units_traveled          0          0          0
+[('20261228T130742Z.pb.gz', 1426213), ('20261228T120618Z.pb.gz', 1463345), ('20261228T002722Z.pb.gz', 445046), ('20261228T073003Z.pb.gz', 1603206)]
