@@ -51,3 +51,11 @@ def test_numbers_never_change():
     new = t.numbered(old, pd.DataFrame({"type": ["ICE", "Sprinter", "ICE"]}), ["type"], "type_no")
     assert new.set_index("type")["type_no"].to_dict() == {"Sprinter": 1, "Intercity": 2, "ICE": 3}
     assert t.numbered(pd.DataFrame(), new, ["type"], "type_no")["type_no"].tolist() == [1, 2, 3]
+
+
+def test_a_new_station_loads_all_months_again(tmp_path, monkeypatch):
+    monkeypatch.setattr(t, "OUT", tmp_path)
+    (tmp_path / "trips_2026-09.csv.gz").write_bytes(b"")
+    routes = pd.DataFrame({"from_code": ["ASD", "UT", "EHV"]})
+    assert t.months_to_do(["2026-09", "2026-10"], ST, routes) == ["2026-10"]
+    assert t.months_to_do(["2026-09", "2026-10"], ST, routes.head(2)) == ["2026-09", "2026-10"]

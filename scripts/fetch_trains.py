@@ -142,11 +142,18 @@ def write_lists(source):
     write_csv(pd.concat([old[old["table"].ne(source)] if len(old) else old, row], ignore_index=True).sort_values("table"), OUT / "updated.csv")
 
 
+def months_to_do(months, stations, routes):
+    """Months without a file. After a new station in the list: all months, because the old files do not have it."""
+    new = len(routes) > 0 and not set(stations["code"]) <= set(routes["from_code"])
+    return [m for m in months if new or not (OUT / f"trips_{m}.csv.gz").exists()]
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     now = pd.Timestamp.now(tz=ZONE)
     stations = pd.read_csv(ROOT / "config" / "train_stations.csv")
-    todo = [str(p) for p in pd.period_range(FIRST, now.strftime("%Y-%m"), freq="M")[:-1] if not (OUT / f"trips_{p}.csv.gz").exists()]
+    months = [str(p) for p in pd.period_range(FIRST, now.strftime("%Y-%m"), freq="M")[:-1]]
+    todo = months_to_do(months, stations, read("routes.csv"))
     if todo:
         s = pd.read_csv(io.BytesIO(http("GET", STATIONS).content))
         dutch = set(s.loc[s["country"].eq("NL"), "code"].str.upper())
