@@ -30,14 +30,6 @@ createOrReplace
 			summarizeBy: none
 			sourceColumn: problem
 
-	ref table dim_date
-
-		column date
-			dataType: dateTime
-			formatString: d mmm yyyy
-			summarizeBy: none
-			sourceColumn: date
-
 	ref table fact_report
 
 		column url
