@@ -1,4 +1,0 @@
-pandas==3.0.5
-requests==2.34.2
-lxml==6.0.2
-gtfs-realtime-bindings==3.0.0
