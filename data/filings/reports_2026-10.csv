@@ -692,7 +692,7 @@ report,cik,date,news,problem,file
 0001477932-26-006075,1737523,2026-10-07,"New contract, New shares sold",0,bglc_8k.htm
 0001477932-26-006091,1775194,2026-10-07,Other event,0,upxi_8k.htm
 0001493152-26-046028,1378140,2026-10-07,"Directors or managers, New contract",0,form8-k.htm
-0001493152-26-046030,1743745,2026-10-07,Bankruptcy,1,form8-k.htm
+0001493152-26-046030,1743745,2026-10-07,Bankruptcy of a subsidiary,1,form8-k.htm
 0001493152-26-046036,2064124,2026-10-07,Results,0,form8-k.htm
 0001493152-26-046060,1535955,2026-10-07,Other event,0,form8-k.htm
 0001493152-26-046080,1826397,2026-10-07,"Results, Presentation or update",0,form8-k.htm
@@ -1381,7 +1381,7 @@ report,cik,date,news,problem,file
 0001493152-26-047221,27093,2026-10-15,Vote of shareholders,0,form8-k.htm
 0001493152-26-047229,788611,2026-10-15,"Results, Presentation or update",0,form8-k.htm
 0001493152-26-047242,1692415,2026-10-15,Vote of shareholders,0,form8-k.htm
-0001493152-26-047256,1743745,2026-10-15,Bankruptcy,1,form8-k.htm
+0001493152-26-047256,1743745,2026-10-15,Bankruptcy of a subsidiary,1,form8-k.htm
 0001493152-26-047262,1807046,2026-10-15,Vote of shareholders,0,form8-k.htm
 0001493152-26-047270,73290,2026-10-15,Directors or managers,0,form8-k.htm
 0001493152-26-047278,1549084,2026-10-15,Results,0,form8-k.htm
