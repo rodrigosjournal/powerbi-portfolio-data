@@ -1,0 +1,48 @@
+createOrReplace
+
+	table at_least
+
+		column kinds
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: [kinds]
+
+		column kinds_of_problems
+			dataType: string
+			sortByColumn: kinds
+			summarizeBy: none
+			sourceColumn: [kinds_of_problems]
+
+		partition at_least = calculated
+			mode: import
+			source = DATATABLE("kinds", INTEGER, "kinds_of_problems", STRING, {{1, "All"}, {2, "2 or more"}, {3, "3 or more"}})
+
+	ref table dim_problem
+
+		column problem_no
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: problem_no
+
+		column problem
+			dataType: string
+			sortByColumn: problem_no
+			summarizeBy: none
+			sourceColumn: problem
+
+	ref table dim_date
+
+		column date
+			dataType: dateTime
+			formatString: d mmm yyyy
+			summarizeBy: none
+			sourceColumn: date
+
+	ref table fact_report
+
+		column url
+			dataType: string
+			dataCategory: WebUrl
+			summarizeBy: none
+			sourceColumn: url
+

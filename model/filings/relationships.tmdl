@@ -1,0 +1,22 @@
+createOrReplace
+
+	relationship report_date
+		fromColumn: fact_report.date
+		toColumn: dim_date.date
+
+	relationship report_company
+		fromColumn: fact_report.cik
+		toColumn: dim_company.cik
+
+	relationship problem_date
+		fromColumn: fact_problem.date
+		toColumn: dim_date.date
+
+	relationship problem_company
+		fromColumn: fact_problem.cik
+		toColumn: dim_company.cik
+
+	relationship problem_kind
+		fromColumn: fact_problem.problem_no
+		toColumn: dim_problem.problem_no
+
