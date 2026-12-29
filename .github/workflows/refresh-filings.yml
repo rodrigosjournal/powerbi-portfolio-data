@@ -2,7 +2,7 @@ name: Refresh company reports (SEC)
 
 on:
   schedule:
-    - cron: "41 9 * * 2-6"   # backup only: collect-trains.yml starts this job when it is due
+    - cron: "41 6 * * 2-6"   # backup only: collect-trains.yml starts this job when it is due
   push:
     branches: [main]
     paths: [scripts/fetch_filings.py, scripts/filing_rules.py, config/filing_corrections.csv, config/problems.csv]

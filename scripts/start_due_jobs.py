@@ -10,7 +10,7 @@ PLANNED = {  # UTC
     "refresh-energy.yml": [time(4, 17), time(15, 17)],
     "live-trains.yml": [time(3, 30)],  # the last trains of the day before have arrived
     "refresh-trains.yml": [time(4, 37)],
-    "refresh-filings.yml": [time(9, 25)],  # the SEC makes its file at night, New York time
+    "refresh-filings.yml": [time(6, 25)],  # the SEC makes its file in the evening, New York time
 }
 
 
