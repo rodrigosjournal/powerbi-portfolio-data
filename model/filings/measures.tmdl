@@ -129,7 +129,7 @@ createOrReplace
 				RETURN
 				  IF(
 				    [One company] = 1
-				    || (SELECTEDVALUE(dim_date[date]) > [Last day] - 7 && IF([Problem chosen] = 1, (CONTAINSSTRING(", " & n & ",", ", " & p & ",") || CONTAINSSTRING(", " & n, ", " & p & " (")), SELECTEDVALUE(fact_report[problem]) = 1)),
+				    || (SELECTEDVALUE(fact_report[date]) > [Last day] - 7 && IF([Problem chosen] = 1, (CONTAINSSTRING(", " & n & ",", ", " & p & ",") || CONTAINSSTRING(", " & n, ", " & p & " (")), SELECTEDVALUE(fact_report[problem]) = 1)),
 				    1
 				  )
 			formatString: 0

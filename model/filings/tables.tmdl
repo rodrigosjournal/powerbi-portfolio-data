@@ -32,6 +32,10 @@ createOrReplace
 
 	ref table fact_report
 
+		column company = RELATED(dim_company[company])
+			dataType: string
+			summarizeBy: none
+
 		column url
 			dataType: string
 			dataCategory: WebUrl
