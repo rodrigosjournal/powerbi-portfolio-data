@@ -141,7 +141,6 @@ report,cik,date,news,problem,file
 0001213900-26-022022,1630212,2026-03-02,"New contract, New shares sold",0,ea0279124-8k_avalon.htm
 0001213900-26-022025,1158780,2026-03-02,Other event,0,ea0279347-8k_pluri.htm
 0001213900-26-022032,1787518,2026-03-02,Other event,0,ea0279334-8k_t3defense.htm
-0001213900-26-022288,1918414,2026-03-02,Other event,0,ea0279430-8k_newbridge.htm
 0001213900-26-022316,1758009,2026-03-02,Results,0,ea0279219-8k_quantum.htm
 0001213900-26-022353,2048951,2026-03-02,Directors or managers,0,ea0279399-8k_liveoak5.htm
 0001213900-26-022411,1907223,2026-03-02,New shares sold,0,ea0279426-8k_klotho.htm
@@ -405,7 +404,6 @@ report,cik,date,news,problem,file
 0001437749-26-006629,1625101,2026-03-03,Presentation or update,0,plse20260302_8k.htm
 0001437749-26-006631,1487428,2026-03-03,Other event,0,hrzn20260303c_8k.htm
 0001477932-26-001129,1437925,2026-03-03,"Rights of shareholders, Company rules",0,mrdn_8k.htm
-0001477932-26-001140,2085485,2026-03-03,"Directors or managers, New contract",0,appex_8k.htm
 0001493152-26-008592,1855467,2026-03-03,Company rules,0,form8-k.htm
 0001493152-26-008631,1718405,2026-03-03,Results,0,form8-k.htm
 0001493152-26-008637,873860,2026-03-03,Presentation or update,0,form8-k.htm
@@ -960,7 +958,6 @@ report,cik,date,news,problem,file
 0001437749-26-007189,352955,2026-03-06,Directors or managers,0,ckx20260306_8k.htm
 0001437749-26-007199,1140102,2026-03-06,Directors or managers,0,hqi20260306_8k.htm
 0001437749-26-007234,1487428,2026-03-06,Other event,0,hrzn20260305_8k.htm
-0001477932-26-001204,2085485,2026-03-06,Other event,0,appex_8k.htm
 0001477932-26-001216,1921865,2026-03-06,Presentation or update,0,aspi_8k.htm
 0001493152-26-009029,722313,2026-03-06,New contract,0,form8-k.htm
 0001493152-26-009057,8504,2026-03-06,"New contract, Other event",0,form8-k.htm
@@ -995,7 +992,7 @@ report,cik,date,news,problem,file
 0001654954-26-001979,1075736,2026-03-06,Presentation or update,0,cxdo_8k.htm
 0001654954-26-001990,314227,2026-03-06,Other event,0,tomz_8k.htm
 0001654954-26-001992,933972,2026-03-06,Directors or managers,0,scwo_8k.htm
-0001655210-26-000006,1655210,2026-03-06,Stock exchange notice,0,bynd-20260304.htm
+0001655210-26-000006,1655210,2026-03-06,Delisting risk,1,bynd-20260304.htm
 0001662991-26-000032,1662991,2026-03-06,Presentation or update,0,sezl-20260306.htm
 0001663577-26-000059,1527702,2026-03-06,Presentation or update,0,iqst8k030626.htm
 0001672688-26-000047,1672688,2026-03-06,"Directors or managers, New contract",0,absc-20260303.htm
@@ -1128,7 +1125,6 @@ report,cik,date,news,problem,file
 0001213900-26-024839,1721484,2026-03-09,"Directors or managers, Stock exchange notice",0,ea0280382-8k_longeveron.htm
 0001213900-26-024917,874499,2026-03-09,"Directors or managers, Presentation or update",0,ea0280540-8k_gulfport.htm
 0001213900-26-024918,1553643,2026-03-09,"New contract, New shares sold",0,ea0280436-8k_relmada.htm
-0001213900-26-024933,2030482,2026-03-09,Presentation or update,0,ea0280500-8k425_plum4.htm
 0001213900-26-024938,1676163,2026-03-09,New shares sold,0,ea0280514-8k_ssinno.htm
 0001213900-26-024945,1646188,2026-03-09,Results,0,ea0280512-8k_ondas.htm
 0001213900-26-024952,1860657,2026-03-09,Other event,0,ea0280539-8k_allarity.htm
@@ -1542,7 +1538,6 @@ report,cik,date,news,problem,file
 0001819848-26-000190,1819848,2026-03-11,"New contract, Bought or sold a business",0,joby-20260306.htm
 0001821534-26-000008,1821534,2026-03-11,Results,0,exod-20260311.htm
 0001828791-26-000018,1828791,2026-03-11,Results,0,dsp-20260311.htm
-0001829126-26-002197,2010653,2026-03-11,"New contract, New loan",0,futurevision2_8k.htm
 0001830043-26-000018,1830043,2026-03-11,Results,0,bmbl-20260311.htm
 0001832483-26-000004,1832483,2026-03-11,"Results, Presentation or update",0,serv-20260311.htm
 0001844971-26-000005,1844971,2026-03-11,"Directors or managers, Other event",0,gree-20260304.htm
@@ -1691,7 +1686,6 @@ report,cik,date,news,problem,file
 0001193125-26-104462,1590955,2026-03-12,"New contract, New loan",0,payc-20260312.htm
 0001193805-26-000248,1442236,2026-03-12,"New contract, New loan",0,e665234_8k-questresource.htm
 0001206774-26-000138,54187,2026-03-12,Results,0,mays4607971-8k.htm
-0001213900-26-026265,2030482,2026-03-12,New contract,0,ea0280770-8k425_plum4.htm
 0001213900-26-026510,1843165,2026-03-12,New contract,0,ea0281104-8k_lqrhouse.htm
 0001213900-26-026631,1867949,2026-03-12,"Results, Presentation or update",0,ea0280819-8k_chicago.htm
 0001213900-26-026632,1970622,2026-03-12,"Directors or managers, Other event",0,ea0280942-8k_usa.htm
@@ -2090,7 +2084,6 @@ report,cik,date,news,problem,file
 0001493152-26-010196,1994214,2026-03-16,New contract,0,form8-k.htm
 0001493152-26-010200,65770,2026-03-16,Other event,0,form8-k.htm
 0001493152-26-010260,1518461,2026-03-16,Directors or managers,0,form8-k.htm
-0001493152-26-010261,1998781,2026-03-16,"New contract, Presentation or update",0,form8-k.htm
 0001493152-26-010267,894871,2026-03-16,Results,0,form8-k.htm
 0001493152-26-010278,1429764,2026-03-16,Late report,1,formnt10-k.htm
 0001493152-26-010279,1007019,2026-03-16,Other event,0,form8-k.htm
@@ -2237,7 +2230,6 @@ report,cik,date,news,problem,file
 0001193125-26-111210,2013745,2026-03-17,"New contract, New loan",0,d23263d8k.htm
 0001210708-26-000034,1210708,2026-03-17,"Results, Vote of shareholders",0,strr-20260317.htm
 0001213900-26-028569,1560293,2026-03-17,"New contract, New shares sold",0,ea0281937-8k_tenon.htm
-0001213900-26-028606,2000410,2026-03-17,"New contract, New loan",0,ea0281939-8k425_eureka.htm
 0001213900-26-028661,1873875,2026-03-17,"Stock exchange notice, Other event",0,ea0281000-8k_incannex.htm
 0001213900-26-028672,1874252,2026-03-17,"Other event, Presentation or update",0,ea0281985-8k_mainz.htm
 0001213900-26-028724,1646188,2026-03-17,"New contract, Bought or sold a business",0,ea0281726-8k_ondas.htm
@@ -2405,7 +2397,6 @@ report,cik,date,news,problem,file
 0001213900-26-030046,1646188,2026-03-18,"New shares sold, Other event",0,ea0282127-8k_ondas.htm
 0001213900-26-030165,1646188,2026-03-18,"Other event, Presentation or update",0,ea0282245-8k_ondas.htm
 0001213900-26-030707,1840856,2026-03-18,Directors or managers,0,ea0282324-8k_sound.htm
-0001213900-26-030746,1918414,2026-03-18,Other event,0,ea0282446-8k_newbridge.htm
 0001213900-26-030897,1866226,2026-03-18,Presentation or update,0,ea0281415-8k_evoluation.htm
 0001213900-26-030936,1841925,2026-03-18,Other event,0,ea0282321-8k_indie.htm
 0001213900-26-030956,2070542,2026-03-18,"Directors or managers, New contract",0,ea0281520-8k_blockchain.htm
@@ -2429,7 +2420,6 @@ report,cik,date,news,problem,file
 0001493152-26-010881,1862150,2026-03-18,"Results, Other event",0,form8-k.htm
 0001493152-26-010911,1471727,2026-03-18,"New contract, New shares sold",0,form8-k.htm
 0001493152-26-010913,2067767,2026-03-18,Presentation or update,0,form8-k.htm
-0001493152-26-011110,1998781,2026-03-18,Other event,0,form8-k.htm
 0001493152-26-011201,1861622,2026-03-18,Other event,0,form8-k.htm
 0001493152-26-011202,1934245,2026-03-18,"New contract, New loan",0,form8-k.htm
 0001493152-26-011228,948320,2026-03-18,"Directors or managers, Other event",0,form8-k.htm
@@ -2561,7 +2551,7 @@ report,cik,date,news,problem,file
 0001213900-26-031360,22701,2026-03-19,Results,0,ea0282523-8k_sunation.htm
 0001213900-26-031536,1843162,2026-03-19,"Results, Presentation or update",0,ea0282548-8k_chicago.htm
 0001213900-26-031840,1560293,2026-03-19,Results,0,ea0282552-8k_tenon.htm
-0001213900-26-031846,1734750,2026-03-19,"Directors or managers, New contract",0,ea0282032-8k_movano.htm
+0001213900-26-031846,1734750,2026-03-19,Delisting risk,1,ea0282032-8k_movano.htm
 0001213900-26-031852,1855447,2026-03-19,Directors or managers,0,ea0282492-8k_tigo.htm
 0001213900-26-031856,1648960,2026-03-19,Other event,0,ea0282681-8k_myseum.htm
 0001213900-26-031889,1963685,2026-03-19,New auditor,0,ea0282662-8k_richtech.htm
@@ -2710,7 +2700,7 @@ report,cik,date,news,problem,file
 0001213900-26-032403,1553643,2026-03-20,"Results, Presentation or update",0,ea0282688-8k_relmada.htm
 0001213900-26-032414,1895618,2026-03-20,Other event,0,ea0282753-8k_gaxos.htm
 0001213900-26-032426,1828805,2026-03-20,New contract,0,ea0282751-8k_aeluma.htm
-0001213900-26-032437,1805521,2026-03-20,Delisting risk,1,ea0282876-8k_faraday.htm
+0001213900-26-032437,1805521,2026-03-20,Stock exchange notice,0,ea0282876-8k_faraday.htm
 0001214659-26-003619,896493,2026-03-20,Presentation or update,0,z3192608k.htm
 0001214659-26-003620,1677077,2026-03-20,Delisting risk,1,g3202628k.htm
 0001286043-26-000015,1286043,2026-03-20,"Directors or managers, Presentation or update",0,krg-20260318.htm
@@ -2956,7 +2946,7 @@ report,cik,date,news,problem,file
 0001178913-26-001615,2022416,2026-03-24,Presentation or update,0,zk2634889.htm
 0001193125-26-120164,1774857,2026-03-24,New contract,0,ck0001774857-20260323.htm
 0001193125-26-120242,2035149,2026-03-24,Other event,0,d125393d8k.htm
-0001193125-26-120582,1828161,2026-03-24,Debt default,1,d50621d8k.htm
+0001193125-26-120582,1828161,2026-03-24,"New contract, Loan paid back early or changed",0,d50621d8k.htm
 0001193125-26-120684,1906324,2026-03-24,"Directors or managers, Presentation or update",0,d89902d8k.htm
 0001193125-26-120687,949858,2026-03-24,Results,0,achv-20260324.htm
 0001193125-26-120691,1658551,2026-03-24,Presentation or update,0,d49067d8k.htm
@@ -3309,7 +3299,6 @@ report,cik,date,news,problem,file
 0001493152-26-012808,1712762,2026-03-26,Presentation or update,0,form8-k.htm
 0001493152-26-012810,1347858,2026-03-26,Results,0,form8-k.htm
 0001493152-26-012812,883975,2026-03-26,Presentation or update,0,form8-k.htm
-0001493152-26-012814,1998781,2026-03-26,Vote of shareholders,0,form8-k.htm
 0001493152-26-012815,1378140,2026-03-26,Other event,0,form8-k.htm
 0001493152-26-012817,1650101,2026-03-26,"Rights of shareholders, Company rules",0,form8-k.htm
 0001493152-26-012826,1566610,2026-03-26,"Vote of shareholders, Other event",0,form8-k.htm
@@ -3488,10 +3477,9 @@ report,cik,date,news,problem,file
 0001493152-26-013199,1360214,2026-03-27,"New contract, New loan",0,form8-k.htm
 0001493152-26-013200,14177,2026-03-27,Vote of shareholders,0,form8-k.htm
 0001493152-26-013202,1650101,2026-03-27,Directors or managers,0,form8-k.htm
-0001493152-26-013210,1998781,2026-03-27,"New contract, Company rules",0,form8-k.htm
 0001493152-26-013224,1460702,2026-03-27,"Results, Presentation or update",0,form8-k.htm
 0001493152-26-013236,1855485,2026-03-27,"Results, Presentation or update",0,form8-k.htm
-0001493152-26-013237,1760233,2026-03-27,Delisting risk,1,form8-k.htm
+0001493152-26-013237,1760233,2026-03-27,Stock exchange notice,0,form8-k.htm
 0001493152-26-013238,1429764,2026-03-27,Directors or managers,0,form8-k.htm
 0001493152-26-013239,1582982,2026-03-27,Cyber incident,1,form8-k.htm
 0001493152-26-013240,1971532,2026-03-27,"Directors or managers, Vote of shareholders",0,form8-k.htm
@@ -4007,7 +3995,6 @@ report,cik,date,news,problem,file
 0001801661-26-000019,1801661,2026-03-31,Results,0,sklz-20260331.htm
 0001817358-26-000052,1817358,2026-03-31,Presentation or update,0,aso-20260331.htm
 0001829126-26-002909,1450704,2026-03-31,Late report,1,vivakorinc_nt10k.htm
-0001829126-26-002922,2079013,2026-03-31,Late report,1,hallchadwickacq_nt10k.htm
 0001829126-26-002931,1479419,2026-03-31,Late report,1,kalabio_nt10k.htm
 0001829126-26-002946,1490161,2026-03-31,"Directors or managers, New shares sold",0,sowgood_8k.htm
 0001835268-26-000012,1835268,2026-03-31,Results,0,cntb-20260331.htm

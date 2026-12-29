@@ -3549,7 +3549,6 @@ cik,company,exchange,industry
 1851491,Amass Brands (AMSS),Nasdaq,Beer and spirits
 1851961,GCT Semiconductor Holding (GCTS),NYSE,Chips and electronics
 1852131,Nextpower (NXT),Nasdaq,Chips and electronics
-1852207,Bold Eagle Acquisition (BEAG),Nasdaq,Software
 1852244,GXO Logistics (GXO),NYSE,Transport
 1852353,Dakota Gold (DC),NYSE,Mining
 1852551,Nova Minerals (NVA),NYSE,Gold and silver
@@ -3728,7 +3727,6 @@ cik,company,exchange,industry
 1914605,ECB Bancorp (ECBK),Nasdaq,Banks
 1915657,HF Sinclair (DINO),NYSE,Transport
 1918102,Deep Fission (FISN),Nasdaq,Utilities
-1918414,Newbridge Acquisition (NBRG),Nasdaq,Software
 1919246,Pelthos Therapeutics (PTHS),NYSE,Medicines and biotech
 1920406,Strive (ASST),Nasdaq,Banks
 1921603,WhiteHawk Minerals (WHK),NYSE,Oil and gas
@@ -3851,11 +3849,9 @@ cik,company,exchange,industry
 1997652,Tamboran Resources (TBN),NYSE,Oil and gas
 1997859,WEBTOON Entertainment (WBTN),Nasdaq,Books and newspapers
 1998768,Proficient Auto Logistics (PAL),Nasdaq,Transport
-1998781,IB Acquisition (IBAC),Nasdaq,Business services
 1999001,Six Flags Entertainment (FUN),NYSE,Entertainment
 1999480,Alto Neuroscience (ANRO),NYSE,Medicines and biotech
 2000178,Loar Holdings (LOAR),NYSE,Aircraft
-2000410,Eureka Acquisition (EURK),Nasdaq,Transport
 2000775,Vesicor Therapeutics Holdings (VESI),Nasdaq,Medicines and biotech
 2001184,PACS Group (PACS),NYSE,Hospitals and care
 2002988,Retension Pharmaceuticals (RTSN),Nasdaq,Medicines and biotech
@@ -3869,7 +3865,6 @@ cik,company,exchange,industry
 2007919,Inhibrx Biosciences (INBX),Nasdaq,Medicines and biotech
 2009312,Powerus (PUSA),Nasdaq,Entertainment
 2009684,Seaport Entertainment Group (SEG),NYSE,Entertainment
-2010653,Future Vision II Acquisition (FVN),Nasdaq,Software
 2010788,Exozymes (EXOZ),Nasdaq,Medicines and biotech
 2011208,Safe Pro Group (SPAI),Nasdaq,Software
 2011286,Amentum Holdings (AMTM),NYSE,Business services
@@ -3902,7 +3897,6 @@ cik,company,exchange,industry
 2023016,Turn Therapeutics (TTRX),Nasdaq,Medicines and biotech
 2023554,Sandisk (SNDK),Nasdaq,Computers
 2023658,Bicara Therapeutics (BCAX),Nasdaq,Medicines and biotech
-2023676,Launch Two Acquisition (LPBB),Nasdaq,Metal products
 2023730,Hadron Energy (HDRN),Nasdaq,Utilities
 2024218,Summit Midstream (SMC),NYSE,Utilities
 2025410,StandardAero (SARO),NYSE,Aircraft
@@ -3912,13 +3906,10 @@ cik,company,exchange,industry
 2026478,Newsmax (NMAX),NYSE,Telecom and TV
 2026767,Goodvision AI Holding (GVAI),Nasdaq,Business services
 2027317,Curbline Properties (CURB),NYSE,Real estate
-2028027,Newbury Street II Acquisition (NTWO),Nasdaq,Electrical equipment
 2028293,Rain Enhancement Technologies Holdco (RAIN),Nasdaq,Machinery
 2028336,New ERA Energy & Digital (NUAI),Nasdaq,Oil and gas
 2028707,Merlin (MRLN),Nasdaq,Software
-2028935,FACT II Acquisition (FACT),Nasdaq,Aircraft
 2029118,Infinity Natural Resources (INR),NYSE,Oil and gas
-2030482,Plum Acquisition Corp. IV (PLMK),Nasdaq,Utilities
 2030522,Marwynn Holdings (MWYN),Nasdaq,Wholesale
 2030617,Picard Medical (PMI),NYSE,Medical equipment
 2030763,DataMeds AI (MEDS),Nasdaq,Wholesale
@@ -3927,7 +3918,6 @@ cik,company,exchange,industry
 2032341,Cyabra (CYAB),Nasdaq,Software
 2032545,Callan JMB (CJMB),Nasdaq,Business services
 2032966,TIC Solutions (TIC),NYSE,Business services
-2033122,Berto Acquisition (TACO),Nasdaq,Machinery
 2033383,Fusemachines (FUSE),Nasdaq,Software
 2033770,CID Holdco (DAIC),Nasdaq,Software
 2035149,Flowco Holdings (FLOC),NYSE,Machinery
@@ -3954,14 +3944,10 @@ cik,company,exchange,industry
 2048951,Teamshares (TMS),Nasdaq,Shops
 2049662,Factorial Energy (FAC),Nasdaq,Electrical equipment
 2051380,GrabAGun Digital Holdings (PEW),NYSE,Shops
-2051587,BEST SPAC I Acquisition (BSAA),Nasdaq,Personal services
 2051820,Mount Logan Capital (MLCI),Nasdaq,Brokers and funds
-2051985,Iron Horse Acquisition II (IRHO),Nasdaq,Business services
-2052162,Digital Asset Acquisition (DAAQ),Nasdaq,Banks
 2052568,Legence (LGN),Nasdaq,Construction
 2052959,Lionsgate Studios (LION),NYSE,Entertainment
 2053641,Elite Express Holding (ETS),Nasdaq,Transport
-2053927,Wintergreen Acquisition (WTG),Nasdaq,Software
 2054696,NIQ Global Intelligence (NIQ),NYSE,Software
 2055116,Kestrel Group (KG),Nasdaq,Insurance
 2055592,Gemini Space Station (GEMI),Nasdaq,Banks
@@ -3976,7 +3962,6 @@ cik,company,exchange,industry
 2063196,Netskope (NTSK),Nasdaq,Software
 2063863,Elauwit Connection (ELWT),Nasdaq,Telecom and TV
 2064124,Figure Technology Solutions (FIGR),Nasdaq,Banks
-2064658,Yorkville Acquisition (MCGA),Nasdaq,Banks
 2064947,WaterBridge Infrastructure (WBI),NYSE,Oil and gas
 2064953,Solstice Advanced Materials (SOLS),Nasdaq,Chemicals
 2065601,Central Bancompany (CBC),Nasdaq,Banks
@@ -3984,7 +3969,6 @@ cik,company,exchange,industry
 2065708,Andersen Group (ANDG),NYSE,Business services
 2066836,Conexeu Sciences (CNXU),Nasdaq,Medical equipment
 2067129,Neptune Insurance Holdings (NP),NYSE,Insurance
-2067592,McKinley Acquisition (MKLY),Nasdaq,Software
 2067627,Terra Innovatum Global (NKLR),Nasdaq,Metal products
 2067674,Silver Bow Mining (SBMT),NYSE,Gold and silver
 2067767,NextBoat (NXB),NYSE,Ships and trains
@@ -3996,23 +3980,18 @@ cik,company,exchange,industry
 2070457,Twenty One Capital (XXI),NYSE,Banks
 2070542,AIB Data Centers (AIB),NYSE,Brokers and funds
 2070849,BillionToOne (BLLN),Nasdaq,Hospitals and care
-2070887,Crown Reserve Acquisition Corp. I (CRAC),Nasdaq,Shops
 2071288,Lumexa Imaging Holdings (LMRI),Nasdaq,Hospitals and care
 2071778,Fermi (FRMI),Nasdaq,Brokers and funds
 2073153,Hoyne Bancorp (HYNE),Nasdaq,Banks
-2073515,ARC Group Acquisition I (ARCL),Nasdaq,Banks
 2074176,Viper Energy (VNOM),Nasdaq,Oil and gas
 2074850,General Fusion Group (GFUZ),Nasdaq,Utilities
 2074973,Agility Robotics (AGLT),Nasdaq,Machinery
 2075320,Polaryx Therapeutics (PLYX),Nasdaq,Medicines and biotech
 2076163,Silvia (SVIA),Nasdaq,Banks
-2076192,Westin Acquisition (WSTN),Nasdaq,Hospitals and care
-2077033,Miluna Acquisition (MMTX),Nasdaq,Software
 2077709,Rank One Computing (ROC),Nasdaq,Software
 2078008,Versigent (VGNT),NYSE,Cars and trucks
 2078416,Liberty Live Holdings (LLYVA),Nasdaq,Entertainment
 2078856,Hyperliquid Strategies (PURR),Nasdaq,Banks
-2079013,Hall Chadwick Acquisition (HCAC),Nasdaq,Steel
 2079272,Lakewood-Amedex Biotherapeutics (LABT),Nasdaq,Medicines and biotech
 2079720,Buda Juice (BUDA),NYSE,Beer and spirits
 2079999,Cardinal Infrastructure Group (CDNL),Nasdaq,Construction
@@ -4020,7 +3999,6 @@ cik,company,exchange,industry
 2080126,Forgent Power Solutions (FPS),NYSE,Electrical equipment
 2080215,StableCoinX (USDE),Nasdaq,Banks
 2080921,ARKO Petroleum (APC),Nasdaq,Wholesale
-2081300,SPACSphere Acquisition (SSAC),Nasdaq,Software
 2082247,FedEx Freight Holding (FDXF),NYSE,Transport
 2082866,Pinnacle Financial Partners (PNFP),NYSE,Banks
 2083125,Presidio Production (FTW),NYSE,Oil and gas
@@ -4029,11 +4007,9 @@ cik,company,exchange,industry
 2084026,QumulusAI (QMLS),Nasdaq,Business services
 2084227,Advasa Holdings (ADBT),Nasdaq,Software
 2085187,Bob's Discount Furniture (BOBS),NYSE,Shops
-2085485,APEX Tech Acquisition (TRAD),NYSE,Software
 2085659,EigenQ Holdings (SVAQ),Nasdaq,Software
 2086587,York Space Systems (YSS),NYSE,Defence
 2086716,Standard Nuclear (STDN),NYSE,Chemicals
-2087087,Black Spade Acquisition III (BIII),NYSE,Telecom and TV
 2088082,Electra Therapeutics (ETRA),Nasdaq,Medicines and biotech
 2088281,Midera Food Processing (MFP),Nasdaq,Machinery
 2088805,Elroy Air (ELRY),Nasdaq,Aircraft
@@ -4041,7 +4017,6 @@ cik,company,exchange,industry
 2089271,Honeywell Aerospace (HONA),Nasdaq,Aircraft
 2089283,Eagle Nuclear Energy (NUCL),Nasdaq,Mining
 2090312,Mobility Global (MBGL),NYSE,Business services
-2090452,FG Imperii Acquisition (FGII),Nasdaq,Brokers and funds
 2090646,Boost Run (BRUN),Nasdaq,Business services
 2091017,Sunshine Silver Mining & Refining (SSMR),NYSE,Gold and silver
 2091349,First Tracks Biotherapeutics (TRAX),Nasdaq,Medicines and biotech
@@ -4079,17 +4054,14 @@ cik,company,exchange,industry
 2110029,ERock (EROC),NYSE,Electrical equipment
 2110105,Quantinuum (QNT),Nasdaq,Software
 2110117,Itg (ITG),Nasdaq,Construction
-2111542,ACP Holdings Acquisition (ACGC),Nasdaq,Software
 2111846,Game Your Game (GYGY),Nasdaq,Software
 2111860,Xtend AI Robotics (XTND),NYSE,Defence
-2112457,Amanat Acquisition (AMAN),Nasdaq,Medicines and biotech
 2114044,Hemab Therapeutics Holdings (COAG),Nasdaq,Medicines and biotech
 2115119,Columbia Financial (CLBK),Nasdaq,Banks
 2115436,ExxonMobil Holdings (XOM),NYSE,Oil and gas
 2118032,Oak Hill Bio (RACC),Nasdaq,Medicines and biotech
 2118195,Applied Aerospace & Defense (AADX),NYSE,Aircraft
 2119322,Digimarc (DMRC),Nasdaq,Software
-2121703,FortuneX Acquisition (FXAC),Nasdaq,Real estate
 2123613,Kardigan (KARD),Nasdaq,Medicines and biotech
 2124080,Aspen Neuroscience (ASPE),Nasdaq,Medicines and biotech
 2124472,Orion180 Insurance Group (OIG),Nasdaq,Insurance
