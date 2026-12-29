@@ -181,6 +181,8 @@ def save(companies, reports, problems, labels, made):
     cuts = set(problems[problems.problem_no == COST_CUTS].report)
     out = reports.assign(news=[real.get(r.report) or news_of(r.form, r.items, r.report not in cuts, names) for r in reports.itertuples()],
                          problem=reports.report.isin(real.index).astype(int))
+    again = out.groupby(["cik", "date", "news"]).cumcount()  # the same news twice on one day: number the second one
+    out["news"] = [n if k == 0 else f"{n} ({k + 1})" for n, k in zip(out.news, again)]
     files, keep = [], set()
     for kind, table, cols in (("reports", out, ["report", "cik", "date", "news", "problem", "file"]),
                               ("problems", problems, ["report", "cik", "date", "problem_no"])):
