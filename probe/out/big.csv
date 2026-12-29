@@ -1,0 +1,1001 @@
+cik,rank,tick,name,sic,sicd
+320193,1,AAPL,Apple Inc.,3571,Electronic Computers
+1652044,2,GOOGL,Alphabet Inc.,7370,"Services-Computer Programming, Data Processing, Etc."
+789019,3,MSFT,MICROSOFT CORP,7372,Services-Prepackaged Software
+1045810,4,NVDA,NVIDIA CORP,3674,Semiconductors & Related Devices
+1018724,5,AMZN,AMAZON COM INC,5961,Retail-Catalog & Mail-Order Houses
+1730168,6,AVGO,Broadcom Inc.,3674,Semiconductors & Related Devices
+1326801,7,META,"Meta Platforms, Inc.",7370,"Services-Computer Programming, Data Processing, Etc."
+1318605,8,TSLA,"Tesla, Inc.",3711,Motor Vehicles & Passenger Car Bodies
+1067983,9,BRK-B,BERKSHIRE HATHAWAY INC,6331,"Fire, Marine & Casualty Insurance"
+59478,10,LLY,ELI LILLY & Co,2834,Pharmaceutical Preparations
+104169,11,WMT,Walmart Inc.,5331,Retail-Variety Stores
+723125,13,MU,MICRON TECHNOLOGY INC,3674,Semiconductors & Related Devices
+1403161,14,V,VISA INC.,7389,"Services-Business Services, NEC"
+19617,15,JPM,JPMORGAN CHASE & CO,6021,National Commercial Banks
+2488,16,AMD,ADVANCED MICRO DEVICES INC,3674,Semiconductors & Related Devices
+2115436,17,XOM,ExxonMobil Holdings Corp,2911,Petroleum Refining
+200406,18,JNJ,JOHNSON & JOHNSON,2834,Pharmaceutical Preparations
+1141391,19,MA,Mastercard Inc,7389,"Services-Business Services, NEC"
+858877,20,CSCO,"CISCO SYSTEMS, INC.",3576,Computer Communications Equipment
+1551152,22,ABBV,AbbVie Inc.,2834,Pharmaceutical Preparations
+1321655,23,PLTR,Palantir Technologies Inc.,7372,Services-Prepackaged Software
+909832,24,COST,COSTCO WHOLESALE CORP /NEW,5331,Retail-Variety Stores
+1327567,25,PANW,Palo Alto Networks Inc,3577,"Computer Peripheral Equipment, NEC"
+93410,26,CVX,CHEVRON CORP,2911,Petroleum Refining
+80424,27,PG,PROCTER & GAMBLE Co,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+21344,28,KO,COCA COLA CO,2080,Beverages
+1341439,29,ORCL,ORACLE CORP,7372,Services-Prepackaged Software
+40545,30,GE,GENERAL ELECTRIC CO,3600,Electronic & Other Electrical Equipment (No Computer Equip)
+310158,31,MRK,"Merck & Co., Inc.",2834,Pharmaceutical Preparations
+354950,32,HD,"HOME DEPOT, INC.",5211,Retail-Lumber & Other Building Materials Dealers
+70858,33,BAC,BANK OF AMERICA CORP /DE/,6021,National Commercial Banks
+731766,34,UNH,UNITEDHEALTH GROUP INC,6324,Hospital & Medical Service Plans
+50863,35,INTC,INTEL CORP,3674,Semiconductors & Related Devices
+1596532,36,ANET,"Arista Networks, Inc.",3576,Computer Communications Equipment
+1413329,38,PM,Philip Morris International Inc.,2111,Cigarettes
+101829,39,RTX,RTX Corp,3724,Aircraft Engines & Engine Parts
+97745,42,TMO,THERMO FISHER SCIENTIFIC INC.,3829,"Measuring & Controlling Devices, NEC"
+18230,43,CAT,CATERPILLAR INC,3531,Construction Machinery & Equip
+1065280,44,NFLX,NETFLIX INC,7841,Services-Video Tape Rental
+51143,45,IBM,INTERNATIONAL BUSINESS MACHINES CORP,3570,Computer & office Equipment
+97476,46,TXN,TEXAS INSTRUMENTS INC,3674,Semiconductors & Related Devices
+1535527,48,CRWD,"CrowdStrike Holdings, Inc.",7372,Services-Prepackaged Software
+895421,49,MS,MORGAN STANLEY,6211,"Security Brokers, Dealers & Flotation Companies"
+318154,51,AMGN,AMGEN INC,2836,"Biological Products, (No Diagnostic Substances)"
+72971,53,WFC,WELLS FARGO & COMPANY/MN,6021,National Commercial Banks
+886982,55,GS,GOLDMAN SACHS GROUP INC,6211,"Security Brokers, Dealers & Flotation Companies"
+6951,56,AMAT,APPLIED MATERIALS INC /DE,3674,Semiconductors & Related Devices
+1707925,57,LIN,LINDE PLC,2810,Industrial Inorganic Chemicals
+1744489,58,DIS,Walt Disney Co,7990,Services-Miscellaneous Amusement & Recreation
+1594805,59,SHOP,SHOPIFY INC.,7372,Services-Prepackaged Software
+1571996,60,DELL,Dell Technologies Inc.,3571,Electronic Computers
+707549,61,LRCX,LAM RESEARCH CORP,3559,"Special Industry Machinery, NEC"
+1996810,62,GEV,GE Vernova Inc.,3600,Electronic & Other Electrical Equipment (No Computer Equip)
+732712,64,VZ,VERIZON COMMUNICATIONS INC,4813,Telephone Communications (No Radiotelephone)
+4962,66,AXP,AMERICAN EXPRESS CO,6199,Finance Services
+882095,67,GILD,"GILEAD SCIENCES, INC.",2836,"Biological Products, (No Diagnostic Substances)"
+63908,68,MCD,MCDONALDS CORP,5812,Retail-Eating  Places
+766704,70,WELL,WELLTOWER INC.,6798,Real Estate Investment Trusts
+820313,71,APH,AMPHENOL CORP /DE/,3678,Electronic Connectors
+77476,73,PEP,PEPSICO INC,2080,Beverages
+1800,74,ABT,ABBOTT LABORATORIES,2834,Pharmaceutical Preparations
+831001,75,C,CITIGROUP INC,6021,National Commercial Banks
+1283699,77,TMUS,"T-Mobile US, Inc.",4812,Radiotelephone Communications
+319201,78,KLAC,KLA CORP,3827,Optical Instruments & Lenses
+804328,81,QCOM,QUALCOMM INC/DE,3663,Radio & Tv Broadcasting & Communications Equipment
+2012383,82,BLK,"BlackRock, Inc.",6211,"Security Brokers, Dealers & Flotation Companies"
+753308,83,NEE,NEXTERA ENERGY INC,4911,Electric Services
+6281,85,ADI,ANALOG DEVICES INC,3674,Semiconductors & Related Devices
+315189,86,DE,DEERE & CO,3523,Farm Machinery & Equipment
+100885,87,UNP,UNION PACIFIC CORP,4011,"Railroads, Line-Haul Operating"
+313616,88,DHR,DANAHER CORP /DE/,3823,"Industrial Instruments For Measurement, Display, and Control"
+1751008,89,APP,AppLovin Corp,7370,"Services-Computer Programming, Data Processing, Etc."
+316709,91,SCHW,SCHWAB CHARLES CORP,6211,"Security Brokers, Dealers & Flotation Companies"
+732717,92,T,AT&T INC.,4813,Telephone Communications (No Radiotelephone)
+1163165,94,COP,CONOCOPHILLIPS,2911,Petroleum Refining
+109198,97,TJX,TJX COMPANIES INC /DE/,5651,Retail-Family Clothing Stores
+78003,99,PFE,PFIZER INC,2834,Pharmaceutical Preparations
+1035267,100,ISRG,INTUITIVE SURGICAL INC,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1262039,102,FTNT,"Fortinet, Inc.",3577,"Computer Peripheral Equipment, NEC"
+1835632,104,MRVL,"Marvell Technology, Inc.",3674,Semiconductors & Related Devices
+936468,105,LMT,LOCKHEED MARTIN CORP,3760,Guided Missiles & Space Vehicles & Parts
+1393818,106,BX,Blackstone Inc.,6282,Investment Advice
+1477333,107,NET,"Cloudflare, Inc.",7372,Services-Prepackaged Software
+1381197,109,IBKR,"Interactive Brokers Group, Inc.",6211,"Security Brokers, Dealers & Flotation Companies"
+896159,111,CB,Chubb Ltd,6331,"Fire, Marine & Casualty Insurance"
+1137789,112,STX,Seagate Technology Holdings plc,3572,Computer Storage Devices
+64040,113,SPGI,S&P Global Inc.,7320,"Services-Consumer Credit Reporting, Collection Agencies"
+106040,114,WDC,WESTERN DIGITAL CORP,3572,Computer Storage Devices
+875320,117,VRTX,VERTEX PHARMACEUTICALS INC / MA,2834,Pharmaceutical Preparations
+1467373,118,ACN,Accenture plc,7389,"Services-Business Services, NEC"
+80661,119,PGR,PROGRESSIVE CORP/OH/,6331,"Fire, Marine & Casualty Insurance"
+1551182,120,ETN,Eaton Corp plc,3590,Misc Industrial & Commercial Machinery & Equipment
+1045609,122,PLD,"Prologis, Inc.",6798,Real Estate Investment Trusts
+764180,123,MO,"ALTRIA GROUP, INC.",2111,Cigarettes
+12927,124,BA,BOEING CO,3721,Aircraft
+927653,130,MCK,MCKESSON CORP,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+1543151,131,UBER,"Uber Technologies, Inc",7389,"Services-Business Services, NEC"
+8670,132,ADP,AUTOMATIC DATA PROCESSING INC,7374,Services-Computer Processing & Data Preparation
+1108524,133,CRM,"Salesforce, Inc.",7372,Services-Prepackaged Software
+60667,135,LOW,LOWES COMPANIES INC,5211,Retail-Lumber & Other Building Materials Dealers
+1001838,136,SCCO,SOUTHERN COPPER CORP/,1000,Metal Mining
+829224,137,SBUX,STARBUCKS CORP,5810,Retail-Eating & Drinking Places
+76334,138,PH,Parker-Hannifin Corp,3490,Miscellaneous Fabricated Metal Products
+1613103,140,MDT,Medtronic plc,3845,Electromedical & Electrotherapeutic Apparatus
+14272,141,BMY,BRISTOL MYERS SQUIBB CO,2834,Pharmaceutical Preparations
+1156375,142,CME,CME GROUP INC.,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+310764,143,SYK,STRYKER CORP,3841,Surgical & Medical Instruments & Apparatus
+1075531,144,BKNG,Booking Holdings Inc.,4700,Transportation Services
+1164727,145,NEM,NEWMONT Corp /DE/,1040,Gold and Silver Ores
+1559720,148,ABNB,"Airbnb, Inc.",7340,Services-To Dwellings & Other Buildings
+895728,149,ENB,ENBRIDGE INC,4610,Pipe Lines (No Natural Gas)
+92122,150,SO,SOUTHERN CO,4911,Electric Services
+872589,151,REGN,"REGENERON PHARMACEUTICALS, INC.",2834,Pharmaceutical Preparations
+860730,152,HCA,"HCA Healthcare, Inc.",8062,"Services-General Medical & Surgical Hospitals, NEC"
+1640147,153,SNOW,Snowflake Inc.,7372,Services-Prepackaged Software
+1101239,154,EQIX,EQUINIX INC,6798,Real Estate Investment Trusts
+1048286,156,MAR,MARRIOTT INTERNATIONAL INC /MD/,7011,Hotels & Motels
+927628,157,COF,CAPITAL ONE FINANCIAL CORP,6021,National Commercial Banks
+40533,158,GD,GENERAL DYNAMICS CORP,3730,Ship & Boat Building & Repairing
+64803,159,CVS,CVS HEALTH Corp,5912,Retail-Drug Stores and Proprietary Stores
+1035002,161,VLO,VALERO ENERGY CORP/TX,2911,Petroleum Refining
+62709,162,MRSH,"MARSH & MCLENNAN COMPANIES, INC.",6411,"Insurance Agents, Brokers & Service"
+1571949,163,ICE,"Intercontinental Exchange, Inc.",6200,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+1682852,164,MRNA,"Moderna, Inc.",2836,"Biological Products, (No Diagnostic Substances)"
+1326160,166,DUK,Duke Energy CORP,4931,Electric & Other Services Combined
+1050915,167,PWR,"QUANTA SERVICES, INC.",1731,Electrical Work
+1510295,168,MPC,Marathon Petroleum Corp,2911,Petroleum Refining
+2023554,170,SNDK,Sandisk Corp,3572,Computer Storage Devices
+4281,171,HWM,Howmet Aerospace Inc.,3350,Rolling Drawing & Extruding of  Nonferrous Metals
+1868275,173,CEG,Constellation Energy Corp,4911,Electric Services
+1534701,174,PSX,Phillips 66,2911,Petroleum Refining
+1090727,175,UPS,UNITED PARCEL SERVICE INC,4210,Trucking & Courier Services (No Air)
+1166691,177,CMCSA,COMCAST CORP,4841,Cable & Other Pay Television Services
+66740,178,MMM,3M CO,3841,Surgical & Medical Instruments & Apparatus
+823768,179,WM,WASTE MANAGEMENT INC,4953,Refuse Systems
+1390777,180,BNY,Bank of New York Mellon Corp,6022,State Commercial Banks
+1053507,183,AMT,AMERICAN TOWER CORP /MA/,6798,Real Estate Investment Trusts
+68505,184,MSI,"Motorola Solutions, Inc.",3663,Radio & Tv Broadcasting & Communications Equipment
+107263,186,WMB,"WILLIAMS COMPANIES, INC.",4922,Natural Gas Transmission
+24741,187,GLW,CORNING INC /NY,3357,Drawing & Insulating of  Nonferrous Wire
+277948,188,CSX,CSX CORP,4011,"Railroads, Line-Haul Operating"
+723254,190,CTAS,CINTAS CORP,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+32604,191,EMR,EMERSON ELECTRIC CO,3600,Electronic & Other Electrical Equipment (No Computer Equip)
+1690820,192,CVNA,CARVANA CO.,5500,Retail-Auto Dealers & Gasoline Stations
+865752,194,MNST,Monster Beverage Corp,2086,Bottled & Canned Soft Drinks & Carbonated Waters
+1466258,195,TT,Trane Technologies plc,3822,Auto Controls For Regulating Residential & Comml Environments
+1404912,198,KKR,KKR & Co. Inc.,6282,Investment Advice
+31462,199,ECL,ECOLAB INC.,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+833444,200,JCI,Johnson Controls International plc,3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip
+1063761,201,SPG,SIMON PROPERTY GROUP INC.,6798,Real Estate Investment Trusts
+89800,202,SHW,SHERWIN WILLIAMS CO,5200,"Retail-Building Materials, Hardware, Garden Supply"
+1156039,203,ELV,"Elevance Health, Inc.",6324,Hospital & Medical Service Plans
+1059556,204,MCO,MOODYS CORP /DE/,7320,"Services-Consumer Credit Reporting, Collection Agencies"
+1937926,205,BAM,Brookfield Asset Management Ltd.,6282,Investment Advice
+36104,206,USB,US BANCORP \DE\,6021,National Commercial Banks
+1373715,207,NOW,"ServiceNow, Inc.",7372,Services-Prepackaged Software
+884887,209,RCL,ROYAL CARIBBEAN CRUISES LTD,4400,Water Transportation
+1133421,210,NOC,NORTHROP GRUMMAN CORP /DE/,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+1061219,211,EPD,ENTERPRISE PRODUCTS PARTNERS L.P.,4922,Natural Gas Transmission
+796343,213,ADBE,ADOBE INC.,7372,Services-Prepackaged Software
+16875,215,CP,CANADIAN PACIFIC KANSAS CITY LTD/CN,4011,"Railroads, Line-Haul Operating"
+883241,216,SNPS,SYNOPSYS INC,7372,Services-Prepackaged Software
+1103982,217,MDLZ,"Mondelez International, Inc.",2000,Food and Kindred Products
+713676,218,PNC,"PNC FINANCIAL SERVICES GROUP, INC.",6021,National Commercial Banks
+49826,219,ITW,ILLINOIS TOOL WORKS INC,3560,General Industrial Machinery & Equipment
+1585689,220,HLT,Hilton Worldwide Holdings Inc.,7011,Hotels & Motels
+86312,221,TRV,"TRAVELERS COMPANIES, INC.",6331,"Fire, Marine & Casualty Insurance"
+1099590,223,MELI,MERCADOLIBRE INC,7389,"Services-Business Services, NEC"
+1467858,224,GM,General Motors Co,3711,Motor Vehicles & Passenger Car Bodies
+1792789,225,DASH,"DoorDash, Inc.",7389,"Services-Business Services, NEC"
+813672,227,CDNS,CADENCE DESIGN SYSTEMS INC,7372,Services-Prepackaged Software
+821189,228,EOG,EOG RESOURCES INC,1311,Crude Petroleum & Natural Gas
+21665,229,CL,COLGATE PALMOLIVE CO,2844,"Perfumes, Cosmetics & Other Toilet Preparations"
+1506307,231,KMI,"KINDER MORGAN, INC.",4922,Natural Gas Transmission
+1060391,232,RSG,"REPUBLIC SERVICES, INC.",4953,Refuse Systems
+896878,233,INTU,INTUIT INC.,7372,Services-Prepackaged Software
+702165,234,NSC,NORFOLK SOUTHERN CORP,4011,"Railroads, Line-Haul Operating"
+773840,235,HON,HONEYWELL INTERNATIONAL INC,3724,Aircraft Engines & Engine Parts
+354190,239,AJG,Arthur J. Gallagher & Co.,6411,"Insurance Agents, Brokers & Service"
+831259,240,FCX,FREEPORT-MCMORAN INC,1000,Metal Mining
+1048911,241,FDX,FEDEX CORP,4513,Air Courier Services
+898173,245,ORLY,O REILLY AUTOMOTIVE INC,5531,Retail-Auto & Home Supply Stores
+27419,246,TGT,TARGET CORP,5331,Retail-Variety Stores
+1674101,247,VRT,Vertiv Holdings Co,3679,"Electronic Components, NEC"
+1561550,248,DDOG,"Datadog, Inc.",7372,Services-Prepackaged Software
+1260221,249,TDG,TransDigm Group INC,3728,"Aircraft Parts & Auxiliary Equipment, NEC"
+1067701,250,URI,"UNITED RENTALS, INC.",7359,"Services-Equipment Rental & Leasing, NEC"
+1280452,251,MPWR,"MONOLITHIC POWER SYSTEMS, INC.",3674,Semiconductors & Related Devices
+315293,252,AON,Aon plc,6411,"Insurance Agents, Brokers & Service"
+1739940,253,CI,Cigna Group,6324,Hospital & Medical Service Plans
+87347,255,SLB,SLB LIMITED/NV,1389,"Oil & Gas Field Services, NEC"
+1140859,257,COR,"Cencora, Inc.",5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+1783879,259,HOOD,"Robinhood Markets, Inc.",6211,"Security Brokers, Dealers & Flotation Companies"
+4904,260,AEP,AMERICAN ELECTRIC POWER CO INC,4911,Electric Services
+1858681,261,APO,"Apollo Global Management, Inc.",6282,Investment Advice
+885725,262,BSX,BOSTON SCIENTIFIC CORP,3841,Surgical & Medical Instruments & Apparatus
+1389170,265,TRGP,Targa Resources Corp.,4922,Natural Gas Transmission
+1276187,266,ET,Energy Transfer LP,4922,Natural Gas Transmission
+1413447,268,NXPI,NXP Semiconductors N.V.,3674,Semiconductors & Related Devices
+1297996,269,DLR,"DIGITAL REALTY TRUST, INC.",6798,Real Estate Investment Trusts
+277135,270,GWW,"W.W. GRAINGER, INC.",5000,Wholesale-Durable Goods
+1645590,271,HPE,Hewlett Packard Enterprise Co,3570,Computer & office Equipment
+2969,273,APD,"Air Products & Chemicals, Inc.",2810,Industrial Inorganic Chemicals
+899051,274,ALL,ALLSTATE CORP,6331,"Fire, Marine & Casualty Insurance"
+721371,276,CAH,CARDINAL HEALTH INC,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+3570,277,LNG,"Cheniere Energy, Inc.",4924,Natural Gas Distribution
+1120193,278,NDAQ,"NASDAQ, INC.",6200,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+55785,279,KMB,KIMBERLY CLARK CORP,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes)
+1385157,280,TEL,TE Connectivity plc,5065,"Wholesale-Electronic Parts & Equipment, NEC"
+1664703,281,BE,Bloom Energy Corp,3620,Electrical Industrial Apparatus
+26172,282,CMI,CUMMINS INC,3510,Engines & Turbines
+73309,285,NUE,NUCOR CORP,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+745732,286,ROST,"ROSS STORES, INC.",5651,Retail-Family Clothing Stores
+1393311,287,PSA,Public Storage,6798,Real Estate Investment Trusts
+1099800,288,EW,Edwards Lifesciences Corp,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+815556,290,FAST,FASTENAL CO,5200,"Retail-Building Materials, Hardware, Garden Supply"
+1552000,291,MPLX,MPLX LP,4610,Pipe Lines (No Natural Gas)
+1039684,292,OKE,ONEOK INC /NEW/,4923,Natural Gas Transmisison & Distribution
+715957,294,D,"DOMINION ENERGY, INC",4911,Electric Services
+849395,295,CRH,CRH PUBLIC LTD CO,3241,"Cement, Hydraulic"
+1099219,298,MET,METLIFE INC,6311,Life Insurance
+10795,299,BDX,BECTON DICKINSON & CO,3841,Surgical & Medical Instruments & Apparatus
+874716,300,IDXX,IDEXX LABORATORIES INC /DE,2835,In Vitro & In Vivo Diagnostic Substances
+4977,301,AFL,AFLAC INC,6321,Accident & Health Insurance
+1633978,303,LITE,Lumentum Holdings Inc.,3669,"Communications Equipment, NEC"
+726728,304,O,REALTY INCOME CORP,6798,Real Estate Investment Trusts
+75362,305,PCAR,PACCAR INC,3711,Motor Vehicles & Passenger Car Bodies
+1315098,306,RBLX,Roblox Corp,7372,Services-Prepackaged Software
+27904,308,DAL,"DELTA AIR LINES, INC.",4512,"Air Transportation, Scheduled"
+1037868,309,AME,AMETEK INC/,3823,"Industrial Instruments For Measurement, Display, and Control"
+49938,310,IMO,IMPERIAL OIL LTD,2911,Petroleum Refining
+2089271,311,HONA,Honeywell Aerospace Inc.,3724,Aircraft Engines & Engine Parts
+2046386,312,MDLN,Medline Inc.,3841,Surgical & Medical Instruments & Apparatus
+1121788,313,GRMN,GARMIN LTD,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+906107,316,VMRK,VIVMARK RESIDENTIAL,6798,Real Estate Investment Trusts
+797468,317,OXY,OCCIDENTAL PETROLEUM CORP /DE/,1311,Crude Petroleum & Natural Gas
+1601046,318,KEYS,"Keysight Technologies, Inc.",3823,"Industrial Instruments For Measurement, Display, and Control"
+49071,319,HUM,HUMANA INC,6324,Hospital & Medical Service Plans
+1090872,320,A,"AGILENT TECHNOLOGIES, INC.",3826,Laboratory Analytical Instruments
+1032208,321,SRE,SEMPRA,4932,Gas & Other Services Combined
+1651308,322,ONC,BeOne Medicines Ltd.,2834,Pharmaceutical Preparations
+1539838,323,FANG,"Diamondback Energy, Inc.",1311,Crude Petroleum & Natural Gas
+72903,324,XEL,XCEL ENERGY INC,4931,Electric & Other Services Combined
+92230,325,TFC,TRUIST FINANCIAL CORP,6021,National Commercial Banks
+202058,326,LHX,"L3HARRIS TECHNOLOGIES, INC. /DE/",3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+65984,327,ETR,ENTERGY CORP /DE/,4911,Electric Services
+1511737,329,UI,Ubiquiti Inc.,3663,Radio & Tv Broadcasting & Communications Equipment
+37996,330,F,FORD MOTOR CO,3711,Motor Vehicles & Passenger Car Bodies
+820318,331,COHR,COHERENT CORP.,3827,Optical Instruments & Lenses
+1692819,333,VST,Vistra Corp.,4911,Electric Services
+1090012,336,DVN,DEVON ENERGY CORP/DE,1311,Crude Petroleum & Natural Gas
+320187,338,NKE,"NIKE, Inc.",3021,Rubber & Plastics Footwear
+740260,339,VTR,"Ventas, Inc.",6798,Real Estate Investment Trusts
+943452,340,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,3743,Railroad Equipment
+46619,341,HEI,HEICO CORP,3724,Aircraft Engines & Engine Parts
+866787,342,AZO,AUTOZONE INC,5531,Retail-Auto & Home Supply Stores
+1701605,343,BKR,Baker Hughes Co,3533,Oil & Gas Field Machinery & Equipment
+1000697,346,WAT,WATERS CORP /DE/,3826,Laboratory Analytical Instruments
+1418135,347,KDP,Keurig Dr Pepper Inc.,2080,Beverages
+818686,348,TEVA,TEVA PHARMACEUTICAL INDUSTRIES LTD,2834,Pharmaceutical Preparations
+1713683,349,ZS,"Zscaler, Inc.",7371,Services-Computer Programming Services
+1633917,350,PYPL,"PayPal Holdings, Inc.",7389,"Services-Business Services, NEC"
+1474432,351,P,"Everpure, Inc.",3572,Computer Storage Devices
+1058090,353,CMG,CHIPOTLE MEXICAN GRILL INC,5812,Retail-Eating  Places
+2011641,355,FERG,Ferguson Enterprises Inc. /DE/,5070,Wholesale-Hardware & Plumbing & Heating Equipment & Supplies
+1408198,356,MSCI,MSCI Inc.,7389,"Services-Business Services, NEC"
+1335258,357,LYV,"Live Nation Entertainment, Inc.",7900,Services-Amusement & Recreation Services
+1478242,360,IQV,IQVIA HOLDINGS INC.,8731,Services-Commercial Physical & Biological Research
+1109357,361,EXC,EXELON CORP,4931,Electric & Other Services Combined
+1604821,363,NTRA,"Natera, Inc.",8071,Services-Medical Laboratories
+769397,364,ADSK,"Autodesk, Inc.",7372,Services-Prepackaged Software
+2128626,365,VYLR,Vylor Inc.,0100,Agricultural Production-Crops
+1041061,366,YUM,YUM BRANDS INC,5812,Retail-Eating  Places
+875045,367,BIIB,BIOGEN INC.,2836,"Biological Products, (No Diagnostic Substances)"
+1512673,368,XYZ,"Block, Inc.",7372,Services-Prepackaged Software
+1393052,369,VEEV,VEEVA SYSTEMS INC,7372,Services-Prepackaged Software
+882835,371,ROP,ROPER TECHNOLOGIES INC,3823,"Industrial Instruments For Measurement, Display, and Control"
+1805284,372,RKT,"Rocket Companies, Inc.",6162,Mortgage Bankers & Loan Correspondents
+1024478,373,ROK,"ROCKWELL AUTOMATION, INC",3829,"Measuring & Controlling Devices, NEC"
+2041610,375,SKYD,Skydance Corp,4833,Television Broadcasting Stations
+1176948,377,ARES,Ares Management Corp,6282,Investment Advice
+1047862,378,ED,CONSOLIDATED EDISON INC,4931,Electric & Other Services Combined
+1318220,379,WCN,"Waste Connections, Inc.",4953,Refuse Systems
+1065088,380,EBAY,EBAY INC,7389,"Services-Business Services, NEC"
+93751,381,STT,STATE STREET CORP,6022,State Commercial Banks
+1973266,384,TKO,"TKO Group Holdings, Inc.",7900,Services-Amusement & Recreation Services
+35527,385,FITB,FIFTH THIRD BANCORP,6022,State Commercial Banks
+820027,387,AMP,AMERIPRISE FINANCIAL INC,6282,Investment Advice
+1754301,388,FOXA,Fox Corp,4833,Television Broadcasting Stations
+1783180,389,CARR,CARRIER GLOBAL Corp,3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip
+1035983,390,FIX,COMFORT SYSTEMS USA INC,1731,Electrical Work
+815097,395,CCL,Carnival Corp Ltd.,4400,Water Transportation
+1660134,398,OKTA,"Okta, Inc.",7372,Services-Prepackaged Software
+56873,399,KR,KROGER CO,5411,Retail-Grocery Stores
+1002047,400,NTAP,"NetApp, Inc.",3572,Computer Storage Devices
+1138118,401,CBRE,"CBRE GROUP, INC.",6500,Real Estate
+916076,402,MLM,MARTIN MARIETTA MATERIALS INC,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+723531,403,PAYX,PAYCHEX INC,8700,"Services-Engineering, Accounting, Research, Management"
+5272,404,AIG,"AMERICAN INTERNATIONAL GROUP, INC.",6331,"Fire, Marine & Casualty Insurance"
+1628171,407,RVMD,"Revolution Medicines, Inc.",2836,"Biological Products, (No Diagnostic Substances)"
+1327811,408,WDAY,"Workday, Inc.",7374,Services-Computer Processing & Data Preparation
+946581,409,TTWO,TAKE TWO INTERACTIVE SOFTWARE INC,7372,Services-Prepackaged Software
+1051470,411,CCI,CROWN CASTLE INC.,6798,Real Estate Investment Trusts
+1374310,412,CBOE,"Cboe Global Markets, Inc.",6200,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+783325,413,WEC,"WEC ENERGY GROUP, INC.",4931,Electric & Other Services Combined
+1802768,414,RPRX,Royalty Pharma plc,2834,Pharmaceutical Preparations
+1137774,419,PRU,PRUDENTIAL FINANCIAL INC,6311,Life Insurance
+1819994,420,RKLB,Rocket Lab Corp,3760,Guided Missiles & Space Vehicles & Parts
+936395,421,CIEN,CIENA CORP,3661,Telephone & Telegraph Apparatus
+1001250,424,EL,ESTEE LAUDER COMPANIES INC,2844,"Perfumes, Cosmetics & Other Toilet Preparations"
+788784,425,PEG,PUBLIC SERVICE ENTERPRISE GROUP INC,4931,Electric & Other Services Combined
+1104506,428,INSM,INSMED Inc,2834,Pharmaceutical Preparations
+1618756,430,QSR,Restaurant Brands International Inc.,5812,Retail-Eating  Places
+1396009,431,VMC,Vulcan Materials CO,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+827054,432,MCHP,MICROCHIP TECHNOLOGY INC,3674,Semiconductors & Related Devices
+1736297,434,ALAB,"Astera Labs, Inc.",3674,Semiconductors & Related Devices
+1932393,437,GEHC,GE HealthCare Technologies Inc.,3844,X-Ray Apparatus & Tubes & Related Irradiation Apparatus
+1069183,438,AXON,"AXON ENTERPRISE, INC.",3480,"Ordnance & Accessories, (No Vehicles/Guided Missiles)"
+878927,441,ODFL,"OLD DOMINION FREIGHT LINE, INC.",4213,Trucking (No Local)
+1110803,442,ILMN,"ILLUMINA, INC.",3826,Laboratory Analytical Instruments
+100517,443,UAL,"United Airlines Holdings, Inc.",4512,"Air Transportation, Scheduled"
+882184,444,DHI,HORTON D R INC /DE/,1531,Operative Builders
+47111,445,HSY,HERSHEY CO,2060,Sugar & Confectionery Products
+1289490,447,EXR,Extra Space Storage Inc.,6798,Real Estate Investment Trusts
+1957132,448,SN,"SharkNinja, Inc.",3630,Household Appliances
+874766,449,HIG,"HARTFORD INSURANCE GROUP, INC.",6331,"Fire, Marine & Casualty Insurance"
+1020569,450,IRM,IRON MOUNTAIN INC,6798,Real Estate Investment Trusts
+97210,451,TER,"TERADYNE, INC",3825,Instruments For Meas & Testing of  Electricity & Elec Signals
+1555280,452,ZTS,Zoetis Inc.,2834,Pharmaceutical Preparations
+943819,453,RMD,RESMED INC,3841,Surgical & Medical Instruments & Apparatus
+2083785,454,SUNB,"Sunbelt Rentals Holdings, Inc.",7359,"Services-Equipment Rental & Leasing, NEC"
+1037646,455,MTD,METTLER TOLEDO INTERNATIONAL INC/,3826,Laboratory Analytical Instruments
+947484,456,ACGL,ARCH CAPITAL GROUP LTD.,6331,"Fire, Marine & Casualty Insurance"
+1004980,457,PCG,PG&E Corp,4931,Electric & Other Services Combined
+1834584,458,CPNG,"Coupang, Inc.",5961,Retail-Catalog & Mail-Order Houses
+1091667,459,CHTR,"CHARTER COMMUNICATIONS, INC. /MO/",4841,Cable & Other Pay Television Services
+1140536,461,WTW,WILLIS TOWERS WATSON PLC,6411,"Insurance Agents, Brokers & Service"
+1699150,462,IR,Ingersoll Rand Inc.,3560,General Industrial Machinery & Equipment
+1650372,463,TEAM,Atlassian Corp,7372,Services-Prepackaged Software
+1769628,465,CRWV,"CoreWeave, Inc.",7372,Services-Prepackaged Software
+2021728,466,CBRS,Cerebras Systems Inc.,3674,Semiconductors & Related Devices
+1071739,467,CNC,CENTENE CORP,6324,Hospital & Medical Service Plans
+1022671,470,STLD,STEEL DYNAMICS INC,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+1635088,471,ROIV,Roivant Sciences Ltd.,2834,Pharmaceutical Preparations
+866374,473,FLEX,FLEX LTD.,3672,Printed Circuit Boards
+920148,475,LH,LABCORP HOLDINGS INC.,8071,Services-Medical Laboratories
+898293,476,JBL,JABIL INC,3672,Printed Circuit Boards
+1094285,478,TDY,TELEDYNE TECHNOLOGIES INC,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+1014473,479,VRSN,VERISIGN INC/CA,7371,Services-Computer Programming Services
+1410636,481,AWK,"American Water Works Company, Inc.",4941,Water Supply
+33213,483,EQT,EQT Corp,1311,Crude Petroleum & Natural Gas
+1018963,484,ATI,ATI INC,3317,Steel Pipe & Tubes
+29534,485,DG,DOLLAR GENERAL CORP,5331,Retail-Variety Stores
+1093557,486,DXCM,DEXCOM INC,3841,Surgical & Medical Instruments & Apparatus
+1002910,487,AEE,AMEREN CORP,4931,Electric & Other Services Combined
+105634,489,EME,"EMCOR Group, Inc.",1731,Electrical Work
+1175454,490,CPAY,"CORPAY, INC.",7389,"Services-Business Services, NEC"
+1383650,491,CQP,"Cheniere Energy Partners, L.P.",4924,Natural Gas Distribution
+1415404,492,ECHO,EchoStar CORP,4899,"Communications Services, NEC"
+1943896,495,RBRK,"Rubrik, Inc.",7372,Services-Prepackaged Software
+1022079,496,DGX,QUEST DIAGNOSTICS INC,8071,Services-Medical Laboratories
+900075,498,CPRT,COPART INC,5500,Retail-Auto Dealers & Gasoline Stations
+720005,500,RJF,RAYMOND JAMES FINANCIAL INC,6211,"Security Brokers, Dealers & Flotation Companies"
+7084,503,ADM,Archer-Daniels-Midland Co,2070,Fats & Oils
+47217,504,HPQ,HP INC,3570,Computer & office Equipment
+2007855,505,VG,"Venture Global, Inc.",4924,Natural Gas Distribution
+1637459,506,KHC,Kraft Heinz Co,2030,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties"
+726958,508,CASY,CASEYS GENERAL STORES INC,5500,Retail-Auto Dealers & Gasoline Stations
+1030894,509,CLS,CELESTICA INC,3672,Printed Circuit Boards
+1050446,510,MSTR,Strategy Inc,6199,Finance Services
+936340,511,DTE,DTE ENERGY CO,4911,Electric Services
+1967680,512,VLTO,Veralto Corp,3825,Instruments For Meas & Testing of  Electricity & Elec Signals
+731802,514,ATO,ATMOS ENERGY CORP,4924,Natural Gas Distribution
+73124,515,NTRS,NORTHERN TRUST CORP,6022,State Commercial Banks
+1324424,517,EXPE,"Expedia Group, Inc.",4700,Transportation Services
+11544,519,WRB,BERKLEY W R CORP,6331,"Fire, Marine & Casualty Insurance"
+20286,521,CINF,CINCINNATI FINANCIAL CORP,6331,"Fire, Marine & Casualty Insurance"
+940944,522,DRI,DARDEN RESTAURANTS INC,5812,Retail-Eating  Places
+1442145,523,VRSK,"Verisk Analytics, Inc.",7374,Services-Computer Processing & Data Preparation
+1560385,524,FWONA,Liberty Media Corp,4833,Television Broadcasting Stations
+36270,525,MTB,M&T BANK CORP,6022,State Commercial Banks
+49196,526,HBAN,HUNTINGTON BANCSHARES INC /MD/,6021,National Commercial Banks
+935703,527,DLTR,"DOLLAR TREE, INC.",5331,Retail-Variety Stores
+1447669,528,TWLO,TWILIO INC,7372,Services-Prepackaged Software
+1781335,530,OTIS,Otis Worldwide Corp,3600,Electronic & Other Electrical Equipment (No Computer Equip)
+1058290,532,CTSH,COGNIZANT TECHNOLOGY SOLUTIONS CORP,7371,Services-Computer Programming Services
+1130310,533,CNP,CENTERPOINT ENERGY INC,4911,Electric Services
+1758730,534,TW,Tradeweb Markets Inc.,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+798354,535,FISV,FISERV INC,7389,"Services-Business Services, NEC"
+1679788,536,COIN,"Coinbase Global, Inc.",6199,Finance Services
+1097864,538,ON,ON SEMICONDUCTOR CORP,3674,Semiconductors & Related Devices
+1031296,539,FE,FIRSTENERGY CORP,4911,Electric Services
+105770,541,WST,WEST PHARMACEUTICAL SERVICES INC,3841,Surgical & Medical Instruments & Apparatus
+1705696,542,VICI,VICI PROPERTIES INC.,6798,Real Estate Investment Trusts
+72741,543,ES,EVERSOURCE ENERGY,4911,Electric Services
+855658,544,LSCC,LATTICE SEMICONDUCTOR CORP,3674,Semiconductors & Related Devices
+746515,545,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON INC,4731,Arrangement of  Transportation of  Freight & Cargo
+313927,546,CHD,CHURCH & DWIGHT CO INC /DE/,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
+29905,547,DOV,DOVER Corp,3530,"Construction, Mining & Materials Handling Machinery & Equip"
+79879,549,PPG,PPG INDUSTRIES INC,2851,"Paints, Varnishes, Lacquers, Enamels & Allied Prods"
+1403568,550,ULTA,"Ulta Beauty, Inc.",5990,"Retail-Retail Stores, NEC"
+45012,551,HAL,HALLIBURTON CO,1389,"Oil & Gas Field Services, NEC"
+1048695,552,FFIV,"F5, INC.",3576,Computer Communications Equipment
+1585521,553,ZM,"Zoom Communications, Inc.",7370,"Services-Computer Programming, Data Processing, Etc."
+1116132,554,TPR,"TAPESTRY, INC.",3100,Leather & Leather Products
+1642896,556,IOT,Samsara Inc.,7373,Services-Computer Integrated Systems Design
+922224,557,PPL,PPL Corp,4911,Electric Services
+827052,559,EIX,EDISON INTERNATIONAL,4911,Electric Services
+29989,560,OMC,OMNICOM GROUP INC.,7311,Services-Advertising Agencies
+70318,561,THC,TENET HEALTHCARE CORP,8062,"Services-General Medical & Surgical Hospitals, NEC"
+79282,562,BRO,"BROWN & BROWN, INC.",6411,"Insurance Agents, Brokers & Service"
+1757898,563,STE,STERIS plc,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+2035989,564,AMRZ,Amrize Ltd,3241,"Cement, Hydraulic"
+1681459,565,FTI,TechnipFMC plc,3533,Oil & Gas Field Machinery & Equipment
+2093536,566,ARXS,"Arxis, Inc.",3728,"Aircraft Parts & Auxiliary Equipment, NEC"
+1082554,568,UTHR,UNITED THERAPEUTICS Corp,2834,Pharmaceutical Preparations
+1123360,569,GPN,GLOBAL PAYMENTS INC,7389,"Services-Business Services, NEC"
+1576280,570,GH,"Guardant Health, Inc.",8071,Services-Medical Laboratories
+1810806,572,U,Unity Software Inc.,7372,Services-Prepackaged Software
+1665918,575,USFD,US Foods Holding Corp.,5140,Wholesale-Groceries & Related Products
+48898,576,HUBB,HUBBELL INC,3670,Electronic Components & Accessories
+1402057,577,CDW,CDW Corp,5961,Retail-Catalog & Mail-Order Houses
+759944,578,CFG,CITIZENS FINANCIAL GROUP INC/RI,6022,State Commercial Banks
+879169,579,INCY,INCYTE CORP,8731,Services-Commercial Physical & Biological Research
+1820953,580,AFRM,"Affirm Holdings, Inc.",6141,Personal Credit Institutions
+1096343,583,MKL,MARKEL GROUP INC.,6331,"Fire, Marine & Casualty Insurance"
+1178670,584,ALNY,"ALNYLAM PHARMACEUTICALS, INC.",2834,Pharmaceutical Preparations
+1013871,585,NRG,"NRG ENERGY, INC.",4911,Electric Services
+1441816,587,MDB,"MongoDB, Inc.",7372,Services-Prepackaged Software
+16918,588,STZ,"CONSTELLATION BRANDS, INC.",2080,Beverages
+1524472,590,XYL,Xylem Inc.,3561,Pumps & Pumping Equipment
+2058873,591,Q,"Qnity Electronics, Inc.",3674,Semiconductors & Related Devices
+1037038,592,RL,RALPH LAUREN CORP,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+1792044,593,VTRS,Viatris Inc,2834,Pharmaceutical Preparations
+1166003,594,XPO,"XPO, Inc.",4700,Transportation Services
+1383312,595,BR,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",7389,"Services-Business Services, NEC"
+1713445,596,RDDT,"Reddit, Inc.",7374,Services-Computer Processing & Data Preparation
+811156,597,CMS,CMS ENERGY CORP,4931,Electric & Other Services Combined
+108312,599,WWD,"Woodward, Inc.",3620,Electrical Industrial Apparatus
+798941,601,FCNCA,FIRST CITIZENS BANCSHARES INC /DE/,6022,State Commercial Banks
+1101302,602,ENTG,ENTEGRIS INC,3089,"Plastics Products, NEC"
+1300514,603,LVS,LAS VEGAS SANDS CORP,7011,Hotels & Motels
+100493,604,TSN,"TYSON FOODS, INC.",2015,Poultry Slaughtering and Processing
+85535,605,RGLD,ROYAL GOLD INC,6795,Mineral Royalty Traders
+60086,609,L,LOEWS CORP,6331,"Fire, Marine & Casualty Insurance"
+857005,610,PTC,PTC INC.,7372,Services-Prepackaged Software
+92380,611,LUV,SOUTHWEST AIRLINES CO,4512,"Air Transportation, Scheduled"
+1126328,612,PFG,PRINCIPAL FINANCIAL GROUP INC,6321,Accident & Health Insurance
+822416,614,PHM,PULTEGROUP INC/MI/,1531,Operative Builders
+861884,615,RS,"RELIANCE, INC.",5051,Wholesale-Metals Service Centers & of fices
+1111711,616,NI,NISOURCE INC.,4931,Electric & Other Services Combined
+728535,617,JBHT,HUNT J B TRANSPORT SERVICES INC,4213,Trucking (No Local)
+1281761,620,RF,REGIONS FINANCIAL CORP,6021,National Commercial Banks
+2074176,621,VNOM,"Viper Energy, Inc.",1311,Crude Petroleum & Natural Gas
+75677,622,PKG,PACKAGING CORP OF AMERICA,2650,Paperboard Containers & Boxes
+719955,623,WSM,WILLIAMS SONOMA INC,5700,"Retail-Home Furniture, Furnishings & Equipment Stores"
+216228,624,ITT,ITT INC.,3561,Pumps & Pumping Equipment
+1837240,626,SYM,Symbotic Inc.,3569,"General Industrial Machinery & Equipment, NEC"
+2005951,627,SW,Smurfit Westrock plc,2650,Paperboard Containers & Boxes
+1590364,628,FTAI,FTAI Aviation Ltd.,7350,Services-Miscellaneous Equipment Rental & Leasing
+1113169,631,TROW,PRICE T ROWE GROUP INC,6282,Investment Advice
+33185,633,EFX,EQUIFAX INC,7320,"Services-Consumer Credit Reporting, Collection Agencies"
+1136869,634,ZBH,"ZIMMER BIOMET HOLDINGS, INC.",3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1666700,635,DD,"DuPont de Nemours, Inc.",2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+1034054,637,SBAC,SBA COMMUNICATIONS CORP,6798,Real Estate Investment Trusts
+1397911,639,LPLA,LPL Financial Holdings Inc.,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services"
+1650164,640,TOST,"Toast, Inc.",7374,Services-Computer Processing & Data Preparation
+1601712,641,SYF,Synchrony Financial,6199,Finance Services
+1796209,642,APG,APi Group Corp,7340,Services-To Dwellings & Other Buildings
+895126,643,EXE,EXPAND ENERGY Corp,1311,Crude Petroleum & Natural Gas
+1711269,644,EVRG,"Evergy, Inc.",4931,Electric & Other Services Combined
+51253,645,IFF,INTERNATIONAL FLAVORS & FRAGRANCES INC,2860,Industrial Organic Chemicals
+1720635,646,NVT,nVent Electric plc,3550,Special Industry Machinery (No Metalworking Machinery)
+849399,650,GEN,Gen Digital Inc.,7372,Services-Prepackaged Software
+920522,651,ESS,"ESSEX PROPERTY TRUST, INC.",6798,Real Estate Investment Trusts
+1874178,652,RIVN,"Rivian Automotive, Inc. / DE",3711,Motor Vehicles & Passenger Car Bodies
+1659166,653,FTV,Fortive Corp,3823,"Industrial Instruments For Measurement, Display, and Control"
+764478,654,BBY,BEST BUY CO INC,5731,"Retail-Radio, Tv & Consumer Electronics Stores"
+1402436,655,SSNC,SS&C Technologies Holdings Inc,7372,Services-Prepackaged Software
+1177394,656,SNX,TD SYNNEX CORP,5045,Wholesale-Computers & Peripheral Equipment & Software
+1811074,657,TPL,Texas Pacific Land Corp,6792,Oil Royalty Traders
+91576,658,KEY,KEYCORP /NEW/,6021,National Commercial Banks
+1748790,659,AMCR,Amcor plc,3990,Miscellaneous Manufacturing Industries
+1622536,660,TLN,Talen Energy Corp,4911,Electric Services
+916365,663,TSCO,TRACTOR SUPPLY CO /DE/,5200,"Retail-Building Materials, Hardware, Garden Supply"
+1751788,665,DOW,DOW INC.,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+1493594,666,MTSI,"MACOM Technology Solutions Holdings, Inc.",3674,Semiconductors & Related Devices
+2082247,667,FDXF,"FedEx Freight Holding Company, Inc.",4513,Air Courier Services
+26324,668,CW,CURTISS WRIGHT CORP,3590,Misc Industrial & Commercial Machinery & Equipment
+352541,669,LNT,ALLIANT ENERGY CORP,4931,Electric & Other Services Combined
+84839,670,ROL,ROLLINS INC,7340,Services-To Dwellings & Other Buildings
+4127,671,SWKS,"SKYWORKS SOLUTIONS, INC.",3674,Semiconductors & Related Devices
+1375365,672,SMCI,"Super Micro Computer, Inc.",3571,Electronic Computers
+1880661,673,TPG,TPG Inc.,6282,Investment Advice
+1668397,674,MEDP,"Medpace Holdings, Inc.",8731,Services-Commercial Physical & Biological Research
+91440,675,SNA,Snap-on Inc,3420,"Cutlery, Handtools & General Hardware"
+1319161,676,WMG,Warner Music Group Corp.,7900,Services-Amusement & Recreation Services
+72331,677,NDSN,NORDSON CORP,3569,"General Industrial Machinery & Equipment, NEC"
+1599298,678,SMMT,Summit Therapeutics Inc.,2834,Pharmaceutical Preparations
+1807794,681,CRDO,Credo Technology Group Holding Ltd,3674,Semiconductors & Related Devices
+31791,684,RVTY,"REVVITY, INC.",3826,Laboratory Analytical Instruments
+1673358,685,YUMC,"Yum China Holdings, Inc.",5812,Retail-Eating  Places
+1618673,687,PFGC,Performance Food Group Co,5141,"Wholesale-Groceries, General Line"
+1423902,689,WES,"Western Midstream Partners, LP",4922,Natural Gas Transmission
+1070423,690,PAA,PLAINS ALL AMERICAN PIPELINE LP,4610,Pipe Lines (No Natural Gas)
+1743881,691,BBIO,"BridgeBio Pharma, Inc.",2834,Pharmaceutical Preparations
+1658566,693,PR,Permian Resources Corp,1311,Crude Petroleum & Natural Gas
+1818874,694,SOFI,"SoFi Technologies, Inc.",6199,Finance Services
+1100682,696,CRL,"CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",8731,Services-Commercial Physical & Biological Research
+1324948,698,RBC,RBC Bearings INC,3562,Ball & Roller Bearings
+2110105,699,QNT,Quantinuum Inc.,7373,Services-Computer Integrated Systems Design
+52988,700,J,JACOBS SOLUTIONS INC.,1600,Heavy Construction Other Than Bldg Const - Contractors
+1086222,701,AKAM,AKAMAI TECHNOLOGIES INC,7389,"Services-Business Services, NEC"
+1043277,702,CHRW,"C. H. ROBINSON WORLDWIDE, INC.",4731,Arrangement of  Transportation of  Freight & Cargo
+1336920,705,LDOS,"Leidos Holdings, Inc.",7373,Services-Computer Integrated Systems Design
+832101,706,IEX,IDEX CORP /DE/,3561,Pumps & Pumping Equipment
+1996862,707,BG,Bunge Global SA,2070,Fats & Oils
+9389,709,BALL,BALL Corp,3411,Metal Cans
+1468174,711,H,Hyatt Hotels Corp,7011,Hotels & Motels
+2063196,712,NTSK,Netskope Inc,7372,Services-Prepackaged Software
+1070750,713,HST,"HOST HOTELS & RESORTS, INC.",6798,Real Estate Investment Trusts
+914475,714,NBIX,NEUROCRINE BIOSCIENCES INC,2836,"Biological Products, (No Diagnostic Substances)"
+879101,716,KIM,KIMCO REALTY CORP,6798,Real Estate Investment Trusts
+40704,717,GIS,GENERAL MILLS INC,2040,Grain Mill Products
+1046102,718,RBA,RB GLOBAL INC.,7389,"Services-Business Services, NEC"
+1192448,719,GKOS,GLAUKOS Corp,3841,Surgical & Medical Instruments & Apparatus
+939767,720,EXEL,"EXELIXIS, INC.",2836,"Biological Products, (No Diagnostic Substances)"
+40987,721,GPC,GENUINE PARTS CO,5013,Wholesale-Motor Vehicle Supplies & New Parts
+1901440,722,ULS,UL Solutions Inc.,8734,Services-Testing Laboratories
+1687229,723,INVH,Invitation Homes Inc.,6510,Real Estate Operators (No Developers) & Lessors
+17843,724,CRS,CARPENTER TECHNOLOGY CORP,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+898174,725,RGA,REINSURANCE GROUP OF AMERICA INC,6311,Life Insurance
+860731,726,TYL,TYLER TECHNOLOGIES INC,7372,Services-Prepackaged Software
+1037976,727,JLL,JONES LANG LASALLE INC,6531,Real Estate Agents & Managers (For Others)
+2098430,728,MAIR,Madison Air Solutions Corp,3564,Industrial & Commercial Fans & Blowers & Air Purifing Equip
+1324404,729,CF,"CF Industries Holdings, Inc.",2870,Agricultural Chemicals
+2030781,731,SAIL,"SailPoint, Inc.",7372,Services-Prepackaged Software
+1274494,732,FSLR,"FIRST SOLAR, INC.",3674,Semiconductors & Related Devices
+38777,733,BEN,FRANKLIN TEMPLETON INC,6282,Investment Advice
+1584509,736,ARMK,Aramark,5812,Retail-Eating  Places
+51434,738,IP,INTERNATIONAL PAPER CO /NEW/,2621,Paper Mills
+1069157,742,EWBC,EAST WEST BANCORP INC,6022,State Commercial Banks
+888491,744,OHI,OMEGA HEALTHCARE INVESTORS INC,6798,Real Estate Investment Trusts
+16058,745,CACI,CACI INTERNATIONAL INC /DE/,7373,Services-Computer Integrated Systems Design
+1792580,747,OVV,Ovintiv Inc.,1311,Crude Petroleum & Natural Gas
+929008,748,WCC,WESCO INTERNATIONAL INC,5063,"Wholesale-Electrical Apparatus & Equipment, Wiring Supplies "
+1090425,749,LAMR,LAMAR ADVERTISING CO/NEW,6798,Real Estate Investment Trusts
+912593,750,SUI,SUN COMMUNITIES INC,6798,Real Estate Investment Trusts
+790051,751,CSL,CARLISLE COMPANIES INC,3060,"Fabricated Rubber Products, NEC"
+1232524,752,JAZZ,Jazz Pharmaceuticals plc,2834,Pharmaceutical Preparations
+1579241,753,ALLE,Allegion plc,7381,"Services-Detective, Guard & Armored Car Services"
+1632970,754,AHR,"American Healthcare REIT, Inc.",6798,Real Estate Investment Trusts
+877212,755,ZBRA,ZEBRA TECHNOLOGIES CORP,3560,General Industrial Machinery & Equipment
+1964738,756,SOLV,Solventum Corp,3841,Surgical & Medical Instruments & Apparatus
+822818,757,CLH,CLEAN HARBORS INC,4955,Hazardous Waste Management
+1025378,758,WPC,W. P. Carey Inc.,6798,Real Estate Investment Trusts
+15615,759,MTZ,MASTEC INC,1623,"Water, Sewer, Pipeline, Comm & Power Line Construction"
+765880,760,DOC,"HEALTHPEAK PROPERTIES, INC.",6798,Real Estate Investment Trusts
+1489393,761,LYB,LyondellBasell Industries N.V.,2860,Industrial Organic Chemicals
+93556,762,SWK,"STANLEY BLACK & DECKER, INC.",3420,"Cutlery, Handtools & General Hardware"
+1773383,763,DT,"Dynatrace, Inc.",7372,Services-Prepackaged Software
+1815442,764,KYMR,"Kymera Therapeutics, Inc.",2836,"Biological Products, (No Diagnostic Substances)"
+1823945,765,OWL,BLUE OWL CAPITAL INC.,6282,Investment Advice
+2026053,766,PS,PERSHING SQUARE INC.,6282,Investment Advice
+317540,768,COKE,"Coca-Cola Consolidated, Inc.",2086,Bottled & Canned Soft Drinks & Carbonated Waters
+46080,770,HAS,"HASBRO, INC.",3944,"Games, Toys & Children's Vehicles (No Dolls & Bicycles)"
+920760,771,LEN,LENNAR CORP /NEW/,1520,General Bldg Contractors - Residential Bldgs
+1267238,772,AIZ,"ASSURANT, INC.",6399,"Insurance Carriers, NEC"
+1261333,773,DOCU,"DOCUSIGN, INC.",7372,Services-Prepackaged Software
+1567094,774,CNH,CNH Industrial N.V.,3531,Construction Machinery & Equip
+62996,775,MAS,MASCO CORP /DE/,3430,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures"
+1915657,776,DINO,HF Sinclair Corp,4610,Pipe Lines (No Natural Gas)
+1095073,777,EG,"EVEREST GROUP, LTD.",6331,"Fire, Marine & Casualty Insurance"
+1791942,781,JBS,JBS N.V.,2011,Meat Packing Plants
+912595,783,MAA,MID AMERICA APARTMENT COMMUNITIES INC.,6798,Real Estate Investment Trusts
+1800667,786,FROG,JFrog Ltd,7372,Services-Prepackaged Software
+1889539,788,CRBG,"Corebridge Financial, Inc.",6311,Life Insurance
+1564708,789,NWSA,NEWS CORP,2711,Newspapers: Publishing or  Publishing & Printing
+1824920,790,IONQ,"IonQ, Inc.",7373,Services-Computer Integrated Systems Design
+1451809,791,SITM,SITIME Corp,3674,Semiconductors & Related Devices
+1043219,792,NLY,ANNALY CAPITAL MANAGEMENT INC,6798,Real Estate Investment Trusts
+59527,793,LECO,LINCOLN ELECTRIC HOLDINGS INC,3540,Metalworkg Machinery & Equipment
+1159152,794,JHX,James Hardie Industries plc,3272,"Concrete Products, Except Block & Brick"
+1474735,795,GNRC,GENERAC HOLDINGS INC.,3621,Motors & Generators
+1019849,796,PAG,"PENSKE AUTOMOTIVE GROUP, INC.",5500,Retail-Auto Dealers & Gasoline Stations
+1841666,798,APA,APA Corp,1311,Crude Petroleum & Natural Gas
+1032975,799,LOGI,LOGITECH INTERNATIONAL S.A.,3577,"Computer Peripheral Equipment, NEC"
+74208,800,UDR,"UDR, Inc.",6798,Real Estate Investment Trusts
+1562401,803,AMH,American Homes 4 Rent,6798,Real Estate Investment Trusts
+217346,804,TXT,TEXTRON INC,3720,Aircraft & Parts
+106535,805,WY,WEYERHAEUSER CO,6798,Real Estate Investment Trusts
+91419,807,SJM,J M SMUCKER Co,2033,"Canned, Fruits, Veg, Preserves, Jams & Jellies"
+1552033,808,TRU,TransUnion,7320,"Services-Consumer Credit Reporting, Collection Agencies"
+1865782,809,BTSG,"BrightSpring Health Services, Inc.",8082,Services-Home Health Care Services
+910606,810,REG,REGENCY CENTERS CORP,6798,Real Estate Investment Trusts
+1618732,811,NTNX,"Nutanix, Inc.",7372,Services-Prepackaged Software
+10456,812,BAX,BAXTER INTERNATIONAL INC,3841,Surgical & Medical Instruments & Apparatus
+1333986,814,EQH,"Equitable Holdings, Inc.",6411,"Insurance Agents, Brokers & Service"
+814547,815,FICO,FAIR ISAAC CORP,7389,"Services-Business Services, NEC"
+1206264,816,SGI,SOMNIGROUP INTERNATIONAL INC.,2510,Household Furniture
+1579298,817,BURL,"Burlington Stores, Inc.",5311,Retail-Department Stores
+1739104,818,ELAN,Elanco Animal Health Inc,2834,Pharmaceutical Preparations
+1944013,819,CR,Crane Co,3490,Miscellaneous Fabricated Metal Products
+67347,821,MOD,"MODEXUS SOLUTIONS, INC.",3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip
+1056696,822,MANH,MANHATTAN ASSOCIATES INC,7372,Services-Prepackaged Software
+78128,823,WTRG,"Essential Utilities, Inc.",4941,Water Supply
+1579091,824,CART,Maplebear Inc.,7389,"Services-Business Services, NEC"
+864749,825,TRMB,TRIMBLE INC.,3829,"Measuring & Controlling Devices, NEC"
+913144,826,RNR,RENAISSANCERE HOLDINGS LTD,6331,"Fire, Marine & Casualty Insurance"
+1717115,827,TEM,"Tempus AI, Inc.",7370,"Services-Computer Programming, Data Processing, Etc."
+8818,829,AVY,Avery Dennison Corp,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes)
+922621,830,ERIE,ERIE INDEMNITY CO,6411,"Insurance Agents, Brokers & Service"
+1616707,832,W,Wayfair Inc.,5961,Retail-Catalog & Mail-Order Houses
+1287750,833,ARCC,ARES CAPITAL CORP,,
+1219601,835,CCK,"CROWN HOLDINGS, INC.",3411,Metal Cans
+2082866,836,PNFP,"Pinnacle Financial Partners, Inc.",6021,National Commercial Banks
+1527166,837,CG,Carlyle Group Inc.,6282,Investment Advice
+110621,838,RPM,RPM INTERNATIONAL INC/DE/,2851,"Paints, Varnishes, Lacquers, Enamels & Allied Prods"
+1795586,839,CHYM,"Chime Financial, Inc.",6199,Finance Services
+1842022,841,DTM,"DT Midstream, Inc.",4922,Natural Gas Transmission
+63754,842,MKC,MCCORMICK & CO INC,2090,Miscellaneous Food Preparations & Kindred Products
+1057352,843,CSGP,"COSTAR GROUP, INC.",7389,"Services-Business Services, NEC"
+1486957,844,BWXT,"BWX Technologies, Inc.",3510,Engines & Turbines
+1321732,845,PEN,Penumbra Inc,3841,Surgical & Medical Instruments & Apparatus
+1136893,846,FIS,"Fidelity National Information Services, Inc.",7389,"Services-Business Services, NEC"
+906163,848,NVR,NVR INC,1531,Operative Builders
+1049502,849,MKSI,MKS INC,3823,"Industrial Instruments For Measurement, Display, and Control"
+895417,850,ELS,EQUITY LIFESTYLE PROPERTIES INC,6798,Real Estate Investment Trusts
+21076,851,CLX,CLOROX CO /DE/,2842,"Specialty Cleaning, Polishing and Sanitation Preparations"
+1635327,852,FLUT,Flutter Entertainment plc,7370,"Services-Computer Programming, Data Processing, Etc."
+14693,853,BF-B,BROWN FORMAN CORP,2080,Beverages
+215466,854,CDE,"Coeur Mining, Inc.",1040,Gold and Silver Ores
+1443646,855,BAH,Booz Allen Hamilton Holding Corp,8742,Services-Management Consulting Services
+1501585,856,HII,"HUNTINGTON INGALLS INDUSTRIES, INC.",3730,Ship & Boat Building & Repairing
+71691,857,NYT,NEW YORK TIMES CO,2711,Newspapers: Publishing or  Publishing & Printing
+21175,858,CNA,CNA FINANCIAL CORP,6331,"Fire, Marine & Casualty Insurance"
+1552275,860,SUN,Sunoco LP,2911,Petroleum Refining
+2100805,861,JAN,"Janus Living, Inc.",6798,Real Estate Investment Trusts
+1286681,862,DPZ,DOMINOS PIZZA INC,5140,Wholesale-Groceries & Related Products
+785161,863,EHC,Encompass Health Corp,8060,Services-Hospitals
+1408710,864,FN,Fabrinet,3661,Telephone & Telegraph Apparatus
+914208,866,IVZ,Invesco Ltd.,6282,Investment Advice
+1048477,868,BMRN,BIOMARIN PHARMACEUTICAL INC,2834,Pharmaceutical Preparations
+924805,870,FRHC,Freedom Holding Corp.,6211,"Security Brokers, Dealers & Flotation Companies"
+1876042,872,CRCL,"Circle Internet Group, Inc.",6199,Finance Services
+1069202,876,LII,LENNOX INTERNATIONAL INC,3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip
+1531152,877,BJ,"BJ's Wholesale Club Holdings, Inc.",5331,Retail-Variety Stores
+1042046,879,AFG,AMERICAN FINANCIAL GROUP INC,6331,"Fire, Marine & Casualty Insurance"
+764622,880,PNW,PINNACLE WEST CAPITAL CORP,4911,Electric Services
+5513,881,UNM,Unum Group,6321,Accident & Health Insurance
+1583708,882,S,"SentinelOne, Inc.",7372,Services-Prepackaged Software
+2109150,884,INIO,INNIO N.V.,3621,Motors & Generators
+1609711,885,GDDY,GoDaddy Inc.,7373,Services-Computer Integrated Systems Design
+1179929,886,MOH,"MOLINA HEALTHCARE, INC.",6324,Hospital & Medical Service Plans
+350894,887,SEIC,SEI INVESTMENTS CO,6211,"Security Brokers, Dealers & Flotation Companies"
+795403,889,WTS,WATTS WATER TECHNOLOGIES INC,3490,Miscellaneous Fabricated Metal Products
+1849253,890,RYAN,"RYAN SPECIALTY HOLDINGS, INC.",6411,"Insurance Agents, Brokers & Service"
+794170,891,TOL,"Toll Brothers, Inc.",1531,Operative Builders
+1506293,893,PINS,"PINTEREST, INC.",7370,"Services-Computer Programming, Data Processing, Etc."
+1159036,894,HALO,"HALOZYME THERAPEUTICS, INC.",2836,"Biological Products, (No Diagnostic Substances)"
+1125376,895,ENSG,"ENSIGN GROUP, INC",8051,Services-Skilled Nursing Care Facilities
+730272,896,RGEN,REPLIGEN CORP,2836,"Biological Products, (No Diagnostic Substances)"
+1289460,899,TXRH,"Texas Roadhouse, Inc.",5812,Retail-Eating  Places
+1331875,900,FNF,"Fidelity National Financial, Inc.",6361,Title Insurance
+105016,902,WSO,WATSCO INC,5070,Wholesale-Hardware & Plumbing & Heating Equipment & Supplies
+1037540,903,BXP,"BXP, Inc.",6798,Real Estate Investment Trusts
+89439,904,MLI,MUELLER INDUSTRIES INC,3350,Rolling Drawing & Extruding of  Nonferrous Metals
+40729,905,ALLY,Ally Financial Inc.,6022,State Commercial Banks
+82811,906,RRX,REGAL REXNORD CORP,3569,"General Industrial Machinery & Equipment, NEC"
+1852131,907,NXT,Nextpower Inc.,3674,Semiconductors & Related Devices
+352915,910,UHS,UNIVERSAL HEALTH SERVICES INC,8062,"Services-General Medical & Surgical Hospitals, NEC"
+42888,911,GGG,GRACO INC,3561,Pumps & Pumping Equipment
+1366868,912,GSAT,"Globalstar, Inc.",4899,"Communications Services, NEC"
+67887,913,MOG-A,MOOG INC.,3590,Misc Industrial & Commercial Machinery & Equipment
+1592386,914,VIRT,"Virtu Financial, Inc.",6211,"Security Brokers, Dealers & Flotation Companies"
+908937,915,SIRI,SIRIUS XM HOLDINGS INC.,4832,Radio Broadcasting Stations
+2064953,917,SOLS,Solstice Advanced Materials Inc.,2800,Chemicals & Allied Products
+1575965,918,GLPI,"Gaming & Leisure Properties, Inc.",6798,Real Estate Investment Trusts
+1520262,919,ALKS,Alkermes plc.,2834,Pharmaceutical Preparations
+1236275,920,QXO,"QXO, Inc.",5030,Wholesale-Lumber & Other Construction Materials
+1326380,922,GME,GameStop Corp.,5734,Retail-Computer & Computer Software Stores
+1611052,923,PCOR,"PROCORE TECHNOLOGIES, INC.",7372,Services-Prepackaged Software
+315852,924,RRC,RANGE RESOURCES CORP,1311,Crude Petroleum & Natural Gas
+1031308,925,BSY,BENTLEY SYSTEMS INC,7372,Services-Prepackaged Software
+1780312,926,ASTS,"AST SpaceMobile, Inc.",4899,"Communications Services, NEC"
+711404,929,COO,"COOPER COMPANIES, INC.",3851,Ophthalmic Goods
+1590955,930,PAYC,"Paycom Software, Inc.",7372,Services-Prepackaged Software
+779152,931,JKHY,JACK HENRY & ASSOCIATES INC,7373,Services-Computer Integrated Systems Design
+749251,932,IT,GARTNER INC,8741,Services-Management Services
+1528396,933,GWRE,"Guidewire Software, Inc.",7372,Services-Prepackaged Software
+1013237,935,FDS,FACTSET RESEARCH SYSTEMS INC,7370,"Services-Computer Programming, Data Processing, Etc."
+49600,936,EGP,EASTGROUP PROPERTIES INC,6798,Real Estate Investment Trusts
+320335,938,GL,GLOBE LIFE INC.,6311,Life Insurance
+109563,940,AIT,APPLIED INDUSTRIAL TECHNOLOGIES INC,5080,"Wholesale-Machinery, Equipment & Supplies"
+30625,941,FLS,FLOWSERVE CORP,3561,Pumps & Pumping Equipment
+1673743,942,HNGE,"Hinge Health, Inc.",7374,Services-Computer Processing & Data Preparation
+77360,943,PNR,PENTAIR plc,3550,Special Industry Machinery (No Metalworking Machinery)
+1237831,944,GMED,GLOBUS MEDICAL INC,3841,Surgical & Medical Instruments & Apparatus
+1360901,945,EVR,Evercore Inc.,6282,Investment Advice
+1089063,946,DKS,"DICK'S SPORTING GOODS, INC.",5940,Retail-Miscellaneous Shopping Goods Stores
+1157601,947,MDGL,"MADRIGAL PHARMACEUTICALS, INC.",2834,Pharmaceutical Preparations
+1766502,949,CHWY,"Chewy, Inc.",5961,Retail-Catalog & Mail-Order Houses
+85961,950,R,RYDER SYSTEM INC,7510,Services-Auto Rental & Leasing (No Drivers)
+88941,952,SMTC,SEMTECH CORP,3674,Semiconductors & Related Devices
+2078416,953,LLYVA,"Liberty Live Holdings, Inc.",7900,Services-Amusement & Recreation Services
+1433270,954,AR,ANTERO RESOURCES Corp,1311,Crude Petroleum & Natural Gas
+1423689,956,AGNC,AGNC Investment Corp.,6798,Real Estate Investment Trusts
+1021635,957,OGE,OGE ENERGY CORP.,4911,Electric Services
+1130464,958,HZN,Bright Horizon Energy Corp,4911,Electric Services
+868857,959,ACM,AECOM,8711,Services-Engineering Services
+1711279,960,KRYS,"Krystal Biotech, Inc.",2836,"Biological Products, (No Diagnostic Substances)"
+1451505,961,RIG,Transocean Ltd.,1381,Drilling Oil & Gas Wells
+927066,963,DVA,DAVITA INC.,8090,"Services-Misc Health & Allied Services, NEC"
+1397187,964,LULU,lululemon athletica inc.,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+1097149,965,ALGN,ALIGN TECHNOLOGY INC,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1411207,966,ALSN,Allison Transmission Holdings Inc,3714,Motor Vehicle Parts & Accessories
+48465,968,HRL,HORMEL FOODS CORP /DE/,2011,Meat Packing Plants
+89089,969,SCI,SERVICE CORP INTERNATIONAL,7200,Services-Personal Services
+4457,970,UHAL,U-Haul Holding Co /NV/,7510,Services-Auto Rental & Leasing (No Drivers)
+1590717,971,CTRE,"CareTrust REIT, Inc.",6798,Real Estate Investment Trusts
+1623925,972,AM,Antero Midstream Corp,4922,Natural Gas Transmission
+1869198,973,LTH,"Life Time Group Holdings, Inc.",7997,Services-Membership Sports & Recreation Clubs
+910521,974,DECK,DECKERS OUTDOOR CORP,3021,Rubber & Plastics Footwear
+1692787,975,KNTK,Kinetik Holdings Inc.,4922,Natural Gas Transmission
+906345,976,CPT,CAMDEN PROPERTY TRUST,6798,Real Estate Investment Trusts
+29644,977,DCI,DONALDSON Co INC,3564,Industrial & Commercial Fans & Blowers & Air Purifing Equip
+917273,978,RMBS,RAMBUS INC,3674,Semiconductors & Related Devices
+1564408,979,SNAP,Snap Inc,7370,"Services-Computer Programming, Data Processing, Etc."
+1370946,980,OC,Owens Corning,3290,"Abrasive, Asbestos & Misc Nonmetallic Mineral Prods"
+1833756,983,DRS,"Leonardo DRS, Inc.",3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys"
+908255,984,BWA,BORGWARNER INC,3714,Motor Vehicle Parts & Accessories
+1636282,985,SYRE,"Spyre Therapeutics, Inc.",2834,Pharmaceutical Preparations
+889331,987,LFUS,LITTELFUSE INC /DE,3613,Switchgear & Switchboard Apparatus
+1145197,988,PODD,INSULET CORP,3841,Surgical & Medical Instruments & Apparatus
+1001316,989,TGTX,"TG THERAPEUTICS, INC.",2834,Pharmaceutical Preparations
+1377121,990,PTGX,"Protagonist Therapeutics, Inc",2834,Pharmaceutical Preparations
+1298675,991,CUBE,CubeSmart,6798,Real Estate Investment Trusts
+891103,992,MTCH,"Match Group, Inc.",7370,"Services-Computer Programming, Data Processing, Etc."
+1851003,995,ZETA,Zeta Global Holdings Corp.,7372,Services-Prepackaged Software
+1582961,996,DOCN,"DigitalOcean Holdings, Inc.",7370,"Services-Computer Programming, Data Processing, Etc."
+915913,997,ALB,ALBEMARLE CORP,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+720672,998,SF,STIFEL FINANCIAL CORP,6211,"Security Brokers, Dealers & Flotation Companies"
+36966,999,FHN,FIRST HORIZON CORP,6021,National Commercial Banks
+917251,1000,ADC,AGREE REALTY CORP,6798,Real Estate Investment Trusts
+1492691,1001,KNX,Knight-Swift Transportation Holdings Inc.,4213,Trucking (No Local)
+1000228,1003,HSIC,HENRY SCHEIN INC,5047,"Wholesale-Medical, Dental & Hospital Equipment & Supplies"
+34903,1004,FRT,FEDERAL REALTY INVESTMENT TRUST,6798,Real Estate Investment Trusts
+1722482,1005,AVTR,"Avantor, Inc.",3826,Laboratory Analytical Instruments
+2025410,1007,SARO,"StandardAero, Inc.",3724,Aircraft Engines & Engine Parts
+12208,1010,BIO,"BIO-RAD LABORATORIES, INC.",3826,Laboratory Analytical Instruments
+1004434,1011,AMG,"AFFILIATED MANAGERS GROUP, INC.",6282,Investment Advice
+1675149,1012,AA,Alcoa Corp,3334,Primary Production of  Aluminum
+96223,1013,JEF,Jefferies Financial Group Inc.,6211,"Security Brokers, Dealers & Flotation Companies"
+907654,1014,ORKA,"Oruka Therapeutics, Inc.",2834,Pharmaceutical Preparations
+1689548,1015,PRAX,"Praxis Precision Medicines, Inc.",2834,Pharmaceutical Preparations
+74260,1017,ORI,OLD REPUBLIC INTERNATIONAL CORP,6351,Surety Insurance
+1144215,1020,AYI,ACUITY INC. (DE),3640,Electric Lighting & Wiring Equipment
+1770787,1021,TXG,"10x Genomics, Inc.",3826,Laboratory Analytical Instruments
+1591698,1022,PCTY,Paylocity Holding Corp,7372,Services-Prepackaged Software
+897723,1025,SANM,SANMINA CORP,3672,Printed Circuit Boards
+1669162,1029,KNSL,"Kinsale Capital Group, Inc.",6331,"Fire, Marine & Casualty Insurance"
+1177609,1030,FIVE,"FIVE BELOW, INC",5331,Retail-Variety Stores
+1581068,1031,BRX,Brixmor Property Group Inc.,6798,Real Estate Investment Trusts
+703351,1032,EAT,"BRINKER INTERNATIONAL, INC",5812,Retail-Eating  Places
+1109354,1034,BRKR,BRUKER CORP,3826,Laboratory Analytical Instruments
+2041385,1036,RAL,Ralliant Corp,3823,"Industrial Instruments For Measurement, Display, and Control"
+874238,1037,STRL,"STERLING INFRASTRUCTURE, INC.",1600,Heavy Construction Other Than Bldg Const - Contractors
+1302215,1038,HLI,"HOULIHAN LOKEY, INC.",6282,Investment Advice
+1040829,1039,RHP,"Ryman Hospitality Properties, Inc.",6798,Real Estate Investment Trusts
+1015328,1040,WTFC,WINTRUST FINANCIAL CORP,6022,State Commercial Banks
+831641,1041,TTEK,TETRA TECH INC,8711,Services-Engineering Services
+1649904,1042,RYTM,"RHYTHM PHARMACEUTICALS, INC.",2834,Pharmaceutical Preparations
+927003,1043,AEIS,ADVANCED ENERGY INDUSTRIES INC,3679,"Electronic Components, NEC"
+7536,1044,ARW,"ARROW ELECTRONICS, INC.",5065,"Wholesale-Electronic Parts & Equipment, NEC"
+1088856,1045,CORT,CORCEPT THERAPEUTICS INC,2834,Pharmaceutical Preparations
+1883685,1046,DKNG,DraftKings Inc.,7990,Services-Miscellaneous Amusement & Recreation
+1653482,1047,GTLB,Gitlab Inc.,7372,Services-Prepackaged Software
+1573516,1048,MUSA,Murphy USA Inc.,5500,Retail-Auto Dealers & Gasoline Stations
+101382,1049,UMBF,UMB FINANCIAL CORP,6021,National Commercial Banks
+1177702,1050,SAIA,SAIA INC,4213,Trucking (No Local)
+896622,1051,ATR,"APTARGROUP, INC.",3089,"Plastics Products, NEC"
+1639723,1052,NAVN,"Navan, Inc.",7372,Services-Prepackaged Software
+1034670,1053,ALV,AUTOLIV INC,3714,Motor Vehicle Parts & Accessories
+1341766,1055,CELH,"Celsius Holdings, Inc.",2086,Bottled & Canned Soft Drinks & Carbonated Waters
+737758,1057,TTC,TORO CO,3524,Lawn & Garden Tractors & Home Lawn & Gardens Equip
+1829311,1059,BMNR,"BITMINE IMMERSION TECHNOLOGIES, INC.",6199,Finance Services
+775158,1060,OSK,OSHKOSH CORP,3711,Motor Vehicles & Passenger Car Bodies
+1170010,1061,KMX,CARMAX INC,5500,Retail-Auto Dealers & Gasoline Stations
+764038,1062,SSB,SouthState Bank Corp,6022,State Commercial Banks
+797721,1063,VSAT,VIASAT INC,4899,"Communications Services, NEC"
+1513761,1064,NCLH,Norwegian Cruise Line Holdings Ltd.,4400,Water Transportation
+1604028,1065,WMS,"ADVANCED DRAINAGE SYSTEMS, INC.",3086,Plastics Foam Products
+1428336,1066,HQY,"HEALTHEQUITY, INC.",7389,"Services-Business Services, NEC"
+789570,1070,MGM,MGM Resorts International,7011,Hotels & Motels
+1289419,1071,MORN,"Morningstar, Inc.",6282,Investment Advice
+94845,1073,LEVI,LEVI STRAUSS & CO,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl
+1581280,1074,TWST,Twist Bioscience Corp,2836,"Biological Products, (No Diagnostic Substances)"
+1107843,1076,QLYS,"QUALYS, INC.",7372,Services-Prepackaged Software
+1174922,1077,WYNN,WYNN RESORTS LTD,7011,Hotels & Motels
+704532,1078,ONTO,ONTO INNOVATION INC.,3829,"Measuring & Controlling Devices, NEC"
+91142,1079,AOS,SMITH A O CORP,3630,Household Appliances
+1730430,1080,KNSA,"Kiniksa Pharmaceuticals International, plc",2834,Pharmaceutical Preparations
+1707753,1082,ESTC,Elastic N.V.,7372,Services-Prepackaged Software
+1856314,1083,YOU,"Clear Secure, Inc.",7372,Services-Prepackaged Software
+912093,1084,VIAV,VIAVI SOLUTIONS INC.,3674,Semiconductors & Related Devices
+2001184,1085,PACS,"PACS Group, Inc.",8051,Services-Skilled Nursing Care Facilities
+851205,1086,CGNX,COGNEX CORP,3823,"Industrial Instruments For Measurement, Display, and Control"
+763901,1087,BPOP,"POPULAR, INC.",6022,State Commercial Banks
+109380,1088,ZION,"ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",6021,National Commercial Banks
+1636519,1089,MSGK,MSG Knickerbockers Corp.,7990,Services-Miscellaneous Amusement & Recreation
+1571283,1090,REXR,"Rexford Industrial Realty, Inc.",6798,Real Estate Investment Trusts
+6201,1091,AAL,American Airlines Group Inc.,4512,"Air Transportation, Scheduled"
+1057877,1092,IDA,IDACORP INC,4911,Electric Services
+2065601,1093,CBC,"Central Bancompany, Inc.",6022,State Commercial Banks
+39263,1094,CFR,"CULLEN/FROST BANKERS, INC.",6021,National Commercial Banks
+707179,1095,ONB,OLD NATIONAL BANCORP /IN/,6021,National Commercial Banks
+751364,1096,NNN,"NNN REIT, INC.",6798,Real Estate Investment Trusts
+1568651,1097,OSCR,"Oscar Health, Inc.",6324,Hospital & Medical Service Plans
+1616862,1098,AXTA,Axalta Coating Systems Ltd.,2851,"Paints, Varnishes, Lacquers, Enamels & Allied Prods"
+1563190,1099,COMP,"Compass, Inc.",6531,Real Estate Agents & Managers (For Others)
+1535929,1101,VOYA,"Voya Financial, Inc.",6311,Life Insurance
+1352010,1102,EPAM,"EPAM Systems, Inc.",7371,Services-Computer Programming Services
+1562088,1103,DUOL,"Duolingo, Inc.",7372,Services-Prepackaged Software
+1475922,1104,PRI,"Primerica, Inc.",6311,Life Insurance
+88205,1106,SPXC,"SPX Technologies, Inc.",3540,Metalworkg Machinery & Equipment
+1468748,1107,KOD,Kodiak Sciences Inc.,2836,"Biological Products, (No Diagnostic Substances)"
+921825,1108,FR,FIRST INDUSTRIAL REALTY TRUST INC,6798,Real Estate Investment Trusts
+102729,1109,VMI,VALMONT INDUSTRIES INC,3440,Fabricated Structural Metal Products
+851968,1110,MHK,MOHAWK INDUSTRIES INC,2273,Carpets & Rugs
+1404655,1111,HUBS,HUBSPOT INC,7372,Services-Prepackaged Software
+719413,1112,HL,HECLA MINING CO/DE/,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels)
+1868159,1113,LINE,"Lineage, Inc.",6798,Real Estate Investment Trusts
+2042694,1114,PRMB,Primo Brands Corp,2080,Beverages
+1723128,1115,AMRX,"Amneal Pharmaceuticals, Inc.",2834,Pharmaceutical Preparations
+944695,1116,THG,"HANOVER INSURANCE GROUP, INC.",6331,"Fire, Marine & Casualty Insurance"
+764065,1117,CLF,CLEVELAND-CLIFFS INC.,1000,Metal Mining
+1018840,1118,ANF,ABERCROMBIE & FITCH CO /DE/,5651,Retail-Family Clothing Stores
+899689,1119,VNO,VORNADO REALTY TRUST,6798,Real Estate Investment Trusts
+1467623,1123,DBX,"DROPBOX, INC.",7372,Services-Prepackaged Software
+840489,1124,FCFS,"FirstCash Holdings, Inc.",5900,Retail-Miscellaneous Retail
+1590714,1125,ESI,Element Solutions Inc,2890,Miscellaneous Chemical Products
+1439288,1126,ZWS,Zurn Elkay Water Solutions Corp,3560,General Industrial Machinery & Equipment
+1070235,1127,BB,BLACKBERRY Ltd,7372,Services-Prepackaged Software
+1521332,1129,APTV,Aptiv PLC,3714,Motor Vehicle Parts & Accessories
+277509,1130,FSS,FEDERAL SIGNAL CORP /DE/,3711,Motor Vehicles & Passenger Car Bodies
+1047127,1131,AMKR,"AMKOR TECHNOLOGY, INC.",3674,Semiconductors & Related Devices
+1579878,1132,FIG,"Figma, Inc.",7372,Services-Prepackaged Software
+98362,1133,TKR,TIMKEN CO,3562,Ball & Roller Bearings
+1169561,1134,CVLT,COMMVAULT SYSTEMS INC,7372,Services-Prepackaged Software
+59558,1137,LNC,LINCOLN NATIONAL CORP,6311,Life Insurance
+1579428,1138,AXSM,"Axsome Therapeutics, Inc.",2834,Pharmaceutical Preparations
+2090312,1139,MBGL,Mobility Global Inc.,7389,"Services-Business Services, NEC"
+2000178,1142,LOAR,Loar Holdings Inc.,3728,"Aircraft Parts & Auxiliary Equipment, NEC"
+7431,1143,AWI,ARMSTRONG WORLD INDUSTRIES INC,3089,"Plastics Products, NEC"
+1038074,1144,SLAB,SILICON LABORATORIES INC.,3674,Semiconductors & Related Devices
+1068851,1145,PB,PROSPERITY BANCSHARES INC,6022,State Commercial Banks
+1822993,1146,JXN,Jackson Financial Inc.,6311,Life Insurance
+916540,1147,DAR,DARLING INGREDIENTS INC.,2070,Fats & Oils
+1479094,1148,STAG,"STAG Industrial, Inc.",6798,Real Estate Investment Trusts
+1764013,1149,IMVT,"Immunovant, Inc.",2836,"Biological Products, (No Diagnostic Substances)"
+1761918,1150,ERAS,"Erasca, Inc.",2834,Pharmaceutical Preparations
+91388,1151,SFD,SMITHFIELD FOODS INC,2011,Meat Packing Plants
+1801368,1152,MP,MP Materials Corp. / DE,1000,Metal Mining
+920371,1153,SSD,"Simpson Manufacturing Co., Inc.",3420,"Cutlery, Handtools & General Hardware"
+1534504,1154,PBF,PBF Energy Inc.,2911,Petroleum Refining
+1433195,1155,APPF,APPFOLIO INC,7372,Services-Prepackaged Software
+66570,1157,MSA,MSA Safety Inc,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1214816,1158,AXS,AXIS CAPITAL HOLDINGS LTD,6331,"Fire, Marine & Casualty Insurance"
+1703056,1159,ADT,ADT Inc.,7381,"Services-Detective, Guard & Armored Car Services"
+1360604,1161,HR,Healthcare Realty Trust Inc,6798,Real Estate Investment Trusts
+1671933,1162,TTD,"Trade Desk, Inc.",7370,"Services-Computer Programming, Data Processing, Etc."
+1398659,1163,G,Genpact LTD,8742,Services-Management Consulting Services
+1116942,1164,TTMI,TTM TECHNOLOGIES INC,3672,Printed Circuit Boards
+1262823,1165,WLK,WESTLAKE CORP,2860,Industrial Organic Chemicals
+2080126,1166,FPS,"Forgent Power Solutions, Inc.",3620,Electrical Industrial Apparatus
+824142,1167,AAON,"AAON, INC.",3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip
+1649094,1168,PCVX,"Vaxcyte, Inc.",2836,"Biological Products, (No Diagnostic Substances)"
+1856525,1169,CNM,"Core & Main, Inc.",5099,"Wholesale-Durable Goods, NEC"
+1476150,1170,TRNO,Terreno Realty Corp,6500,Real Estate
+945841,1173,POOL,POOL CORP,5090,Wholesale-Misc Durable Goods
+802481,1174,PPC,PILGRIMS PRIDE CORP,2015,Poultry Slaughtering and Processing
+887343,1175,COLB,"COLUMBIA BANKING SYSTEM, INC.",6022,State Commercial Banks
+1285785,1176,MOS,MOSAIC CO,2870,Agricultural Chemicals
+1759425,1177,MIRM,"Mirum Pharmaceuticals, Inc.",2834,Pharmaceutical Preparations
+1048268,1178,IESC,"IES Holdings, Inc.",1731,Electrical Work
+1697500,1179,SEI,"Solaris Energy Infrastructure, Inc.",3533,Oil & Gas Field Machinery & Equipment
+1828108,1181,AUR,"Aurora Innovation, Inc.",7373,Services-Computer Integrated Systems Design
+1964789,1182,HUT,Hut 8 Corp.,6199,Finance Services
+1625297,1183,SUPN,"Supernus, Inc.",2834,Pharmaceutical Preparations
+28917,1184,DDS,"DILLARD'S, INC.",5311,Retail-Department Stores
+884614,1185,UGI,UGI CORP /PA/,4932,Gas & Other Services Combined
+1061983,1186,CYTK,CYTOKINETICS INC,2834,Pharmaceutical Preparations
+866706,1187,ESE,ESCO TECHNOLOGIES INC,3669,"Communications Equipment, NEC"
+1860742,1188,BLCO,Bausch & Lomb Corp,3851,Ophthalmic Goods
+893538,1189,SM,SM Energy Co,1311,Crude Petroleum & Natural Gas
+103379,1190,VFC,V F CORP,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+1035443,1191,ARE,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",6798,Real Estate Investment Trusts
+1657573,1194,XMTR,"Xometry, Inc.",7389,"Services-Business Services, NEC"
+1570827,1195,VCTR,"Victory Capital Holdings, Inc.",6282,Investment Advice
+880266,1196,AGCO,AGCO CORP /DE,3523,Farm Machinery & Equipment
+1679273,1197,LW,"Lamb Weston Holdings, Inc.",2030,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties"
+875357,1198,BOKF,BOK FINANCIAL CORP,6021,National Commercial Banks
+1368622,1199,AVAV,AeroVironment Inc,3721,Aircraft
+1212545,1200,WAL,WESTERN ALLIANCE BANCORPORATION,6022,State Commercial Banks
+1297989,1201,EXLS,"ExlService Holdings, Inc.",7389,"Services-Business Services, NEC"
+885275,1203,WBHC,WILSON BANK HOLDING CO,6021,National Commercial Banks
+1405495,1204,IDCC,"InterDigital, Inc.",6794,Patent Owners & Lessors
+24545,1205,TAP,MOLSON COORS BEVERAGE CO,2082,Malt Beverages
+714310,1206,VLY,VALLEY NATIONAL BANCORP,6021,National Commercial Banks
+1991792,1207,CGON,"CG Oncology, Inc.",2836,"Biological Products, (No Diagnostic Substances)"
+912242,1209,MAC,MACERICH CO,6798,Real Estate Investment Trusts
+70145,1210,NFG,NATIONAL FUEL GAS CO,4924,Natural Gas Distribution
+1638826,1211,TTAN,"ServiceTitan, Inc.",7372,Services-Prepackaged Software
+97216,1212,TEX,TEREX CORP,3537,"Industrial Trucks, Tractors, Trailors & Stackers"
+39911,1213,GAP,GAP INC,5651,Retail-Family Clothing Stores
+1486159,1214,CHRD,Chord Energy Corp,1311,Crude Petroleum & Natural Gas
+22356,1215,CBSH,COMMERCE BANCSHARES INC /MO/,6022,State Commercial Banks
+1433660,1216,JBTM,JBT MAREL Corp,3550,Special Industry Machinery (No Metalworking Machinery)
+1521036,1218,LNTH,"Lantheus Holdings, Inc.",2835,In Vitro & In Vivo Diagnostic Substances
+1003078,1219,MSM,MSC INDUSTRIAL DIRECT CO INC,5084,Wholesale-Industrial Machinery & Equipment
+1895262,1220,NE,Noble Corp plc,1381,Drilling Oil & Gas Wells
+56047,1222,KEX,KIRBY CORP,4400,Water Transportation
+1124198,1223,FLR,FLUOR CORP,1600,Heavy Construction Other Than Bldg Const - Contractors
+1142417,1224,NXST,"NEXSTAR MEDIA GROUP, INC.",4833,Television Broadcasting Stations
+1852244,1225,GXO,"GXO Logistics, Inc.",4700,Transportation Services
+1167419,1226,RIOT,"Riot Platforms, Inc.",6199,Finance Services
+20212,1229,CHDN,Churchill Downs Inc,7948,"Services-Racing, Including Track Operation"
+22444,1230,CMC,COMMERCIAL METALS Co,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)"
+1108426,1232,TXNM,TXNM ENERGY INC,4911,Electric Services
+96943,1233,TFX,TELEFLEX INC,3841,Surgical & Medical Instruments & Apparatus
+19584,1235,CHE,CHEMED CORP,8082,Services-Home Health Care Services
+1334036,1236,CROX,"Crocs, Inc.",3021,Rubber & Plastics Footwear
+23217,1237,CAG,CONAGRA BRANDS INC.,2000,Food and Kindred Products
+1789832,1242,HESM,Hess Midstream LP,1311,Crude Petroleum & Natural Gas
+1370637,1243,ETSY,ETSY INC,7389,"Services-Business Services, NEC"
+1021860,1244,NOV,NOV Inc.,3533,Oil & Gas Field Machinery & Equipment
+1728951,1245,EPRT,"ESSENTIAL PROPERTIES REALTY TRUST, INC.",6798,Real Estate Investment Trusts
+1282637,1246,NEU,NEWMARKET CORP,2860,Industrial Organic Chemicals
+1995807,1247,LB,LandBridge Corp,6792,Oil Royalty Traders
+1827635,1249,MANE,"Veradermics, Inc",2834,Pharmaceutical Preparations
+915389,1250,EMN,EASTMAN CHEMICAL CO,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+1372612,1251,BOX,BOX INC,7372,Services-Prepackaged Software
+1639438,1252,CAVA,"CAVA GROUP, INC.",5812,Retail-Eating  Places
+1069258,1255,KTOS,"KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",3760,Guided Missiles & Space Vehicles & Parts
+40211,1256,GATX,GATX CORP,4700,Transportation Services
+1617640,1258,ZG,"ZILLOW GROUP, INC.",7389,"Services-Business Services, NEC"
+1584207,1259,OMF,"OneMain Holdings, Inc.",6141,Personal Credit Institutions
+2052568,1260,LGN,Legence Corp.,1700,Construction - Special Trade Contractors
+879407,1261,ARWR,"ARROWHEAD PHARMACEUTICALS, INC.",2834,Pharmaceutical Preparations
+8858,1262,AVT,AVNET INC,5065,"Wholesale-Electronic Parts & Equipment, NEC"
+1023128,1263,LAD,LITHIA MOTORS INC,5500,Retail-Auto Dealers & Gasoline Stations
+1114995,1264,PI,IMPINJ INC,3679,"Electronic Components, NEC"
+911177,1266,CWST,CASELLA WASTE SYSTEMS INC,4953,Refuse Systems
+1571123,1267,SAIC,Science Applications International Corp,7373,Services-Computer Integrated Systems Design
+717605,1268,HXL,HEXCEL CORP /DE/,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers"
+1897762,1269,INGM,Ingram Micro Holding Corp,5045,Wholesale-Computers & Peripheral Equipment & Software
+1603923,1272,WFRD,Weatherford International Corp,3533,Oil & Gas Field Machinery & Equipment
+1856437,1273,VSXY,Victoria's Secret & Co.,5621,Retail-Women's Clothing Stores
+16732,1274,CPB,CAMPBELL'S Co,2000,Food and Kindred Products
+1296445,1275,ORA,"ORMAT TECHNOLOGIES, INC.",4911,Electric Services
+866291,1276,ALGM,"ALLEGRO MICROSYSTEMS, INC.",3674,Semiconductors & Related Devices
+1690585,1277,DNTH,"Dianthus Therapeutics, Inc. /DE/",2834,Pharmaceutical Preparations
+1581990,1278,PAGP,PLAINS GP HOLDINGS LP,4610,Pipe Lines (No Natural Gas)
+1698990,1279,MGY,Magnolia Oil & Gas Corp,1311,Crude Petroleum & Natural Gas
+313143,1280,HAE,HAEMONETICS CORP,3841,Surgical & Medical Instruments & Apparatus
+1759509,1281,LYFT,"Lyft, Inc.",7389,"Services-Business Services, NEC"
+1472787,1282,FAF,First American Financial Corp,6361,Title Insurance
+2011286,1283,AMTM,"Amentum Holdings, Inc.",7389,"Services-Business Services, NEC"
+1579877,1284,OUT,OUTFRONT Media Inc.,6798,Real Estate Investment Trusts
+80420,1285,POWL,POWELL INDUSTRIES INC,3613,Switchgear & Switchboard Apparatus
+2064124,1286,FIGR,"Figure Technology Solutions, Inc.",6163,Loan Brokers
+230557,1287,SIGI,SELECTIVE INSURANCE GROUP INC,6331,"Fire, Marine & Casualty Insurance"
+1590895,1288,CZR,"Caesars Entertainment, Inc.",7011,Hotels & Motels
+751978,1289,VICR,VICOR CORP,3679,"Electronic Components, NEC"
+1384905,1290,RNG,"RingCentral, Inc.",7374,Services-Computer Processing & Data Preparation
+1727263,1291,FTDR,"Frontdoor, Inc.",7340,Services-To Dwellings & Other Buildings
+1692115,1293,SWX,"Southwest Gas Holdings, Inc.",4923,Natural Gas Transmisison & Distribution
+861459,1294,GVA,GRANITE CONSTRUCTION INC,1600,Heavy Construction Other Than Bldg Const - Contractors
+2065636,1296,MWH,"SOLV Energy, Inc.",1600,Heavy Construction Other Than Bldg Const - Contractors
+750004,1299,LNWO,"Light & Wonder, Inc.",7373,Services-Computer Integrated Systems Design
+1492298,1301,SBRA,"Sabra Health Care REIT, Inc.",6798,Real Estate Investment Trusts
+1309108,1302,WEX,WEX Inc.,7389,"Services-Business Services, NEC"
+1660280,1304,TENB,"Tenable Holdings, Inc.",7372,Services-Prepackaged Software
+275880,1305,PSN,PARSONS CORP,7373,Services-Computer Integrated Systems Design
+1819576,1306,LQDA,Liquidia Corp,2834,Pharmaceutical Preparations
+1786842,1307,VNT,Vontier Corp,3824,Totalizing Fluid Meters & Counting Devices
+1782170,1308,RELY,"Remitly Global, Inc.",7389,"Services-Business Services, NEC"
+12659,1309,HRB,H&R BLOCK INC,7200,Services-Personal Services
+1718512,1310,GTES,Gates Industrial Corp Ltd.,3560,General Industrial Machinery & Equipment
+3453,1311,MATX,"Matson, Inc.",4400,Water Transportation
+2067876,1312,VSNT,"Versant Media Group, Inc.",4833,Television Broadcasting Stations
+1878848,1313,IREN,IREN Ltd,6199,Finance Services
+2062583,1314,MMED,"MiniMed Group, Inc.",3841,Surgical & Medical Instruments & Apparatus
+1639300,1316,OLLI,"Ollie's Bargain Outlet Holdings, Inc.",5331,Retail-Variety Stores
+2127043,1317,JMKE,Jersey Mike's Subs Inc.,5812,Retail-Eating  Places
+912615,1318,URBN,URBAN OUTFITTERS INC,5651,Retail-Family Clothing Stores
+1448893,1319,ESNT,Essent Group Ltd.,6351,Surety Insurance
+886163,1320,LGND,LIGAND PHARMACEUTICALS INC,2834,Pharmaceutical Preparations
+1039399,1323,FORM,FORMFACTOR INC,3674,Semiconductors & Related Devices
+769520,1324,MIDD,MIDDLEBY Corp,3580,Refrigeration & Service Industry Machinery

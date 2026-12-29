@@ -1,24 +1,17 @@
-200 10818822 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2021q4_form345.zip
-200 14253893 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q1_form345.zip
-200 10603723 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q2_form345.zip
-200 8024500 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q3_form345.zip
-200 8400983 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q4_form345.zip
-200 13882049 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q1_form345.zip
-200 10742628 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q2_form345.zip
-200 8202487 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q3_form345.zip
-200 8497639 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q4_form345.zip
-200 13874620 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q1_form345.zip
-200 10286787 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q2_form345.zip
-200 8163472 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q3_form345.zip
-200 8954329 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q4_form345.zip
-200 12804783 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q1_form345.zip
-200 9860984 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q2_form345.zip
-200 7956025 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q3_form345.zip
-200 8309708 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q4_form345.zip
-200 13874904 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q1_form345.zip
-404 53435 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q2_form345.zip
-200 11498860 https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q2_form345.zip
-404 53435 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q3_form345.zip
-200 8660776 https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q3_form345.zip
-trades 481844 companies 6498
-companies with info 6486
+200 788326 https://www.sec.gov/files/company_tickers.json
+companies 1000 filings 81045
+200 975257 https://data.sec.gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2023.json
+200 928337 https://data.sec.gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2024.json
+200 875542 https://data.sec.gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2025.json
+200 1002004 https://data.sec.gov/api/xbrl/frames/us-gaap/NetCashProvidedByUsedInOperatingActivities/USD/CY2023.json
+200 954810 https://data.sec.gov/api/xbrl/frames/us-gaap/NetCashProvidedByUsedInOperatingActivities/USD/CY2024.json
+200 895948 https://data.sec.gov/api/xbrl/frames/us-gaap/NetCashProvidedByUsedInOperatingActivities/USD/CY2025.json
+200 410433 https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2023.json
+200 385110 https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2024.json
+200 348551 https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2025.json
+200 481158 https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2023.json
+200 456275 https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2024.json
+200 418106 https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2025.json
+200 819757 https://data.sec.gov/api/xbrl/frames/us-gaap/OperatingIncomeLoss/USD/CY2023.json
+200 771602 https://data.sec.gov/api/xbrl/frames/us-gaap/OperatingIncomeLoss/USD/CY2024.json
+200 719457 https://data.sec.gov/api/xbrl/frames/us-gaap/OperatingIncomeLoss/USD/CY2025.json
