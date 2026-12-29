@@ -16,16 +16,27 @@ REASONS = {
     "bankruptcy": r"chapter 11|bankruptcy",
 }
 BROKEN = r"not in compliance|deficien|no longer (complies|meets|satisf)|did not (comply|meet)|below|failure to"
-SOLVED = r"regained compliance|(is|was) (now )?(back )?in compliance|matter is (now )?closed|has been cured"
+SOLVED = (r"regained compliance|(is|was) (now )?(back )?in (full )?compliance|matter (is|was) (now |therefore )*closed|has been cured"
+          r"|has determined that the company complies")
+RULES = {  # which rule is solved: the numbers of Nasdaq and the NYSE, or the words
+    "price": r"bid price|5550\(a\)\(2\)|5450\(a\)\(1\)|802\.01c|average closing|minimum price",
+    "size": r"equity|market value|mvls|publicly held|5550\(b\)|5450\(b\)|802\.01b|1003\(a\)|market capitali",
+    "late": r"5250\(c\)|form 10-?.?[kq]|802\.01e|timely|periodic (financial )?report",
+    "board": r"audit committee|independent director|5605|303a|5635|5640|annual meeting|public holders|voting rights|remediated the deficiency",
+}
 NOT_SURE = (r"\b(if|will|would|may|until|unless|could|once|should|when|in order to|in order for)\b|not (yet )?regained"
-            r"|not in compliance|no assurance")
+            r"|not in compliance|no assurance|believes?\b|await|neither|does not constitute|not received|request")
 WARRANTS = (r"(?i)delist the company.{0,3}s? (?:public |publicly traded )?\W*warrants|commence proceedings to delist the "
             r"company’s (?:public )?warrants|value of its outstanding warrants")
-DEFAULT = (r"(?i)notice of (maturity |payment )?default|default notice|events? of default (have|has|had|having)? ?(occurred|been)"
+DEFAULT = (r"(?i)notices? of (maturity |payment )?default|default notice|events? of default\W* (have |has |had |having )*(occurred|been)"
            r"|(is|are|was|were|being) in default|constitut\w+ an? (event of )?default|such non-payment is a default"
-           r"|did not make (a|the|its|any|such|its)\b|failed to (make|pay|repay)|failure to (pay|repay|make)"
-           r"|elected not to (make|pay)|forbearance|declared an event of default|demand\w* (for )?(immediate )?(re)?payment"
-           r"|maturity default|specified events? of default")
+           r"|did not make (a|the|its|any|such|its)\b|failed to (make|pay|repay)|elected not to (make|pay)|forbear"
+           r"|declared an event of default|demand\w* (for )?(immediate )?(re)?payment|maturity default|specified events? of default")
+# "may" and not "May": the month is not a doubt
+NOT_YET = r"\b(would|could|may|might|will|if|unless|until)\b[^,]{0,80}(constitut|[Dd]efault)|has not[^.]{0,80}[Dd]efault|\b[Nn]o ([Ee]vent of )?[Dd]efault"
+TITLES = {"1.03": "bankruptcy or receivership", "1.05": "material cybersecurity incident", "2.04": "triggering events? that",
+          "2.05": "costs associated with exit", "2.06": "material impairments", "3.01": "notice of delisting",
+          "4.02": "non-?reliance on previously issued"}
 
 
 def plain(page):
@@ -37,6 +48,8 @@ def plain(page):
 def section(text, item, size=6000):
     """The part of the report under one item. Some reports first list all items, so an empty part is skipped."""
     parts = [text[m.start():m.start() + size] for m in re.finditer(r"(?i)item\s*" + item.replace(".", r"\s*\.\s*"), text)]
+    if not parts:  # a wrong or missing number: look for the official title
+        parts = [text[m.start():m.start() + size] for m in re.finditer("(?i)" + TITLES[item], text)]
     if not parts:
         return ""
     long = [p for p in parts if len(body(p)) >= 60]
@@ -50,17 +63,46 @@ def body(part):
     return re.split(r"(?i)item\s*\d\s*\.\s*\d\d\s*\.?\s+[A-Z]", part)[0].strip()
 
 
-def is_solved(part):
-    sentences = re.split(r"(?<=[a-z\)])\.\s+(?=[A-Z])", body(part))
-    return any(re.search(SOLVED, s) and not re.search(NOT_SURE, s) for s in map(str.lower, sentences))
+def sentences_of(part):
+    text = re.sub(r"\bMay (?=\d)", "month ", body(part))  # "May 4" is a date, not a doubt
+    return [s.lower() for s in re.split(r"(?<=[a-z\)])\.\s+(?=[A-Z])", text)]
+
+
+def solved_rules(part):
+    """Which problems the exchange calls solved: [] if none, ['all'] if every rule is met."""
+    done = [s for s in sentences_of(part) if re.search(SOLVED, s) and not re.search(NOT_SURE, s)]
+    if not done:
+        return []
+    if any(re.search(r"all (of the |other |applicable |of )*(nasdaq |nyse american )*(llc )?(applicable )?(continued )?listing", s) for s in done):
+        return ["all"]
+    after = [s[re.search(SOLVED, s).start():] for s in done]  # "... regained compliance with the bid price rule"
+    for texts in (after, done, [body(part).lower()]):
+        rules = [k for k, v in RULES.items() if any(re.search(v, s) for s in texts)]
+        if rules:
+            return rules
+    return ["all"]
+
+
+def still_open(part, solved):
+    """A letter can solve one problem and warn about another one."""
+    for s in sentences_of(part):
+        if re.search(SOLVED, s) or not re.search(r"not in compliance|no longer in compliance|out of compliance|"
+                                                 r"determined to delist|does not comply|had been \$0\.10 or less", s):
+            continue
+        for k in ("price", "size"):
+            if k not in solved and re.search(RULES[k], s):
+                return k
+    return ""
 
 
 def listing_reason(part):
     """Why the stock exchange wrote to the company (item 3.01)."""
     if re.search(WARRANTS, part):
         return "warrants"  # only the warrants, not the shares
-    if is_solved(part):
-        return "solved"
+    solved = solved_rules(part)
+    if solved:
+        problem = still_open(part, solved) if solved != ["all"] else ""
+        return (problem + ", " if problem else "") + "solved " + "+".join(solved)
     text = body(part).lower()
     if len(text) < 60:
         return "refers"
@@ -80,7 +122,8 @@ def debt(part, text):
     part = part if len(body(part)) >= 200 else text  # "see item 1.01": read the whole report
     if re.search(r"(?i)notice of (full |conditional |partial |optional )*redemption", part):
         return "early"
-    return "default" if re.search(DEFAULT, part) else "other"
+    sentences = re.split(r"(?<=[a-z\)”])\.\s+(?=[A-Z])", part)
+    return "default" if any(re.search(DEFAULT, s) and not re.search(NOT_YET, s) for s in sentences) else "other"
 
 
 def label(item, text):

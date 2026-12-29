@@ -62,7 +62,7 @@ def kind_of(company):
         return "fund"
     if company["sic"] == "6189" or company["sic"] in ("6199", "6221") and re.search(r"(?i)\b(etf|trust|fund)\b", company["name"]):
         return "fund"  # for example a fund that only holds Bitcoin or gold
-    if company["sic"] == "6770":
+    if company["sic"] == "6770" or re.search(r"(?i)\bacquisition\b", company["name"]):  # it only looks for a company to buy
         return "empty company"
     return "company" if forms & {"10-K", "10-Q"} else "foreign"
 
@@ -86,14 +86,18 @@ def news_of(form, items, no_cuts, names):
 
 
 def find_problems(reports, labels):
-    """One row per report and problem. A delisting risk ends when the exchange later says that it is solved."""
+    """One row per report and problem. A delisting risk ends when the exchange later says that this rule is met again."""
     m = labels.merge(reports[["report", "cik", "date"]], on="report")
-    m["problem_no"] = [PROBLEM.get((i, x)) for i, x in zip(m["item"], m["label"])]
-    letters = m[(m["item"] == "3.01") & m.label.isin(["price", "size", "bankruptcy", "late", "solved"])]
-    last = letters.sort_values(["date", "report"]).groupby("cik").label.last()
-    solved = m.cik.isin(last[last == "solved"].index) & (m.problem_no == 3)
+    m["reason"] = m.label.str.split(", ").str[0]
+    m["problem_no"] = [PROBLEM.get((i, x)) for i, x in zip(m["item"], m.reason)]
+    solved = {}  # (company, reason): the last date on which it was solved
+    for r in m[m.label.str.contains("solved ")].itertuples():
+        for reason in r.label.split("solved ")[1].split("+"):
+            solved[r.cik, reason] = max(solved.get((r.cik, reason), ""), r.date)
+    ended = [no == 3 and why != "bankruptcy" and date < max(solved.get((cik, why), ""), solved.get((cik, "all"), ""))
+             for no, why, cik, date in zip(m.problem_no, m.reason, m.cik, m.date)]
     late = reports.loc[reports.form.isin(LATE), ["report", "cik", "date"]].assign(problem_no=6)
-    out = pd.concat([m[m.problem_no.notna() & ~solved][["report", "cik", "date", "problem_no"]], late])
+    out = pd.concat([m[m.problem_no.notna() & ~pd.Series(ended, index=m.index, dtype=bool)][["report", "cik", "date", "problem_no"]], late])
     return out.astype({"problem_no": int}).drop_duplicates().sort_values(["date", "report", "problem_no"], ignore_index=True)
 
 
@@ -142,6 +146,7 @@ def read_new(session, reports, labels, texts=None):
         todo = [i for i in READ if i in r.items and (r.report, i) not in known]
         if not todo:
             continue
+        known.update((r.report, i) for i in todo)  # two companies can send one report together
         time.sleep(0.12)  # the SEC allows 10 requests per second
         try:
             page = plain(http("GET", REPORT.format(cik=r.cik, folder=r.report.replace("-", ""), file=r.file)).text)
