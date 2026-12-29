@@ -67,10 +67,12 @@ createOrReplace
 
 		measure 'Industry share' =
 				IF(
-				  [Companies] >= 50 && SELECTEDVALUE(dim_company[industry]) <> "Other",
+				  [Companies] >= 50
+				  && SELECTEDVALUE(dim_company[industry]) <> "Other"
+				  && [Companies with a problem] > 0,
 				  [Share with a problem]
 				)
-			formatString: 0%
+			formatStringDefinition = IF(SELECTEDMEASURE() < 0.0095, "0.0%", "0%")
 			displayFolder: 3 Industries
 
 		measure 'One company' = IF(COUNTROWS(ALLSELECTED(dim_company[company])) = 1, 1, 0)
@@ -132,6 +134,26 @@ createOrReplace
 				    && ([One company] = 1 || (SELECTEDVALUE(fact_report[date]) > [Last day] - 7 && IF([Problem chosen] = 1, (CONTAINSSTRING(", " & n & ",", ", " & p & ",") || CONTAINSSTRING(", " & n, ", " & p & " (")), SELECTEDVALUE(fact_report[problem]) = 1))),
 				    1
 				  )
+			formatString: 0
+			displayFolder: 5 Reports
+
+		measure 'New reports' =
+				VAR d = [Last day]
+				VAR q = [Problem chosen]
+				VAR p = SELECTEDVALUE(dim_problem[news])
+				RETURN
+				  COUNTROWS(
+				    FILTER(
+				      fact_report,
+				      fact_report[date] > d - 7
+				      && IF(
+				           q = 1,
+				           CONTAINSSTRING(", " & fact_report[news] & ",", ", " & p & ",")
+				           || CONTAINSSTRING(", " & fact_report[news], ", " & p & " ("),
+				           fact_report[problem] = 1
+				         )
+				    )
+				  ) + 0
 			formatString: 0
 			displayFolder: 5 Reports
 
@@ -208,7 +230,8 @@ createOrReplace
 				IF(
 				  [One company] = 1,
 				  "All reports of " & SELECTEDVALUE(dim_company[company]),
-				  "New in the last 7 days: reports with " & [Phrase]
+				  "New in the last 7 days: " & [New reports]
+				    & IF([New reports] = 1, " report", " reports") & " with " & [Phrase]
 				)
 			displayFolder: 6 Titles
 
