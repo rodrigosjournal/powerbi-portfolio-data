@@ -1,17 +1,1 @@
-200 788326 https://www.sec.gov/files/company_tickers.json
-companies 1000 filings 81045
-200 975257 https://data.sec.gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2023.json
-200 928337 https://data.sec.gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2024.json
-200 875542 https://data.sec.gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2025.json
-200 1002004 https://data.sec.gov/api/xbrl/frames/us-gaap/NetCashProvidedByUsedInOperatingActivities/USD/CY2023.json
-200 954810 https://data.sec.gov/api/xbrl/frames/us-gaap/NetCashProvidedByUsedInOperatingActivities/USD/CY2024.json
-200 895948 https://data.sec.gov/api/xbrl/frames/us-gaap/NetCashProvidedByUsedInOperatingActivities/USD/CY2025.json
-200 410433 https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2023.json
-200 385110 https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2024.json
-200 348551 https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2025.json
-200 481158 https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2023.json
-200 456275 https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2024.json
-200 418106 https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2025.json
-200 819757 https://data.sec.gov/api/xbrl/frames/us-gaap/OperatingIncomeLoss/USD/CY2023.json
-200 771602 https://data.sec.gov/api/xbrl/frames/us-gaap/OperatingIncomeLoss/USD/CY2024.json
-200 719457 https://data.sec.gov/api/xbrl/frames/us-gaap/OperatingIncomeLoss/USD/CY2025.json
+{200: 130} 3 130
