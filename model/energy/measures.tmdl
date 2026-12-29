@@ -188,24 +188,24 @@ createOrReplace
 				    "k",
 				    [Text cheap part of day]
 				  )
-				VAR mid = SELECTCOLUMNS(FILTER(a, [k] = "midday"), "n", dim_date[month_no])
-				VAR midStart =
+				VAR noon = SELECTCOLUMNS(FILTER(a, [k] = "midday"), "n", dim_date[month_no])
+				VAR noonStart =
 				  ADDCOLUMNS(
-				    FILTER(mid, NOT (([n] - 1) IN mid)),
+				    FILTER(noon, NOT (([n] - 1) IN noon)),
 				    "e",
 				    VAR b = [n]
 				    RETURN
-				      MINX(FILTER(mid, [n] >= b && NOT (([n] + 1) IN mid)), [n])
+				      MINX(FILTER(noon, [n] >= b && NOT (([n] + 1) IN noon)), [n])
 				  )
-				VAR midText =
+				VAR noonText =
 				  IF(
-				    COUNTROWS(mid) > 0,
+				    COUNTROWS(noon) > 0,
 				    "at midday in "
 				      & IF(
-				          COUNTROWS(midStart) > 2,
-				          COUNTROWS(mid) & " months",
+				          COUNTROWS(noonStart) > 2,
+				          COUNTROWS(noon) & " months",
 				          CONCATENATEX(
-				            midStart,
+				            noonStart,
 				            FORMAT(DATE(2020, [n], 1), "mmm", "en-US")
 				              & IF([e] > [n], "–" & FORMAT(DATE(2020, [e], 1), "mmm", "en-US")),
 				            " and ",
@@ -243,8 +243,8 @@ createOrReplace
 				RETURN
 				  [Selected year] & ": cheapest "
 				    & IF(
-				        midText <> "" || darkText <> "",
-				        midText & IF(midText <> "" && darkText <> "", ", ") & darkText,
+				        noonText <> "" || darkText <> "",
+				        noonText & IF(noonText <> "" && darkText <> "", ", ") & darkText,
 				        "at midday and at night"
 				      )
 			displayFolder: 2 Cheapest hours\Texts and colours
