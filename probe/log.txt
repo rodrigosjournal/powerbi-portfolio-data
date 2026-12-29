@@ -1,3 +1,15 @@
+200 10818822 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2021q4_form345.zip
+200 14253893 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q1_form345.zip
+200 10603723 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q2_form345.zip
+200 8024500 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q3_form345.zip
+200 8400983 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q4_form345.zip
+200 13882049 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q1_form345.zip
+200 10742628 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q2_form345.zip
+200 8202487 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q3_form345.zip
+200 8497639 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q4_form345.zip
+200 13874620 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q1_form345.zip
+200 10286787 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q2_form345.zip
+200 8163472 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q3_form345.zip
 200 8954329 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q4_form345.zip
 200 12804783 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q1_form345.zip
 200 9860984 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q2_form345.zip
@@ -8,60 +20,5 @@
 200 11498860 https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q2_form345.zip
 404 53435 https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q3_form345.zip
 200 8660776 https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q3_form345.zip
-['DERIV_HOLDING.tsv', 'DERIV_TRANS.tsv', 'FOOTNOTES.tsv', 'NONDERIV_HOLDING.tsv', 'NONDERIV_TRANS.tsv', 'OWNER_SIGNATURE.tsv', 'REPORTINGOWNER.tsv', 'SUBMISSION.tsv', 'FORM_345_metadata.json', 'FORM_345_readme.htm']
-['ACCESSION_NUMBER', 'FILING_DATE', 'PERIOD_OF_REPORT', 'DATE_OF_ORIG_SUB', 'NO_SECURITIES_OWNED', 'NOT_SUBJECT_SEC16', 'FORM3_HOLDINGS_REPORTED', 'FORM4_TRANS_REPORTED', 'DOCUMENT_TYPE', 'ISSUERCIK', 'ISSUERNAME', 'ISSUERTRADINGSYMBOL', 'REMARKS', 'AFF10B5ONE']
-['ACCESSION_NUMBER', 'RPTOWNERCIK', 'RPTOWNERNAME', 'RPTOWNER_RELATIONSHIP', 'RPTOWNER_TITLE', 'RPTOWNER_TXT', 'RPTOWNER_STREET1', 'RPTOWNER_STREET2', 'RPTOWNER_CITY', 'RPTOWNER_STATE', 'RPTOWNER_ZIPCODE', 'RPTOWNER_STATE_DESC', 'FILE_NUMBER']
-['ACCESSION_NUMBER', 'NONDERIV_TRANS_SK', 'SECURITY_TITLE', 'SECURITY_TITLE_FN', 'TRANS_DATE', 'TRANS_DATE_FN', 'DEEMED_EXECUTION_DATE', 'DEEMED_EXECUTION_DATE_FN', 'TRANS_FORM_TYPE', 'TRANS_CODE', 'EQUITY_SWAP_INVOLVED', 'EQUITY_SWAP_TRANS_CD_FN', 'TRANS_TIMELINESS', 'TRANS_TIMELINESS_FN', 'TRANS_SHARES', 'TRANS_SHARES_FN', 'TRANS_PRICEPERSHARE', 'TRANS_PRICEPERSHARE_FN', 'TRANS_ACQUIRED_DISP_CD', 'TRANS_ACQUIRED_DISP_CD_FN', 'SHRS_OWND_FOLWNG_TRANS', 'SHRS_OWND_FOLWNG_TRANS_FN', 'VALU_OWND_FOLWNG_TRANS', 'VALU_OWND_FOLWNG_TRANS_FN', 'DIRECT_INDIRECT_OWNERSHIP', 'DIRECT_INDIRECT_OWNERSHIP_FN', 'NATURE_OF_OWNERSHIP', 'NATURE_OF_OWNERSHIP_FN']
-trades 228801
-200 127765057 https://www.sec.gov/files/dera/data/financial-statement-data-sets/2025q1.zip
-200 127842298 https://www.sec.gov/files/dera/data/financial-statement-data-sets/2025q3.zip
-200 85259424 https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q1.zip
-200 60419016 https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q2.zip
-200 65148008 https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q3.zip
-200 45770 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/index.json
-200 976210 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261203.idx
-200 708656 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261204.idx
-200 811562 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261207.idx
-200 731326 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261208.idx
-200 692196 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261209.idx
-200 664937 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261210.idx
-200 802619 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261211.idx
-200 742673 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261214.idx
-200 862347 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261215.idx
-200 804647 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261216.idx
-200 978999 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261217.idx
-200 898171 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261218.idx
-200 966902 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261221.idx
-200 850416 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261222.idx
-200 1034176 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261223.idx
-form 4 per day [('form.20261203.idx', 1169), ('form.20261204.idx', 525), ('form.20261207.idx', 571), ('form.20261208.idx', 583), ('form.20261209.idx', 571), ('form.20261210.idx', 499), ('form.20261211.idx', 698), ('form.20261214.idx', 718), ('form.20261215.idx', 719), ('form.20261216.idx', 828), ('form.20261217.idx', 1065), ('form.20261218.idx', 662), ('form.20261221.idx', 666), ('form.20261222.idx', 588), ('form.20261223.idx', 424)]
-200 28752 https://www.sec.gov/Archives/edgar/data/1873893/0000921895-26-003389.txt
-<ownershipDocument>
-
-    <schemaVersion>X0609</schemaVersion>
-
-    <documentType>4</documentType>
-
-    <periodOfReport>2026-11-17</periodOfReport>
-
-    <notSubjectToSection16>0</notSubjectToSection16>
-200 62785 https://www.sec.gov/Archives/edgar/data/1873893/0000921895-26-003390.txt
-<ownershipDocument>
-
-    <schemaVersion>X0609</schemaVersion>
-
-    <documentType>4</documentType>
-
-    <periodOfReport>2024-08-08</periodOfReport>
-
-    <notSubjectToSection16>0</notSubjectToSection16>
-200 17831 https://www.sec.gov/Archives/edgar/data/1873893/0000921895-26-003391.txt
-<ownershipDocument>
-
-    <schemaVersion>X0609</schemaVersion>
-
-    <documentType>4</documentType>
-
-    <periodOfReport>2024-09-03</periodOfReport>
-
-    <notSubjectToSection16>0</notSubjectToSection16>
+trades 481844 companies 6498
+companies with info 6486
