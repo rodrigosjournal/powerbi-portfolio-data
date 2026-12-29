@@ -53,6 +53,17 @@ Dutch electricity, updated twice a day. Source: Energy-Charts API (CC BY 4.0).
 
 `date` and `hour` are Dutch local time, so a day has 23 or 25 hours when the clock changes.
 
+## Files in `data/filings`
+
+Form 8-K reports of the last 12 months, for all companies on a US stock exchange that file their own annual report (10-K). Updated every day. Source: SEC EDGAR.
+
+- `companies.csv`: one row per company, with its Fama-French industry (49 groups, from the SIC code). Funds and empty companies that look for a company to buy are left out.
+- `reports_YYYY-MM.csv`: one row per report, with what happened in plain words.
+- `problems_YYYY-MM.csv`: one row per report and kind of problem. The kinds are in `config/problems.csv`.
+- `labels.csv`: what the text of a report says. The code of a report is not enough: a company also uses code 2.04 when it pays back a loan early by choice, and code 3.01 when it moves to another stock exchange. The rules are in `scripts/filing_rules.py`.
+
+A delisting risk ends when the stock exchange later says that the rule is met again. A late report is a Form NT 10-K or NT 10-Q, or a letter from the exchange about it. Corrections made by hand, with the reason, are in `config/filing_corrections.csv`.
+
 ## Method
 
 - History starts in January 2000. Dates are the first day of the month.
@@ -69,6 +80,7 @@ Dutch electricity, updated twice a day. Source: Energy-Charts API (CC BY 4.0).
 - U.S. Bureau of Labor Statistics, CUUR0000SA0 and LNS14000000
 - U.S. Department of the Treasury, daily par yield curve rates
 - U.S. Securities and Exchange Commission (SEC), EDGAR company facts
+- Kenneth R. French, Data Library: definitions of the 49 industry portfolios
 - U.S. Energy Information Administration, WTI Cushing spot price
 - Bank for International Settlements (BIS), effective exchange rates
 - European Central Bank (ECB) and Eurostat, HICP, deposit facility rate and EUR/USD
@@ -91,6 +103,7 @@ python scripts/fetch_macro.py
 python scripts/fetch_industry.py
 python scripts/fetch_company.py
 python scripts/fetch_energy.py
+python scripts/fetch_filings.py
 ```
 
 Tests, no internet needed: `pip install pytest`, then `pytest`.

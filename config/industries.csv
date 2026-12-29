@@ -1,0 +1,599 @@
+sic_from,sic_to,industry
+100,199,Agriculture
+200,299,Agriculture
+700,799,Agriculture
+800,899,Building materials
+910,919,Agriculture
+920,999,Toys and recreation
+1000,1009,Mining
+1010,1019,Mining
+1020,1029,Mining
+1030,1039,Mining
+1040,1049,Gold and silver
+1050,1059,Mining
+1060,1069,Mining
+1070,1079,Mining
+1080,1089,Mining
+1090,1099,Mining
+1100,1119,Mining
+1200,1299,Coal
+1300,1300,Oil and gas
+1310,1319,Oil and gas
+1320,1329,Oil and gas
+1330,1339,Oil and gas
+1370,1379,Oil and gas
+1380,1380,Oil and gas
+1381,1381,Oil and gas
+1382,1382,Oil and gas
+1389,1389,Oil and gas
+1400,1499,Mining
+1500,1511,Construction
+1520,1529,Construction
+1530,1539,Construction
+1540,1549,Construction
+1600,1699,Construction
+1700,1799,Construction
+2000,2009,Food
+2010,2019,Food
+2020,2029,Food
+2030,2039,Food
+2040,2046,Food
+2047,2047,Consumer goods
+2048,2048,Agriculture
+2050,2059,Food
+2060,2063,Food
+2064,2068,Soft drinks and candy
+2070,2079,Food
+2080,2080,Beer and spirits
+2082,2082,Beer and spirits
+2083,2083,Beer and spirits
+2084,2084,Beer and spirits
+2085,2085,Beer and spirits
+2086,2086,Soft drinks and candy
+2087,2087,Soft drinks and candy
+2090,2092,Food
+2095,2095,Food
+2096,2096,Soft drinks and candy
+2097,2097,Soft drinks and candy
+2098,2099,Food
+2100,2199,Tobacco
+2200,2269,Textiles
+2270,2279,Textiles
+2280,2284,Textiles
+2290,2295,Textiles
+2296,2296,Cars and trucks
+2297,2297,Textiles
+2298,2298,Textiles
+2299,2299,Textiles
+2300,2390,Clothes
+2391,2392,Consumer goods
+2393,2395,Textiles
+2396,2396,Cars and trucks
+2397,2399,Textiles
+2400,2439,Building materials
+2440,2449,Packaging
+2450,2459,Building materials
+2490,2499,Building materials
+2510,2519,Consumer goods
+2520,2549,Paper
+2590,2599,Consumer goods
+2600,2639,Paper
+2640,2659,Packaging
+2660,2661,Building materials
+2670,2699,Paper
+2700,2709,Books and newspapers
+2710,2719,Books and newspapers
+2720,2729,Books and newspapers
+2730,2739,Books and newspapers
+2740,2749,Books and newspapers
+2750,2759,Business services
+2760,2761,Paper
+2770,2771,Books and newspapers
+2780,2789,Books and newspapers
+2790,2799,Books and newspapers
+2800,2809,Chemicals
+2810,2819,Chemicals
+2820,2829,Chemicals
+2830,2830,Medicines and biotech
+2831,2831,Medicines and biotech
+2833,2833,Medicines and biotech
+2834,2834,Medicines and biotech
+2835,2835,Medicines and biotech
+2836,2836,Medicines and biotech
+2840,2843,Consumer goods
+2844,2844,Consumer goods
+2850,2859,Chemicals
+2860,2869,Chemicals
+2870,2879,Chemicals
+2890,2899,Chemicals
+2900,2912,Oil and gas
+2950,2952,Building materials
+2990,2999,Oil and gas
+3010,3011,Cars and trucks
+3020,3021,Clothes
+3031,3031,Rubber and plastic
+3041,3041,Rubber and plastic
+3050,3053,Rubber and plastic
+3060,3069,Rubber and plastic
+3070,3079,Rubber and plastic
+3080,3089,Rubber and plastic
+3090,3099,Rubber and plastic
+3100,3111,Clothes
+3130,3131,Clothes
+3140,3149,Clothes
+3150,3151,Clothes
+3160,3161,Consumer goods
+3170,3171,Consumer goods
+3172,3172,Consumer goods
+3190,3199,Consumer goods
+3200,3200,Building materials
+3210,3211,Building materials
+3220,3221,Packaging
+3229,3229,Consumer goods
+3230,3231,Consumer goods
+3240,3241,Building materials
+3250,3259,Building materials
+3260,3260,Consumer goods
+3261,3261,Building materials
+3262,3263,Consumer goods
+3264,3264,Building materials
+3269,3269,Consumer goods
+3270,3275,Building materials
+3280,3281,Building materials
+3290,3293,Building materials
+3295,3299,Building materials
+3300,3300,Steel
+3310,3317,Steel
+3320,3325,Steel
+3330,3339,Steel
+3340,3341,Steel
+3350,3357,Steel
+3360,3369,Steel
+3370,3379,Steel
+3390,3399,Steel
+3400,3400,Metal products
+3410,3412,Packaging
+3420,3429,Building materials
+3430,3433,Building materials
+3440,3441,Building materials
+3442,3442,Building materials
+3443,3443,Metal products
+3444,3444,Metal products
+3446,3446,Building materials
+3448,3448,Building materials
+3449,3449,Building materials
+3450,3451,Building materials
+3452,3452,Building materials
+3460,3469,Metal products
+3470,3479,Metal products
+3480,3489,Defence
+3490,3499,Building materials
+3510,3519,Machinery
+3520,3529,Machinery
+3530,3530,Machinery
+3531,3531,Machinery
+3532,3532,Machinery
+3533,3533,Machinery
+3534,3534,Machinery
+3535,3535,Machinery
+3536,3536,Machinery
+3537,3537,Cars and trucks
+3538,3538,Machinery
+3540,3549,Machinery
+3550,3559,Machinery
+3560,3569,Machinery
+3570,3579,Computers
+3580,3580,Machinery
+3581,3581,Machinery
+3582,3582,Machinery
+3585,3585,Machinery
+3586,3586,Machinery
+3589,3589,Machinery
+3590,3599,Machinery
+3600,3600,Electrical equipment
+3610,3613,Electrical equipment
+3620,3621,Electrical equipment
+3622,3622,Chips and electronics
+3623,3629,Electrical equipment
+3630,3639,Consumer goods
+3640,3644,Electrical equipment
+3645,3645,Electrical equipment
+3646,3646,Electrical equipment
+3647,3647,Cars and trucks
+3648,3649,Electrical equipment
+3650,3651,Toys and recreation
+3652,3652,Toys and recreation
+3660,3660,Electrical equipment
+3661,3661,Chips and electronics
+3662,3662,Chips and electronics
+3663,3663,Chips and electronics
+3664,3664,Chips and electronics
+3665,3665,Chips and electronics
+3666,3666,Chips and electronics
+3669,3669,Chips and electronics
+3670,3679,Chips and electronics
+3680,3680,Computers
+3681,3681,Computers
+3682,3682,Computers
+3683,3683,Computers
+3684,3684,Computers
+3685,3685,Computers
+3686,3686,Computers
+3687,3687,Computers
+3688,3688,Computers
+3689,3689,Computers
+3690,3690,Electrical equipment
+3691,3692,Electrical equipment
+3693,3693,Medical equipment
+3694,3694,Cars and trucks
+3695,3695,Computers
+3699,3699,Electrical equipment
+3700,3700,Cars and trucks
+3710,3710,Cars and trucks
+3711,3711,Cars and trucks
+3713,3713,Cars and trucks
+3714,3714,Cars and trucks
+3715,3715,Cars and trucks
+3716,3716,Cars and trucks
+3720,3720,Aircraft
+3721,3721,Aircraft
+3723,3724,Aircraft
+3725,3725,Aircraft
+3728,3729,Aircraft
+3730,3731,Ships and trains
+3732,3732,Toys and recreation
+3740,3743,Ships and trains
+3750,3751,Consumer goods
+3760,3769,Defence
+3790,3791,Cars and trucks
+3792,3792,Cars and trucks
+3795,3795,Defence
+3799,3799,Cars and trucks
+3800,3800,Consumer goods
+3810,3810,Chips and electronics
+3811,3811,Measuring equipment
+3812,3812,Chips and electronics
+3820,3820,Measuring equipment
+3821,3821,Measuring equipment
+3822,3822,Measuring equipment
+3823,3823,Measuring equipment
+3824,3824,Measuring equipment
+3825,3825,Measuring equipment
+3826,3826,Measuring equipment
+3827,3827,Measuring equipment
+3829,3829,Measuring equipment
+3830,3839,Measuring equipment
+3840,3849,Medical equipment
+3850,3851,Medical equipment
+3860,3861,Consumer goods
+3870,3873,Consumer goods
+3910,3911,Consumer goods
+3914,3914,Consumer goods
+3915,3915,Consumer goods
+3930,3931,Toys and recreation
+3940,3949,Toys and recreation
+3950,3955,Paper
+3960,3962,Consumer goods
+3963,3965,Clothes
+3991,3991,Consumer goods
+3993,3993,Business services
+3995,3995,Consumer goods
+3996,3996,Building materials
+4000,4013,Transport
+4040,4049,Transport
+4100,4100,Transport
+4110,4119,Transport
+4120,4121,Transport
+4130,4131,Transport
+4140,4142,Transport
+4150,4151,Transport
+4170,4173,Transport
+4190,4199,Transport
+4200,4200,Transport
+4210,4219,Transport
+4220,4229,Business services
+4230,4231,Transport
+4240,4249,Transport
+4400,4499,Transport
+4500,4599,Transport
+4600,4699,Transport
+4700,4700,Transport
+4710,4712,Transport
+4720,4729,Transport
+4730,4739,Transport
+4740,4749,Transport
+4780,4780,Transport
+4782,4782,Transport
+4783,4783,Transport
+4784,4784,Transport
+4785,4785,Transport
+4789,4789,Transport
+4800,4800,Telecom and TV
+4810,4813,Telecom and TV
+4820,4822,Telecom and TV
+4830,4839,Telecom and TV
+4840,4841,Telecom and TV
+4880,4889,Telecom and TV
+4890,4890,Telecom and TV
+4891,4891,Telecom and TV
+4892,4892,Telecom and TV
+4899,4899,Telecom and TV
+4900,4900,Utilities
+4910,4911,Utilities
+4920,4922,Utilities
+4923,4923,Utilities
+4924,4925,Utilities
+4930,4931,Utilities
+4932,4932,Utilities
+4939,4939,Utilities
+4940,4942,Utilities
+4950,4959,Other
+4960,4961,Other
+4970,4971,Other
+4990,4991,Other
+5000,5000,Wholesale
+5010,5015,Wholesale
+5020,5023,Wholesale
+5030,5039,Wholesale
+5040,5042,Wholesale
+5043,5043,Wholesale
+5044,5044,Wholesale
+5045,5045,Wholesale
+5046,5046,Wholesale
+5047,5047,Wholesale
+5048,5048,Wholesale
+5049,5049,Wholesale
+5050,5059,Wholesale
+5060,5060,Wholesale
+5063,5063,Wholesale
+5064,5064,Wholesale
+5065,5065,Wholesale
+5070,5078,Wholesale
+5080,5080,Wholesale
+5081,5081,Wholesale
+5082,5082,Wholesale
+5083,5083,Wholesale
+5084,5084,Wholesale
+5085,5085,Wholesale
+5086,5087,Wholesale
+5088,5088,Wholesale
+5090,5090,Wholesale
+5091,5092,Wholesale
+5093,5093,Wholesale
+5094,5094,Wholesale
+5099,5099,Wholesale
+5100,5100,Wholesale
+5110,5113,Wholesale
+5120,5122,Wholesale
+5130,5139,Wholesale
+5140,5149,Wholesale
+5150,5159,Wholesale
+5160,5169,Wholesale
+5170,5172,Wholesale
+5180,5182,Wholesale
+5190,5199,Wholesale
+5200,5200,Shops
+5210,5219,Shops
+5220,5229,Shops
+5230,5231,Shops
+5250,5251,Shops
+5260,5261,Shops
+5270,5271,Shops
+5300,5300,Shops
+5310,5311,Shops
+5320,5320,Shops
+5330,5331,Shops
+5334,5334,Shops
+5340,5349,Shops
+5390,5399,Shops
+5400,5400,Shops
+5410,5411,Shops
+5412,5412,Shops
+5420,5429,Shops
+5430,5439,Shops
+5440,5449,Shops
+5450,5459,Shops
+5460,5469,Shops
+5490,5499,Shops
+5500,5500,Shops
+5510,5529,Shops
+5530,5539,Shops
+5540,5549,Shops
+5550,5559,Shops
+5560,5569,Shops
+5570,5579,Shops
+5590,5599,Shops
+5600,5699,Shops
+5700,5700,Shops
+5710,5719,Shops
+5720,5722,Shops
+5730,5733,Shops
+5734,5734,Shops
+5735,5735,Shops
+5736,5736,Shops
+5750,5799,Shops
+5800,5819,Restaurants and hotels
+5820,5829,Restaurants and hotels
+5890,5899,Restaurants and hotels
+5900,5900,Shops
+5910,5912,Shops
+5920,5929,Shops
+5930,5932,Shops
+5940,5940,Shops
+5941,5941,Shops
+5942,5942,Shops
+5943,5943,Shops
+5944,5944,Shops
+5945,5945,Shops
+5946,5946,Shops
+5947,5947,Shops
+5948,5948,Shops
+5949,5949,Shops
+5950,5959,Shops
+5960,5969,Shops
+5970,5979,Shops
+5980,5989,Shops
+5990,5990,Shops
+5992,5992,Shops
+5993,5993,Shops
+5994,5994,Shops
+5995,5995,Shops
+5999,5999,Shops
+6000,6000,Banks
+6010,6019,Banks
+6020,6020,Banks
+6021,6021,Banks
+6022,6022,Banks
+6023,6024,Banks
+6025,6025,Banks
+6026,6026,Banks
+6027,6027,Banks
+6028,6029,Banks
+6030,6036,Banks
+6040,6059,Banks
+6060,6062,Banks
+6080,6082,Banks
+6090,6099,Banks
+6100,6100,Banks
+6110,6111,Banks
+6112,6113,Banks
+6120,6129,Banks
+6130,6139,Banks
+6140,6149,Banks
+6150,6159,Banks
+6160,6169,Banks
+6170,6179,Banks
+6190,6199,Banks
+6200,6299,Brokers and funds
+6300,6300,Insurance
+6310,6319,Insurance
+6320,6329,Insurance
+6330,6331,Insurance
+6350,6351,Insurance
+6360,6361,Insurance
+6370,6379,Insurance
+6390,6399,Insurance
+6400,6411,Insurance
+6500,6500,Real estate
+6510,6510,Real estate
+6512,6512,Real estate
+6513,6513,Real estate
+6514,6514,Real estate
+6515,6515,Real estate
+6517,6519,Real estate
+6520,6529,Real estate
+6530,6531,Real estate
+6532,6532,Real estate
+6540,6541,Real estate
+6550,6553,Real estate
+6590,6599,Real estate
+6610,6611,Real estate
+6700,6700,Brokers and funds
+6710,6719,Brokers and funds
+6720,6722,Brokers and funds
+6723,6723,Brokers and funds
+6724,6724,Brokers and funds
+6725,6725,Brokers and funds
+6726,6726,Brokers and funds
+6730,6733,Brokers and funds
+6740,6779,Brokers and funds
+6790,6791,Brokers and funds
+6792,6792,Brokers and funds
+6793,6793,Brokers and funds
+6794,6794,Brokers and funds
+6795,6795,Brokers and funds
+6798,6798,Brokers and funds
+6799,6799,Brokers and funds
+7000,7000,Restaurants and hotels
+7010,7019,Restaurants and hotels
+7020,7021,Personal services
+7030,7033,Personal services
+7040,7049,Restaurants and hotels
+7200,7200,Personal services
+7210,7212,Personal services
+7213,7213,Restaurants and hotels
+7214,7214,Personal services
+7215,7216,Personal services
+7217,7217,Personal services
+7218,7218,Business services
+7219,7219,Personal services
+7220,7221,Personal services
+7230,7231,Personal services
+7240,7241,Personal services
+7250,7251,Personal services
+7260,7269,Personal services
+7270,7290,Personal services
+7291,7291,Personal services
+7292,7299,Personal services
+7300,7300,Business services
+7310,7319,Business services
+7320,7329,Business services
+7330,7339,Business services
+7340,7342,Business services
+7349,7349,Business services
+7350,7351,Business services
+7352,7352,Business services
+7353,7353,Business services
+7359,7359,Business services
+7360,7369,Business services
+7370,7372,Software
+7373,7373,Software
+7374,7374,Business services
+7375,7375,Software
+7376,7376,Business services
+7377,7377,Business services
+7378,7378,Business services
+7379,7379,Business services
+7380,7380,Business services
+7381,7382,Business services
+7383,7383,Business services
+7384,7384,Business services
+7385,7385,Business services
+7389,7390,Business services
+7391,7391,Business services
+7392,7392,Business services
+7393,7393,Business services
+7394,7394,Business services
+7395,7395,Personal services
+7396,7396,Business services
+7397,7397,Business services
+7399,7399,Business services
+7500,7500,Personal services
+7510,7515,Personal services
+7519,7519,Business services
+7520,7529,Personal services
+7530,7539,Personal services
+7540,7549,Personal services
+7600,7600,Personal services
+7620,7620,Personal services
+7622,7622,Personal services
+7623,7623,Personal services
+7629,7629,Personal services
+7630,7631,Personal services
+7640,7641,Personal services
+7690,7699,Personal services
+7800,7829,Entertainment
+7830,7833,Entertainment
+7840,7841,Entertainment
+7900,7900,Entertainment
+7910,7911,Entertainment
+7920,7929,Entertainment
+7930,7933,Entertainment
+7940,7949,Entertainment
+7980,7980,Entertainment
+7990,7999,Entertainment
+8000,8099,Hospitals and care
+8100,8199,Personal services
+8200,8299,Personal services
+8300,8399,Personal services
+8400,8499,Personal services
+8600,8699,Personal services
+8700,8700,Business services
+8710,8713,Business services
+8720,8721,Business services
+8730,8734,Business services
+8740,8748,Business services
+8800,8899,Personal services
+8900,8910,Business services
+8911,8911,Business services
+8920,8999,Business services

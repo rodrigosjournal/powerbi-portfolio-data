@@ -1,0 +1,35 @@
+name: Refresh company reports (SEC)
+
+on:
+  schedule:
+    - cron: "41 9 * * 2-6"   # backup only: collect-trains.yml starts this job when it is due
+  push:
+    branches: [main]
+    paths: [scripts/fetch_filings.py, scripts/filing_rules.py, config/filing_corrections.csv, config/problems.csv]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: refresh-filings
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/fetch_filings.py
+      - name: Commit CSVs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/filings
+          git diff --cached --quiet || git commit -m "Refresh company reports"
+          git pull --rebase
+          git push
