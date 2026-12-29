@@ -75,17 +75,15 @@ createOrReplace
 			formatString: €0.00
 			displayFolder: 2 Cheapest hours\Numbers
 
-		measure 'Cheapest hour' =
-				VAR a = ADDCOLUMNS(ALL(dim_hour[hour]), "p", [Price])
-				RETURN
-				  MINX(TOPN(1, a, [p], ASC, dim_hour[hour], ASC), dim_hour[hour])
+		measure 'Space cheap hours 1' = IF(NOT ISBLANK([Price]), 1)
 			formatString: 0
 			displayFolder: 2 Cheapest hours\Numbers
 
-		measure 'Most expensive hour' =
-				VAR a = ADDCOLUMNS(ALL(dim_hour[hour]), "p", [Price])
-				RETURN
-				  MINX(TOPN(1, a, [p], DESC, dim_hour[hour], ASC), dim_hour[hour])
+		measure 'Space cheap hours 2' = IF(NOT ISBLANK([Price]), 1)
+			formatString: 0
+			displayFolder: 2 Cheapest hours\Numbers
+
+		measure 'Space cheap hours 3' = IF(NOT ISBLANK([Price]), 1)
 			formatString: 0
 			displayFolder: 2 Cheapest hours\Numbers
 
@@ -106,9 +104,149 @@ createOrReplace
 		measure 'Selected year' = SELECTEDVALUE(dim_date[year], "all years")
 			displayFolder: 2 Cheapest hours\Texts and colours
 
+		measure 'Text cheap hours 1' =
+				VAR a = FILTER(ADDCOLUMNS(ALL(dim_hour[hour]), "p", [Price]), NOT ISBLANK([p]))
+				VAR c = SELECTCOLUMNS(TOPN(4, a, [p], ASC, dim_hour[hour], ASC), "h", dim_hour[hour])
+				VAR s = FILTER(c, NOT (([h] - 1) IN c))
+				VAR t =
+				  ADDCOLUMNS(
+				    s,
+				    "e",
+				    VAR b = [h]
+				    RETURN
+				      MINX(FILTER(c, [h] >= b && NOT (([h] + 1) IN c)), [h]) + 1,
+				    "k",
+				    VAR b = [h]
+				    RETURN
+				      COUNTROWS(FILTER(s, [h] <= b))
+				  )
+				VAR r = CONCATENATEX(FILTER(t, [k] = 1), [h] & "–" & [e], ", ", [h], ASC)
+				RETURN
+				  IF(r = "", UNICHAR(160), r)
+			displayFolder: 2 Cheapest hours\Texts and colours
+
+		measure 'Text cheap hours 2' =
+				VAR a = FILTER(ADDCOLUMNS(ALL(dim_hour[hour]), "p", [Price]), NOT ISBLANK([p]))
+				VAR c = SELECTCOLUMNS(TOPN(4, a, [p], ASC, dim_hour[hour], ASC), "h", dim_hour[hour])
+				VAR s = FILTER(c, NOT (([h] - 1) IN c))
+				VAR t =
+				  ADDCOLUMNS(
+				    s,
+				    "e",
+				    VAR b = [h]
+				    RETURN
+				      MINX(FILTER(c, [h] >= b && NOT (([h] + 1) IN c)), [h]) + 1,
+				    "k",
+				    VAR b = [h]
+				    RETURN
+				      COUNTROWS(FILTER(s, [h] <= b))
+				  )
+				VAR r = CONCATENATEX(FILTER(t, [k] = 2), [h] & "–" & [e], ", ", [h], ASC)
+				RETURN
+				  IF(r = "", UNICHAR(160), r)
+			displayFolder: 2 Cheapest hours\Texts and colours
+
+		measure 'Text cheap hours 3' =
+				VAR a = FILTER(ADDCOLUMNS(ALL(dim_hour[hour]), "p", [Price]), NOT ISBLANK([p]))
+				VAR c = SELECTCOLUMNS(TOPN(4, a, [p], ASC, dim_hour[hour], ASC), "h", dim_hour[hour])
+				VAR s = FILTER(c, NOT (([h] - 1) IN c))
+				VAR t =
+				  ADDCOLUMNS(
+				    s,
+				    "e",
+				    VAR b = [h]
+				    RETURN
+				      MINX(FILTER(c, [h] >= b && NOT (([h] + 1) IN c)), [h]) + 1,
+				    "k",
+				    VAR b = [h]
+				    RETURN
+				      COUNTROWS(FILTER(s, [h] <= b))
+				  )
+				VAR r = CONCATENATEX(FILTER(t, [k] >= 3), [h] & "–" & [e], ", ", [h], ASC)
+				RETURN
+				  IF(r = "", UNICHAR(160), r)
+			displayFolder: 2 Cheapest hours\Texts and colours
+
+		measure 'Text cheap part of day' =
+				VAR a = FILTER(ADDCOLUMNS(ALL(dim_hour[hour]), "p", [Price]), NOT ISBLANK([p]))
+				VAR c = SELECTCOLUMNS(TOPN(4, a, [p], ASC, dim_hour[hour], ASC), "h", dim_hour[hour])
+				RETURN
+				  IF(
+				    COUNTROWS(c) > 0,
+				    IF(
+				      COUNTROWS(FILTER(c, [h] >= 10 && [h] <= 17)) = 4,
+				      "midday",
+				      IF(COUNTROWS(FILTER(c, [h] <= 7 || [h] >= 22)) = 4, "night", "both")
+				    )
+				  )
+			displayFolder: 2 Cheapest hours\Texts and colours
+
 		measure 'Title hours' =
-				"Electricity is cheapest around " & [Cheapest hour] & ":00 and most expensive around "
-				  & [Most expensive hour] & ":00"
+				VAR a =
+				  ADDCOLUMNS(
+				    ALLSELECTED(dim_date[month], dim_date[month_no]),
+				    "k",
+				    [Text cheap part of day]
+				  )
+				VAR mid = SELECTCOLUMNS(FILTER(a, [k] = "midday"), "n", dim_date[month_no])
+				VAR midStart =
+				  ADDCOLUMNS(
+				    FILTER(mid, NOT (([n] - 1) IN mid)),
+				    "e",
+				    VAR b = [n]
+				    RETURN
+				      MINX(FILTER(mid, [n] >= b && NOT (([n] + 1) IN mid)), [n])
+				  )
+				VAR midText =
+				  IF(
+				    COUNTROWS(mid) > 0,
+				    "at midday in "
+				      & IF(
+				          COUNTROWS(midStart) > 2,
+				          COUNTROWS(mid) & " months",
+				          CONCATENATEX(
+				            midStart,
+				            FORMAT(DATE(2020, [n], 1), "mmm", "en-US")
+				              & IF([e] > [n], "–" & FORMAT(DATE(2020, [e], 1), "mmm", "en-US")),
+				            " and ",
+				            [n],
+				            ASC
+				          )
+				        )
+				  )
+				VAR dark = SELECTCOLUMNS(FILTER(a, [k] = "night"), "n", dim_date[month_no])
+				VAR darkStart =
+				  ADDCOLUMNS(
+				    FILTER(dark, NOT (([n] - 1) IN dark)),
+				    "e",
+				    VAR b = [n]
+				    RETURN
+				      MINX(FILTER(dark, [n] >= b && NOT (([n] + 1) IN dark)), [n])
+				  )
+				VAR darkText =
+				  IF(
+				    COUNTROWS(dark) > 0,
+				    "at night in "
+				      & IF(
+				          COUNTROWS(darkStart) > 2,
+				          COUNTROWS(dark) & " months",
+				          CONCATENATEX(
+				            darkStart,
+				            FORMAT(DATE(2020, [n], 1), "mmm", "en-US")
+				              & IF([e] > [n], "–" & FORMAT(DATE(2020, [e], 1), "mmm", "en-US")),
+				            " and ",
+				            [n],
+				            ASC
+				          )
+				        )
+				  )
+				RETURN
+				  [Selected year] & ": cheapest "
+				    & IF(
+				        midText <> "" || darkText <> "",
+				        midText & IF(midText <> "" && darkText <> "", ", ") & darkText,
+				        "at midday and at night"
+				      )
 			displayFolder: 2 Cheapest hours\Texts and colours
 
 		measure 'Note weekend' =
@@ -119,18 +257,6 @@ createOrReplace
 				RETURN
 				  "Saturday and Sunday are " & FORMAT(ABS(a - b), "€0.00", "en-US") & " per kWh "
 				    & IF(b < a, "cheaper", "more expensive") & " on average"
-			displayFolder: 2 Cheapest hours\Texts and colours
-
-		measure 'Note saving' =
-				VAR a =
-				  ADDCOLUMNS(ALLSELECTED(dim_date[month], dim_date[month_no]), "s", [Saving for 10 kWh])
-				VAR f = FILTER(a, NOT ISBLANK([s]))
-				VAR hi = TOPN(1, f, [s], DESC, dim_date[month_no], ASC)
-				VAR lo = TOPN(1, f, [s], ASC, dim_date[month_no], ASC)
-				RETURN
-				  "Most in " & MAXX(hi, dim_date[month]) & ": "
-				    & FORMAT(MAXX(hi, [s]), "€0.00", "en-US") & ". Least in " & MAXX(lo, dim_date[month])
-				    & ": " & FORMAT(MAXX(lo, [s]), "€0.00", "en-US")
 			displayFolder: 2 Cheapest hours\Texts and colours
 
 		measure 'Chart heat' = "Average market price per kWh by month and hour, " & [Selected year]

@@ -1,0 +1,13 @@
+DEFINE
+	TABLE pick = DATATABLE("d", STRING, {{"all"}, {"Monday to Friday"}, {"Saturday and Sunday"}})
+EVALUATE
+ROW("r",
+  CONCATENATEX(
+    CROSSJOIN(pick, SUMMARIZE(ALL(dim_date), dim_date[year], dim_date[month], dim_date[month_no])),
+    VAR d = pick[d]
+    VAR y = dim_date[year]
+    VAR n = dim_date[month_no]
+    RETURN d & "|" & y & "|" & dim_date[month] & "=" &
+      CALCULATE([Text cheap hours 1] & "/" & [Text cheap hours 2] & "/" & [Text cheap hours 3] & "|" & [Text cheap part of day],
+        REMOVEFILTERS(dim_date), dim_date[year] = y, dim_date[month_no] = n, d = "all" || dim_date[days] = d),
+    ";"))
