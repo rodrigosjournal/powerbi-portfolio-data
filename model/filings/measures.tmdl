@@ -179,7 +179,7 @@ createOrReplace
 				RETURN
 				  IF(
 				    [One company] = 1,
-				    SELECTEDVALUE(dim_company[company]) & IF(n = 0, ": no problem in 12 months", ""),
+				    SELECTEDVALUE(dim_company[company]) & IF(n = 0, ": no problem found in 12 months", ""),
 				    [Industry name] & ": " & FORMAT(n, "#,##0", "en-US")
 				      & IF(n = 1, " company", " companies") & " with "
 				      & IF(
@@ -193,10 +193,14 @@ createOrReplace
 
 		measure 'Note list' =
 				IF(
-				  [Minimum kinds] > 1 && [Cost cuts chosen] = 0 && [One company] = 0,
-				  "In total " & FORMAT([Companies with a problem], "#,##0", "en-US") & " had "
-				    & [Phrase] & ". Choose “All” to see them",
-				  "Most kinds of problems first. Click a company to see its reports"
+				  [One company] = 1,
+				  "All its reports are below",
+				  IF(
+				    [Minimum kinds] > 1 && [Cost cuts chosen] = 0,
+				    "In total " & FORMAT([Companies with a problem], "#,##0", "en-US") & " had "
+				      & [Phrase] & ". Choose “All” to see them",
+				    "Most kinds of problems first. Click a company to see its reports"
+				  )
 				)
 			displayFolder: 6 Titles
 
