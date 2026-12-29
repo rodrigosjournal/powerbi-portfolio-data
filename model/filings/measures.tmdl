@@ -129,10 +129,16 @@ createOrReplace
 				RETURN
 				  IF(
 				    [One company] = 1
-				    || (SELECTEDVALUE(dim_date[date]) > [Last day] - 7 && IF([Problem chosen] = 1, CONTAINSSTRING(", " & n & ",", ", " & p & ","), SELECTEDVALUE(fact_report[problem]) = 1)),
+				    || (SELECTEDVALUE(dim_date[date]) > [Last day] - 7 && IF([Problem chosen] = 1, (CONTAINSSTRING(", " & n & ",", ", " & p & ",") || CONTAINSSTRING(", " & n, ", " & p & " (")), SELECTEDVALUE(fact_report[problem]) = 1)),
 				    1
 				  )
 			formatString: 0
+			displayFolder: 5 Reports
+
+		measure 'Open' = IF([Report shown] = 1, "Open report")
+			displayFolder: 5 Reports
+
+		measure 'Link' = MAX(fact_report[url])
 			displayFolder: 5 Reports
 
 		measure 'Report colour' = IF(SELECTEDVALUE(fact_report[problem]) = 1, "#B5302C", "#555B6E")
@@ -164,9 +170,7 @@ createOrReplace
 				  )
 			displayFolder: 6 Titles
 
-		measure 'Note industry' =
-				"Share of companies with " & [Phrase]
-				  & ", in industries with 50 or more companies. Click to filter"
+		measure 'Note industry' = "Share of companies with " & [Phrase] & ". Click to filter"
 			displayFolder: 6 Titles
 
 		measure 'Title list' =
