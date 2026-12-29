@@ -128,7 +128,7 @@ createOrReplace
 				VAR p = SELECTEDVALUE(dim_problem[news])
 				RETURN
 				  IF(
-				    HASONEVALUE(dim_company[company])
+				    [One company] = 1
 				    || (SELECTEDVALUE(dim_date[date]) > [Last day] - 7 && IF([Problem chosen] = 1, CONTAINSSTRING(", " & n & ",", ", " & p & ","), SELECTEDVALUE(fact_report[problem]) = 1)),
 				    1
 				  )
@@ -198,7 +198,7 @@ createOrReplace
 
 		measure 'Title reports' =
 				IF(
-				  HASONEVALUE(dim_company[company]),
+				  [One company] = 1,
 				  "All reports of " & SELECTEDVALUE(dim_company[company]),
 				  "New in the last 7 days: reports with " & [Phrase]
 				)
@@ -206,7 +206,7 @@ createOrReplace
 
 		measure 'Note reports' =
 				IF(
-				  HASONEVALUE(dim_company[company]),
+				  [One company] = 1,
 				  "Newest first. Red is a problem, grey is other news. Click the link for the official report",
 				  "Newest first. Click a company above to see all its reports"
 				)
