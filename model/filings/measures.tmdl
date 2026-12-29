@@ -72,8 +72,9 @@ createOrReplace
 				  && [Companies with a problem] > 0,
 				  [Share with a problem]
 				)
-			formatStringDefinition = IF(SELECTEDMEASURE() < 0.0095, "0.0%", "0%")
 			displayFolder: 3 Industries
+
+			formatStringDefinition = IF(SELECTEDMEASURE() < 0.0095, "0.0%", "0%")
 
 		measure 'One company' = IF(COUNTROWS(ALLSELECTED(dim_company[company])) = 1, 1, 0)
 			formatString: 0
