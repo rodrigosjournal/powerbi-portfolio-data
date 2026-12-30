@@ -1,9 +1,11 @@
 name: Refresh savings data
 
 on:
+  schedule:
+    - cron: "50 10 * * *"   # did CBS, ECB or DNB publish a new month?
   push:                   # a change to the job itself also runs it
     branches: [main]
-    paths: [scripts/fetch_savings.py]
+    paths: [scripts/fetch_savings.py, scripts/savings.sql, config/savings_products.csv]
   workflow_dispatch:
 
 permissions:

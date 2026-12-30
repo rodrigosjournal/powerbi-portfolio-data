@@ -1,0 +1,29 @@
+product_no,cbs_key,product,product_group
+0,T001112,All prices together,
+1,CPI012200,Coffee,Food
+2,CPI011130,Bread and bakery,Food
+3,CPI011450,Cheese,Food
+4,CPI011480,Eggs,Food
+5,CPI011221,Beef,Food
+6,CPI011700,Vegetables,Food
+7,CPI011600,Fruit and nuts,Food
+8,CPI011850,Chocolate,Food
+9,CPI021300,Beer,Food
+10,CPI021200,Wine,Food
+11,CPI041000,Rent,Home
+12,CPI045100,Electricity,Home
+13,CPI045200,Gas,Home
+14,CPI051100,Furniture,Home
+15,CPI083200,Mobile phone plans,Home
+16,CPI081310,Computers and tablets,Home
+17,CPI072220,Petrol,Transport
+18,CPI073110,Train tickets,Transport
+19,CPI073300,Flights,Transport
+20,CPI071300,Bicycles,Transport
+21,CPI071120,Used cars,Transport
+22,CPI111100,Restaurants and cafés,Free time
+23,CPI112010,Hotels,Free time
+24,CPI096100,"Cinema, theatre, concerts",Free time
+25,CPI094620,Sports classes and clubs,Free time
+26,CPI031200,Clothes,Free time
+27,CPI032100,Shoes,Free time
