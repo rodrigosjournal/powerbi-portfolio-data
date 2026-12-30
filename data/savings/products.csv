@@ -1,0 +1,29 @@
+product_no,product,product_group
+0,All prices together,
+1,Coffee,Food
+2,Bread and bakery,Food
+3,Cheese,Food
+4,Eggs,Food
+5,Beef,Food
+6,Vegetables,Food
+7,Fruit and nuts,Food
+8,Chocolate,Food
+9,Beer,Food
+10,Wine,Food
+11,Rent,Home
+12,Electricity,Home
+13,Gas,Home
+14,Furniture,Home
+15,Mobile phone plans,Home
+16,Computers and tablets,Home
+17,Petrol,Transport
+18,Train tickets,Transport
+19,Flights,Transport
+20,Bicycles,Transport
+21,Used cars,Transport
+22,Restaurants and cafés,Free time
+23,Hotels,Free time
+24,"Cinema, theatre, concerts",Free time
+25,Sports classes and clubs,Free time
+26,Clothes,Free time
+27,Shoes,Free time
