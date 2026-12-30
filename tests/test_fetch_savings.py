@@ -44,3 +44,16 @@ def test_older_data_never_replaces_newer():
     new, old = pd.DataFrame({"month": ["2020-01-01"]}), pd.DataFrame({"month": ["2020-01-01", "2020-02-01"]})
     with pytest.raises(ValueError, match="previously"):
         fs.check_old(new, old)
+
+
+def test_date_only_changes_with_new_data(tmp_path):
+    one = {"months": pd.DataFrame({"month": ["2026-09-01"]}), "prices": pd.DataFrame({"index": [100.0]})}
+    assert fs.save(one, tmp_path)
+    (tmp_path / "updated.csv").write_text("old")
+    assert not fs.save(one, tmp_path)                       # same data: the date stays
+    assert (tmp_path / "updated.csv").read_text() == "old"
+    assert fs.save(one | {"prices": pd.DataFrame({"index": [100.1]})}, tmp_path)  # corrected number
+    assert "2026-09-01" in (tmp_path / "updated.csv").read_text()
+    (tmp_path / "updated.csv").write_text("old")
+    assert fs.save(one | {"months": pd.DataFrame({"month": ["2026-09-01", "2026-10-01"]})}, tmp_path)  # new month
+    assert "2026-10-01" in (tmp_path / "updated.csv").read_text()

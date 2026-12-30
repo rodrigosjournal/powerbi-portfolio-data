@@ -77,7 +77,7 @@ For the Dutch Savings Monitor. Checked every day; the sources add one month at a
 - `prices.csv`: consumer price index per product and month, 2025 = 100 (CBS table 86141NED)
 - `interest.csv`: average savings interest of households per month (ECB), and what €1 has become since the first month
 - `ecb.csv`: ECB deposit rate, average of each month, and the amount in savings accounts in million euros (DNB)
-- `updated.csv`: last update and last month in the data
+- `updated.csv`: when the data last changed, and the last month in the data
 
 ## Method
 

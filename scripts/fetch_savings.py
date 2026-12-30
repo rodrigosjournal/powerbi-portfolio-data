@@ -74,6 +74,21 @@ def check_old(new, old):
         raise ValueError(f"{len(new)} months until {new['month'].max()}, previously {len(old)} until {old['month'].max()}")
 
 
+def save(tables, out):
+    """Writes the tables. The date of the last update only changes when the data has changed."""
+    def content():
+        return {name: (out / f"{name}.csv").read_bytes() if (out / f"{name}.csv").exists() else None for name in tables}
+
+    before = content()
+    for name, df in tables.items():
+        write_csv(df, out / f"{name}.csv")
+    if content() == before and (out / "updated.csv").exists():
+        return False
+    now = datetime.now(ZoneInfo("Europe/Amsterdam")).strftime("%Y-%m-%d %H:%M")
+    write_csv(pd.DataFrame([{"updated_dutch_time": now, "data_until": tables["months"]["month"].max()}]), out / "updated.csv")
+    return True
+
+
 def main():
     products = pd.read_csv(ROOT / "config" / "savings_products.csv")
     interest = pd.DataFrame([{"account_no": n, "period": p, "rate": v} for n, (_, key) in ACCOUNTS.items() for p, v in ecb_series(key)])
@@ -81,12 +96,9 @@ def main():
     tables = build(products, cbs_prices(products["cbs_key"]), interest, ecb, dnb_amount())
     path = OUT / "months.csv"
     check_old(tables["months"], pd.read_csv(path) if path.exists() else None)
-    for name, df in tables.items():
-        write_csv(df, OUT / f"{name}.csv")
-    write_csv(products.drop(columns="cbs_key"), OUT / "products.csv")
-    write_csv(pd.DataFrame([{"account_no": n, "account": a} for n, (a, _) in ACCOUNTS.items()]), OUT / "accounts.csv")
-    now = datetime.now(ZoneInfo("Europe/Amsterdam"))
-    write_csv(pd.DataFrame([{"updated_dutch_time": now.strftime("%Y-%m-%d %H:%M"), "data_until": tables["months"]["month"].max()}]), OUT / "updated.csv")
+    tables["products"] = products.drop(columns="cbs_key")
+    tables["accounts"] = pd.DataFrame([{"account_no": n, "account": a} for n, (a, _) in ACCOUNTS.items()])
+    print("New or corrected data" if save(tables, OUT) else "Nothing new, the date stays the same")
     print("Written:", {k: len(v) for k, v in tables.items()}, "until", tables["months"]["month"].max())
 
 
