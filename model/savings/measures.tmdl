@@ -109,12 +109,13 @@ createOrReplace
 
 		measure 'Title buy' =
 				VAR q = ROUND([Can buy change] * 100, 0)
+				VAR f = IF([Product chosen] = 0, "mmmm yyyy", "mmm yyyy")
 				RETURN
 				  IF([Product chosen] > 0, [Product name] & ": ", "") & "€"
 				    & FORMAT([Amount], "#,##0", "en-US") & " saved in "
-				    & FORMAT([Start month], "mmmm yyyy", "en-US") & " can buy "
+				    & FORMAT([Start month], f, "en-US") & " can buy "
 				    & IF(q = 0, "about the same", ABS(q) & "% " & IF(q < 0, "less", "more")) & " in "
-				    & FORMAT([Last month], "mmmm yyyy", "en-US")
+				    & FORMAT([Last month], f, "en-US")
 			displayFolder: 2 What can it buy
 
 		measure 'Card balance' = "€" & FORMAT([Balance], "#,##0", "en-US")
