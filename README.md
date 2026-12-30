@@ -68,6 +68,17 @@ Form 8-K reports of the last 12 months, for all companies on a US stock exchange
 
 A delisting risk ends when the stock exchange later says that the rule is met again. A late report is a Form NT 10-K or NT 10-Q, or a letter from the exchange about it. Corrections made by hand, with the reason, are in `config/filing_corrections.csv`.
 
+## Files in `data/savings`
+
+For the Dutch Savings Monitor. Checked every day; the sources add one month at a time. `scripts/fetch_savings.py` collects the data and `scripts/savings.sql` (DuckDB) joins and checks it.
+
+- `months.csv`: the months that every source has
+- `products.csv`, `accounts.csv`: names of the 27 products, all prices together, and the 2 types of account
+- `prices.csv`: consumer price index per product and month, 2025 = 100 (CBS table 86141NED)
+- `interest.csv`: average savings interest of households per month (ECB), and what €1 has become since the first month
+- `ecb.csv`: ECB deposit rate, average of each month, and the amount in savings accounts in million euros (DNB)
+- `updated.csv`: last update and last month in the data
+
 ## Method
 
 - History starts in January 2000. Dates are the first day of the month.
