@@ -135,9 +135,7 @@ createOrReplace
 		measure 'Card buy' = FORMAT([Can buy change], "+0.0%;-0.0%;0.0%", "en-US")
 			displayFolder: 2 What can it buy
 
-		measure 'Note buy' =
-				"Buys what " & "€" & FORMAT([Can buy euro], "#,##0", "en-US") & " did in "
-				  & FORMAT([Start month], "mmmm yyyy", "en-US")
+		measure 'Note buy' = "Buys what " & "€" & FORMAT([Can buy euro], "#,##0", "en-US") & " did then"
 			displayFolder: 2 What can it buy
 
 		measure 'Group chosen' = SELECTEDVALUE(product_groups[product_group], "All")
@@ -239,6 +237,10 @@ createOrReplace
 				      ) * CALCULATE(MAX(fact_price[cpi]), REMOVEFILTERS(), fact_price[product_no] = p, fact_price[month] = e)
 				    ) - 1
 				  )
+			formatString: +0.0%;-0.0%;0.0%
+			displayFolder: 4 Charts over time
+
+		measure 'Year change shown' = ROUND([Year change], 3)
 			formatString: +0.0%;-0.0%;0.0%
 			displayFolder: 4 Charts over time
 
