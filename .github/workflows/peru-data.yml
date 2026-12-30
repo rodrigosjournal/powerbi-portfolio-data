@@ -1,0 +1,19 @@
+name: Peru savings data (one time)
+on:
+  push:
+    branches: [peru-data]
+    paths: [".github/workflows/peru-data.yml"]
+permissions:
+  contents: write
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p data/peru
+          curl -sSfL --retry 3 -A "Mozilla/5.0" -o data/peru/bcrp.json "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01207PM-PN07811NM-PN07831NM-PN38705PM/json/2000-1/2026-12/ing"
+          head -c 1500 data/peru/bcrp.json; tail -c 400 data/peru/bcrp.json
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/peru; git commit -m "Peru savings data"; git push
