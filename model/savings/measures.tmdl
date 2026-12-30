@@ -1,0 +1,400 @@
+createOrReplace
+
+	table measures
+
+		measure 'Last month' = CALCULATE(MAX(dim_month[month]), REMOVEFILTERS())
+			formatString: mmmm yyyy
+			displayFolder: 1 Choices
+
+		measure 'Start month' = SELECTEDVALUE(start_month[month], DATE(2021, 10, 1))
+			formatString: mmmm yyyy
+			displayFolder: 1 Choices
+
+		measure 'Amount' = SELECTEDVALUE(amounts[amount], 10000)
+			formatString: #,##0
+			displayFolder: 1 Choices
+
+		measure 'Account chosen' = SELECTEDVALUE(dim_account[account_no], 1)
+			formatString: 0
+			displayFolder: 1 Choices
+
+		measure 'Product chosen' = SELECTEDVALUE(dim_product[product_no], 0)
+			formatString: 0
+			displayFolder: 1 Choices
+
+		measure 'Product name' =
+				VAR p = [Product chosen]
+				RETURN
+				  CALCULATE(
+				    MAX(dim_product[product]),
+				    REMOVEFILTERS(dim_product),
+				    dim_product[product_no] = p
+				  )
+			displayFolder: 1 Choices
+
+		measure 'Product name short' = IF([Product chosen] = 0, "All prices", [Product name])
+			displayFolder: 1 Choices
+
+		measure 'Growth start' =
+				VAR k = [Account chosen]
+				VAR d = [Start month]
+				RETURN
+				  CALCULATE(
+				    MAX(fact_interest[growth]),
+				    REMOVEFILTERS(),
+				    fact_interest[account_no] = k,
+				    fact_interest[month] = d
+				  )
+			formatString: 0.0000
+			displayFolder: 2 What can it buy
+
+		measure 'Growth end' =
+				VAR k = [Account chosen]
+				VAR d = [Last month]
+				RETURN
+				  CALCULATE(
+				    MAX(fact_interest[growth]),
+				    REMOVEFILTERS(),
+				    fact_interest[account_no] = k,
+				    fact_interest[month] = d
+				  )
+			formatString: 0.0000
+			displayFolder: 2 What can it buy
+
+		measure 'Savings growth' = DIVIDE([Growth end], [Growth start])
+			formatString: 0.0000
+			displayFolder: 2 What can it buy
+
+		measure 'Price start' =
+				VAR k = [Product chosen]
+				VAR d = [Start month]
+				RETURN
+				  CALCULATE(
+				    MAX(fact_price[cpi]),
+				    REMOVEFILTERS(),
+				    fact_price[product_no] = k,
+				    fact_price[month] = d
+				  )
+			formatString: 0.00
+			displayFolder: 2 What can it buy
+
+		measure 'Price end' =
+				VAR k = [Product chosen]
+				VAR d = [Last month]
+				RETURN
+				  CALCULATE(
+				    MAX(fact_price[cpi]),
+				    REMOVEFILTERS(),
+				    fact_price[product_no] = k,
+				    fact_price[month] = d
+				  )
+			formatString: 0.00
+			displayFolder: 2 What can it buy
+
+		measure 'Price growth' = DIVIDE([Price end], [Price start])
+			formatString: 0.0000
+			displayFolder: 2 What can it buy
+
+		measure 'Can buy change' = DIVIDE([Savings growth], [Price growth]) - 1
+			formatString: +0.0%;-0.0%;0.0%
+			displayFolder: 2 What can it buy
+
+		measure 'Balance' = [Amount] * [Savings growth]
+			formatString: #,##0
+			displayFolder: 2 What can it buy
+
+		measure 'Can buy euro' = [Amount] * (1 + [Can buy change])
+			formatString: #,##0
+			displayFolder: 2 What can it buy
+
+		measure 'Title buy' =
+				VAR q = ROUND([Can buy change] * 100, 0)
+				RETURN
+				  IF([Product chosen] > 0, [Product name] & ": ", "") & "€"
+				    & FORMAT([Amount], "#,##0", "en-US") & " saved in "
+				    & FORMAT([Start month], "mmmm yyyy", "en-US") & " can buy "
+				    & IF(q = 0, "about the same", ABS(q) & "% " & IF(q < 0, "less", "more")) & " in "
+				    & FORMAT([Last month], "mmmm yyyy", "en-US")
+			displayFolder: 2 What can it buy
+
+		measure 'Card balance' = "€" & FORMAT([Balance], "#,##0", "en-US")
+			displayFolder: 2 What can it buy
+
+		measure 'Text your balance' = "Your balance in " & FORMAT([Last month], "mmmm yyyy", "en-US")
+			displayFolder: 2 What can it buy
+
+		measure 'Note balance short' = "With " & "€" & FORMAT([Balance] - [Amount], "#,##0", "en-US") & " interest"
+			displayFolder: 2 What can it buy
+
+		measure 'Card price' = FORMAT([Price growth] - 1, "+0.0%;-0.0%;0.0%", "en-US")
+			displayFolder: 2 What can it buy
+
+		measure 'Note price' = "Price of " & IF([Product chosen] = 0, "all products together", LOWER([Product name]))
+			displayFolder: 2 What can it buy
+
+		measure 'Card buy' = FORMAT([Can buy change], "+0.0%;-0.0%;0.0%", "en-US")
+			displayFolder: 2 What can it buy
+
+		measure 'Note buy' =
+				"Buys what " & "€" & FORMAT([Can buy euro], "#,##0", "en-US") & " did in "
+				  & FORMAT([Start month], "mmmm yyyy", "en-US")
+			displayFolder: 2 What can it buy
+
+		measure 'Group chosen' = SELECTEDVALUE(product_groups[product_group], "All")
+			displayFolder: 3 List of products
+
+		measure 'List change' =
+				VAR g = [Group chosen]
+				RETURN
+				  IF(
+				    [Product chosen] = 0 || g = "All" || SELECTEDVALUE(dim_product[product_group]) = g,
+				    [Can buy change]
+				  )
+			formatString: +0%;-0%;0%
+			displayFolder: 3 List of products
+
+		measure 'List colour' = IF([Product chosen] = 0, "#16192A", IF([Can buy change] < 0, "#C02626", "#1F8A4C"))
+			displayFolder: 3 List of products
+
+		measure 'Title list' =
+				VAR g = [Group chosen]
+				VAR t =
+				  ADDCOLUMNS(
+				    FILTER(
+				      ALL(dim_product),
+				      dim_product[product_no] > 0 && (g = "All" || dim_product[product_group] = g)
+				    ),
+				    "v",
+				    [Can buy change]
+				  )
+				RETURN
+				  "Your savings buy less of " & (COUNTROWS(FILTER(t, [v] < 0)) + 0) & " of "
+				    & COUNTROWS(t) & " products"
+			displayFolder: 3 List of products
+
+		measure 'Price line' =
+				VAR k = [Product chosen]
+				VAR d = SELECTEDVALUE(dim_month[month])
+				RETURN
+				  IF(
+				    d >= [Start month],
+				    DIVIDE(
+				      CALCULATE(
+				        MAX(fact_price[cpi]),
+				        REMOVEFILTERS(),
+				        fact_price[product_no] = k,
+				        fact_price[month] = d
+				      ),
+				      [Price start]
+				    ) - 1
+				  )
+			formatString: +0.0%;-0.0%;0.0%
+			displayFolder: 4 Charts over time
+
+		measure 'Savings line' =
+				VAR k = [Account chosen]
+				VAR d = SELECTEDVALUE(dim_month[month])
+				RETURN
+				  IF(
+				    d >= [Start month],
+				    DIVIDE(
+				      CALCULATE(
+				        MAX(fact_interest[growth]),
+				        REMOVEFILTERS(),
+				        fact_interest[account_no] = k,
+				        fact_interest[month] = d
+				      ),
+				      [Growth start]
+				    ) - 1
+				  )
+			formatString: +0.0%;-0.0%;0.0%
+			displayFolder: 4 Charts over time
+
+		measure 'Title lines' =
+				[Product name short] & ": " & FORMAT([Price growth] - 1, "+0%;-0%;0%", "en-US")
+				  & ". Your savings: " & FORMAT([Savings growth] - 1, "+0%;-0%;0%", "en-US")
+			displayFolder: 4 Charts over time
+
+		measure 'Year change' =
+				VAR a = [Account chosen]
+				VAR p = [Product chosen]
+				VAR y = SELECTEDVALUE(dim_month[year])
+				VAR s = DATE(y - 1, 12, 1)
+				VAR e = MIN(DATE(y, 12, 1), [Last month])
+				RETURN
+				  IF(
+				    y >= 2010,
+				    DIVIDE(
+				      CALCULATE(
+				        MAX(fact_interest[growth]),
+				        REMOVEFILTERS(),
+				        fact_interest[account_no] = a,
+				        fact_interest[month] = e
+				      ) * CALCULATE(MAX(fact_price[cpi]), REMOVEFILTERS(), fact_price[product_no] = p, fact_price[month] = s),
+				      CALCULATE(
+				        MAX(fact_interest[growth]),
+				        REMOVEFILTERS(),
+				        fact_interest[account_no] = a,
+				        fact_interest[month] = s
+				      ) * CALCULATE(MAX(fact_price[cpi]), REMOVEFILTERS(), fact_price[product_no] = p, fact_price[month] = e)
+				    ) - 1
+				  )
+			formatString: +0.0%;-0.0%;0.0%
+			displayFolder: 4 Charts over time
+
+		measure 'Full year' = IF(DATE(SELECTEDVALUE(dim_month[year]), 12, 1) <= [Last month], 1, 0)
+			formatString: 0
+			displayFolder: 4 Charts over time
+
+		measure 'Year colour' =
+				VAR v = ROUND([Year change], 3)
+				VAR f = [Full year]
+				RETURN
+				  IF(
+				    v = 0,
+				    "#8A8D9B",
+				    IF(v < 0, IF(f = 1, "#C02626", "#E9B3B3"), IF(f = 1, "#1F8A4C", "#AFD5BE"))
+				  )
+			displayFolder: 4 Charts over time
+
+		measure 'Title years' =
+				VAR t =
+				  FILTER(
+				    ADDCOLUMNS(ALL(dim_month[year]), "v", [Year change], "f", [Full year]),
+				    [f] = 1 && NOT ISBLANK([v])
+				  )
+				RETURN
+				  [Product name short] & ": worst full year "
+				    & MAXX(TOPN(1, t, [v], ASC, dim_month[year], ASC), dim_month[year]) & ", best "
+				    & MAXX(TOPN(1, t, [v], DESC, dim_month[year], ASC), dim_month[year])
+			displayFolder: 4 Charts over time
+
+		measure 'Note years' =
+				"Gain or loss in what you can buy"
+				  & IF(
+				      MONTH([Last month]) < 12,
+				      ". Light bar: January to " & FORMAT([Last month], "mmmm yyyy", "en-US"),
+				      ""
+				    )
+			displayFolder: 4 Charts over time
+
+		measure 'First year shown' = SELECTEDVALUE(first_year[year], 2010)
+			formatString: 0
+			displayFolder: 5 Savings and the ECB
+
+		measure 'ECB rate' = IF(SELECTEDVALUE(dim_month[year]) >= [First year shown], MAX(fact_ecb[ecb_rate]))
+			formatString: 0.00"%"
+			displayFolder: 5 Savings and the ECB
+
+		measure 'Savings interest' =
+				IF(
+				  SELECTEDVALUE(dim_month[year]) >= [First year shown],
+				  CALCULATE(
+				    MAX(fact_interest[rate]),
+				    REMOVEFILTERS(dim_account),
+				    fact_interest[account_no] = 1
+				  )
+				)
+			formatString: 0.00"%"
+			displayFolder: 5 Savings and the ECB
+
+		measure 'Difference' = IF(NOT ISBLANK([ECB rate]), [Savings interest] - [ECB rate])
+			formatString: +0.00;-0.00;0.00
+			displayFolder: 5 Savings and the ECB
+
+		measure 'ECB rate now' =
+				VAR d = [Last month]
+				RETURN
+				  CALCULATE(MAX(fact_ecb[ecb_rate]), REMOVEFILTERS(), fact_ecb[month] = d)
+			formatString: 0.00
+			displayFolder: 5 Savings and the ECB
+
+		measure 'Savings interest now' =
+				VAR d = [Last month]
+				RETURN
+				  CALCULATE(
+				    MAX(fact_interest[rate]),
+				    REMOVEFILTERS(),
+				    fact_interest[month] = d,
+				    fact_interest[account_no] = 1
+				  )
+			formatString: 0.00
+			displayFolder: 5 Savings and the ECB
+
+		measure 'Difference now' = [Savings interest now] - [ECB rate now]
+			formatString: 0.00
+			displayFolder: 5 Savings and the ECB
+
+		measure 'Title ECB' =
+				"In " & FORMAT([Last month], "mmmm yyyy", "en-US") & ", the ECB paid banks "
+				  & FORMAT([ECB rate now], "0.00", "en-US") & "% and savers got "
+				  & FORMAT([Savings interest now], "0.00", "en-US") & "%"
+			displayFolder: 5 Savings and the ECB
+
+		measure 'Card difference' = FORMAT(ABS([Difference now]), "0.00", "en-US") & " percentage points"
+			displayFolder: 5 Savings and the ECB
+
+		measure 'Note difference' = "Savings interest " & IF([Difference now] < 0, "below", "above") & " the ECB rate"
+			displayFolder: 5 Savings and the ECB
+
+		measure 'Card euro' = "€" & FORMAT(ABS([Difference now]) * 100, "#,##0", "en-US")
+			displayFolder: 5 Savings and the ECB
+
+		measure 'Card savings' =
+				VAR d = [Last month]
+				RETURN
+				  "€"
+				    & FORMAT(
+				        CALCULATE(
+				          MAX(fact_ecb[savings_million]),
+				          REMOVEFILTERS(),
+				          fact_ecb[month] = d
+				        ) / 1000,
+				        "#,##0",
+				        "en-US"
+				      )
+				    & " billion"
+			displayFolder: 5 Savings and the ECB
+
+		measure 'Title difference' =
+				VAR t =
+				  ADDCOLUMNS(
+				    ALL(dim_month),
+				    "v",
+				    CALCULATE(
+				      MAX(fact_interest[rate]),
+				      REMOVEFILTERS(dim_account),
+				      fact_interest[account_no] = 1
+				    ) - CALCULATE(MAX(fact_ecb[ecb_rate]))
+				  )
+				VAR x = MAXX(FILTER(t, [v] >= 0), dim_month[month])
+				RETURN
+				  IF(
+				    [Difference now] >= 0,
+				    "Savers get more than the ECB rate now",
+				    "Since " & FORMAT(EDATE(x, 1), "mmmm yyyy", "en-US")
+				      & ", savers got less than the ECB rate"
+				  )
+			displayFolder: 5 Savings and the ECB
+
+		measure 'Text last update' =
+				FORMAT(
+				  CALCULATE(MAX(updated[updated_dutch_time]), REMOVEFILTERS()),
+				  "ddd d mmm yyyy",
+				  "en-US"
+				)
+			displayFolder: 6 Update
+
+		measure 'Text data until' = "Data until " & FORMAT([Last month], "mmmm yyyy", "en-US")
+			displayFolder: 6 Update
+
+		column x
+			dataType: int64
+			isHidden
+			summarizeBy: none
+			sourceColumn: [x]
+
+		partition measures = calculated
+			mode: import
+			source = ROW("x", 1)
+

@@ -1,0 +1,22 @@
+createOrReplace
+
+	relationship price_month
+		fromColumn: fact_price.month
+		toColumn: dim_month.month
+
+	relationship price_product
+		fromColumn: fact_price.product_no
+		toColumn: dim_product.product_no
+
+	relationship interest_month
+		fromColumn: fact_interest.month
+		toColumn: dim_month.month
+
+	relationship interest_account
+		fromColumn: fact_interest.account_no
+		toColumn: dim_account.account_no
+
+	relationship ecb_month
+		fromColumn: fact_ecb.month
+		toColumn: dim_month.month
+

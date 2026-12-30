@@ -1,0 +1,102 @@
+createOrReplace
+
+	table amounts
+
+		column amount
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: [amount]
+
+		column label
+			dataType: string
+			sortByColumn: amount
+			summarizeBy: none
+			sourceColumn: [label]
+
+		partition amounts = calculated
+			mode: import
+			source = DATATABLE("amount", INTEGER, "label", STRING, {{1000, "€1,000"}, {5000, "€5,000"}, {10000, "€10,000"}, {25000, "€25,000"}})
+
+	table product_groups
+
+		column no
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: [no]
+
+		column product_group
+			dataType: string
+			sortByColumn: no
+			summarizeBy: none
+			sourceColumn: [product_group]
+
+		partition product_groups = calculated
+			mode: import
+			source = DATATABLE("no", INTEGER, "product_group", STRING, {{1, "All"}, {2, "Food"}, {3, "Home"}, {4, "Transport"}, {5, "Free time"}})
+
+	table start_month
+
+		column month
+			dataType: dateTime
+			summarizeBy: none
+			sourceColumn: [month]
+
+		column no
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: [no]
+
+		column label
+			dataType: string
+			sortByColumn: no
+			summarizeBy: none
+			sourceColumn: [label]
+
+		partition start_month = calculated
+			mode: import
+			source = SELECTCOLUMNS(FILTER(dim_month, dim_month[month] >= DATE(2010, 1, 1) && dim_month[month] <= EDATE(MAX(dim_month[month]), -12)), "month", dim_month[month], "no", -(YEAR(dim_month[month]) * 12 + MONTH(dim_month[month])), "label", FORMAT(dim_month[month], "mmmm yyyy", "en-US"))
+
+	table first_year
+
+		column year
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: [year]
+
+		partition first_year = calculated
+			mode: import
+			source = FILTER(DISTINCT(SELECTCOLUMNS(dim_month, "year", dim_month[year])), [year] >= 2010 && [year] < YEAR(MAX(dim_month[month])))
+
+	ref table dim_product
+
+		column product_no
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: product_no
+
+		column product
+			dataType: string
+			sortByColumn: product_no
+			summarizeBy: none
+			sourceColumn: product
+
+	ref table dim_account
+
+		column account_no
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: account_no
+
+		column account
+			dataType: string
+			sortByColumn: account_no
+			summarizeBy: none
+			sourceColumn: account
+
+	ref table dim_month
+
+		column year
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: year
+
