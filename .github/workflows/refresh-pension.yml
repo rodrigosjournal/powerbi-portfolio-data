@@ -1,0 +1,28 @@
+name: Refresh pension data
+
+on:
+  push:                   # a change to the job itself also runs it
+    branches: [main]
+    paths: [scripts/fetch_pension.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: refresh-pension
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Fetch pension data
+        env:
+          DNB_API_KEY: ${{ secrets.DNB_API_KEY }}
+        run: python scripts/fetch_pension.py
