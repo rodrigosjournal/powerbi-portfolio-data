@@ -1,0 +1,407 @@
+key,title
+T001112,000000 Alle bestedingen
+CPI010000,010000 Voeding en alcoholvrije dranken
+CPI011000,011000 Voedingsmiddelen
+CPI011100,011100 Granen en graanproducten
+CPI011110,011110 Granen
+CPI011120,011120 Meel van granen
+CPI011130,011130 Brood en bakkerijproducten
+CPI011140,011140 Ontbijtgranen
+CPI011150,"011150 Pastaproducten, noedels, couscous"
+CPI011190,011190 Overige graanproducten
+CPI011200,011200 Levende dieren en vlees
+CPI011220,"011220 Vlees, vers, gekoeld of bevroren"
+CPI011221,011221 Vlees van runderen
+CPI011222,011222 Vlees van varkens
+CPI011223,011223 Vlees van geiten en schapen
+CPI011224,011224 Vlees van pluimvee
+CPI011229,011229 Overig vlees
+CPI011230,"011230 Vlees, gedroogd, gezouten e.d."
+CPI011250,011250 Bereidingen van vlees
+CPI011300,011300 Vis en schaal‑ en schelpdieren
+CPI011310,"011310 Vis, vers, gekoeld, bevroren"
+CPI011320,"011320 Vis, gedroogd, gezouten e.d."
+CPI011330,011330 Visbereidingen
+CPI011340,011340 Schaal- en schelpdieren vers e.d.
+CPI011350,011350 Schaal- en schelpdieren zout e.d.
+CPI011400,"011400 Melk, zuivel en eieren"
+CPI011410,011410 Rauwe en volle melk
+CPI011420,011420 Halfvolle en magere melk
+CPI011430,011430 Overige melk en room
+CPI011440,011440 Niet‑dierlijke melk
+CPI011450,011450 Kaas
+CPI011460,011460 Yoghurt en soortgelijke producten
+CPI011470,011470 Desserts en dranken op melkbasis
+CPI011480,011480 Eieren
+CPI011490,011490 Overige zuivelproducten
+CPI011500,011500 Oliën en vetten
+CPI011510,011510 Plantaardige oliën
+CPI011520,011520 Boter en andere vetten van melk
+CPI011530,"011530 Margarine, dergelijke bereidingen"
+CPI011600,011600 Fruit en noten
+CPI011610,"011610 Dadels, vijgen en tropisch fruit"
+CPI011620,011620 Citrusvruchten
+CPI011630,011630 Steenvruchten en pitvruchten
+CPI011640,011640 Bessen
+CPI011650,011650 Overig fruit
+CPI011670,"011670 Vruchten, gedroogd"
+CPI011680,"011680 Noten, met of zonder dop"
+CPI011690,"011690 Vruchten en noten, gemalen e.d."
+CPI011700,"011700 Groenten, knollen e.d."
+CPI011710,011710 Blad‑ of stengelgroenten
+CPI011720,011720 Vruchtdragende groenten
+CPI011730,011730 Groene peulgroenten
+CPI011740,011740 Overige groenten
+CPI011750,"011750 Knollen, plantains en bakbananen"
+CPI011760,011760 Peulvruchten
+CPI011770,"011770 Gedroogde groenten, knollen e.d."
+CPI011780,"011780 Bevroren groenten, knollen e.d."
+CPI011790,011790 Gemalen en bereide groenten e.d. 
+CPI011800,"011800 Suiker, suikerwerk en desserts"
+CPI011810,011810 Rietsuiker en bietsuiker
+CPI011820,"011820 Overige suikers, suikervervangers"
+CPI011830,"011830 Jam, marmelade en honing e.d."
+CPI011840,"011840 Puree, boter en pasta van noten"
+CPI011850,011850 Chocolade en cacao e.d.
+CPI011860,"011860 IJs, roomijs en sorbets"
+CPI011890,011890 Overig suikerwerk n.e.g.
+CPI011900,011900 Kant-en-klare en andere voeding
+CPI011910,011910 Kant-en-klare voeding
+CPI011920,011920 Babyvoeding
+CPI011930,"011930 Zout, sauzen e.d."
+CPI011940,"011940 Specerijen, keukenkruiden, zaden"
+CPI011990,011990 Overige voedingsmiddelen n.e.g.
+CPI012000,012000 Alcoholvrije dranken
+CPI012100,012100 Groente‑ en fruitsappen
+CPI012200,012200 Koffie en koffiesurrogaten
+CPI012300,"012300 Thee, maté en kruidenthee"
+CPI012400,012400 Cacaodranken
+CPI012500,012500 Water
+CPI012600,012600 Frisdranken
+CPI012900,012900 Overige alcoholvrije dranken
+CPI020000,020000 Alcoholhoudende dranken en tabak
+CPI021000,021000 Alcoholhoudende dranken
+CPI021100,"021100 Gedistilleerde dranken, likeuren"
+CPI021200,021200 Wijn
+CPI021210,021210 Wijn van druiven
+CPI021300,021300 Bier
+CPI023000,023000 Tabak
+CPI023010,023010 Sigaretten
+CPI023020,023020 Sigaren
+CPI023090,023090 Andere tabaksproducten
+CPI030000,030000 Kleding en schoenen
+CPI031000,031000 Kleding
+CPI031100,031100 Kledingstoffen
+CPI031200,031200 Kleding
+CPI031210,031210 Heren‑ of jongenskleding
+CPI031220,031220 Dames‑ of meisjeskleding
+CPI031230,031230 Babykleding (jonger dan 2 jaar)
+CPI031300,031300 Overige kleding en fournituren
+CPI031310,031310 Overige kledingartikelen
+CPI031400,"031400 Wassen, reparatie en huur kleding"
+CPI031410,031410 Wasserijen en stomerijen
+CPI031420,031420 Reparatie en huur kleding
+CPI032000,032000 Schoenen
+CPI032100,032100 Schoenen en ander schoeisel
+CPI032110,032110 Herenschoenen
+CPI032120,032120 Damesschoenen
+CPI032130,032130 Kinderschoenen
+CPI032200,032200 Onderhoud en huur schoeisel
+CPI040000,040000 Huisvesting en nutsvoorzieningen
+CPI041000,041000 Werkelijke woninghuur
+CPI041100,041100 Werkelijke huur hoofdverblijf
+CPI041200,041200 Overige werkelijke huur
+CPI041220,041220 Garagehuur en andere huur
+CPI042000,042000 Toegerekende huur
+CPI042100,042100 Toegerekende huur eigen woning
+CPI043000,043000 Onderhoud en beveiliging woning
+CPI043100,043100 Beveilingsapp. en onderhoudsmat.
+CPI043110,043110 Onderhoudsmateriaal woning
+CPI043200,043200 Diensten onderhoud en beveiliging
+CPI044000,"044000 Watervoorziening, huisvuil e.d."
+CPI044100,044100 Watervoorziening
+CPI044110,044110 Watervoorziening via netwerksys.
+CPI044200,044200 Ophalen van huisvuil
+CPI044300,044300 Riolering
+CPI044310,044310 Riolering via rioolstelsels
+CPI044400,044400 Overige diensten i.v.m. de woning
+CPI044410,044410 Onderhoud meergezinswoningen
+CPI045000,"045000 Elektriciteit, gas, brandstoffen"
+CPI045100,045100 Elektriciteit
+CPI045200,045200 Gas
+CPI045210,045210 Aardgas via netwerken
+CPI045500,045500 Overige energie voor verwarming
+CPI050000,"050000 Huishoudelijke goederen, diensten"
+CPI051000,"051000 Meubelen, stoffering, los tapijt"
+CPI051100,"051100 Meubelen, stoffering, los tapijt"
+CPI051110,051110 Meubelen voor het huis
+CPI051120,051120 Tuin- en kampeermeubelen
+CPI051130,051130 Verlichtingsapparatuur
+CPI051140,"051140 Stoffering, vloerkleden e.d."
+CPI052000,052000 Huishoudtextiel
+CPI052100,052100 Huishoudtextiel
+CPI052110,052110 Meubelstoffen en gordijnen
+CPI052120,052120 Beddengoed
+CPI052130,052130 Tafel‑ en toiletlinnen
+CPI053000,053000 Huishoudelijke apparaten
+CPI053100,053100 Grote huishoudelijke apparaten
+CPI053110,053110 Grote keukenapparaten
+CPI053120,053120 Grote wasmachines
+CPI053130,053130 Verwarming en airconditioners
+CPI053140,053140 Schoonmaakapparaten
+CPI053190,053190 Overige grote huishoudelijke app.
+CPI053200,053200 Kleine huishoudelijke apparaten
+CPI053210,053210 Kleine voedselbereidingsapparaten
+CPI053220,053220 Kleine drankbereidingsapparaten
+CPI053290,053290 Overige kleine huishoudapparaten
+CPI053300,053300 Reparatie van huishoudapparaten
+CPI054000,"054000 Glas, servies, huishoudartikelen"
+CPI054010,"054010 Glaswerk, kristal, aardewerk e.d."
+CPI054020,"054020 Messen, bestek en zilverwerk"
+CPI054030,054030 Keukengerei en -artikelen
+CPI055000,055000 Gereedschappen voor huis en tuin
+CPI055100,055100 Gereedschappen met motor
+CPI055200,055200 Gereedschappen zonder motor e.d.
+CPI055210,055210 Gereedschappen zonder motor
+CPI055220,055220 Diverse toebehoren
+CPI056000,056000 Producten dagel. onderhoud woning
+CPI056100,056100 Niet-duurzame huishoudproducten
+CPI056110,056110 Huishoudelijke schoonmaakprod.
+CPI056190,056190 Ov. niet-duurzame huishoudprod.
+CPI056200,056200 Diensten t.b.v. het huishouden
+CPI056210,056210 Huish. diensten betaald personeel
+CPI060000,060000 Gezondheid
+CPI061000,"061000 Geneesmiddelen, gezondheidsprod."
+CPI061100,061100 Geneesmiddelen
+CPI061110,"061110 Geneesmiddelen, vaccins e.d."
+CPI061120,061120 Kruidengeneesmiddelen e.d.
+CPI061200,061200 Medische producten
+CPI061210,061210 Medische diagnostische producten
+CPI061220,061220 Preventieve hulpmiddelen
+CPI061230,061230 Behandelingsapparaten pers. gebr.
+CPI061300,061300 Hulpmiddelen
+CPI061310,061310 Hulpmiddelen gezichtsvermogen
+CPI061320,"061320 Hulpmiddelen gehoor, communicatie"
+CPI061330,061330 Hulpmiddelen mobiliteit e.d.
+CPI062000,062000 Extramurale zorgdiensten
+CPI062200,062200 Polikl. tandheelkundige diensten
+CPI062210,062210 Prevent. tandheelkundige diensten
+CPI062290,062290 Overige polikl. tandh. diensten
+CPI062300,062300 Overige extramurale zorgdiensten
+CPI062310,062310 Polikl. curatieve zorgdiensten
+CPI070000,070000 Vervoer
+CPI071000,071000 Aankoop van voertuigen
+CPI071100,071100 Auto’s
+CPI071110,071110 Nieuwe auto’s
+CPI071120,071120 Tweedehandsauto’s
+CPI071200,071200 Motorfietsen
+CPI071300,071300 Fietsen
+CPI072000,072000 Gebruik van privévoertuigen
+CPI072100,"072100 Onderdelen, acc. privévoertuigen"
+CPI072110,072110 Banden
+CPI072120,072120 Onderdelen privévoertuigen
+CPI072130,072130 Accessoires privévoertuigen
+CPI072200,072200 Brandstoffen en smeermiddelen
+CPI072210,072210 Diesel
+CPI072220,072220 Benzine
+CPI072230,072230 Ov. brandstoffen privévoertuigen
+CPI072300,"072300 Onderhoud, repar. privévoertuigen"
+CPI072400,072400 Overige diensten privévoertuigen
+CPI072410,072410 Parkeerdiensten
+CPI072420,072420 Tolvoorzieningen
+CPI072430,"072430 Rijlessen, rijexamens e.d."
+CPI072440,072440 Huur voertuigen zonder chauffeur
+CPI073000,073000 Personenvervoersdiensten
+CPI073100,073100 Personenvervoer per spoor
+CPI073110,073110 Personenvervoer per trein
+CPI073120,073120 Personenvervoer sneltram en tram
+CPI073200,073200 Personenvervoer over de weg
+CPI073210,073210 Personenvervoer per bus e.d.
+CPI073220,073220 Personenvervoer per taxi e.d.
+CPI073300,073300 Personenvervoer door de lucht
+CPI073320,"073320 Personenvervoer lucht, internat."
+CPI073400,073400 Personenvervoer over water
+CPI074000,074000 Goederenvervoersdiensten
+CPI074100,074100 Post‑ en koeriersdiensten
+CPI074110,074110 Bezorging van brieven
+CPI074120,074120 Koeriers‑ en pakketdiensten
+CPI074900,074900 Overig goederenvervoer
+CPI074910,074910 Verhuizing en opslag
+CPI074920,074920 Levering van goederen
+CPI080000,080000 Informatie en communicatie
+CPI081000,081000 Apparatuur informatie en commun.
+CPI081100,081100 Apparatuur voor vaste telefonie
+CPI081200,081200 Apparatuur voor mobiele telefonie
+CPI081300,081300 Gegevensverwerkende apparatuur
+CPI081310,"081310 Computers, laptops en tablets"
+CPI081320,081320 Randapparatuur en verbruiksart.
+CPI081400,081400 Apparatuur voor audio en video
+CPI081500,"081500 Onbespeelde dragers beeld, geluid"
+CPI081900,081900 Ov. apparatuur en toebehoren inf.
+CPI081910,081910 Overige informatieapparatuur e.d.
+CPI081920,081920 Overige informatietoebehoren e.d.
+CPI082000,082000 Software exclusief spellen
+CPI083000,083000 Diensten informatie en commun.
+CPI083100,083100 Vaste communicatiediensten
+CPI083200,083200 Mobiele communicatiediensten
+CPI083300,083300 Diensten internettoegang e.d.
+CPI083400,083400 Gebund. telecommunicatiediensten
+CPI083500,083500 Reparatie apparatuur commun. e.d.
+CPI083900,083900 Overige informatiediensten e.d.
+CPI083920,083920 Abonnementen streaming e.d.
+CPI090000,"090000 Recreatie, sport en cultuur"
+CPI091000,091000 Duurzame recreatieartikelen
+CPI091100,091100 Foto‑ en filmapparatuur e.d.
+CPI091110,091110 Camera’s
+CPI091120,"091120 Toebehoren foto‑, filmapparatuur"
+CPI091200,091200 Grote duurzame recreatieartikelen
+CPI091210,"091210 Kampeerwagens, caravans e.d."
+CPI091230,"091230 Boten, jachten e.d."
+CPI092000,092000 Overige recreatieartikelen
+CPI092100,"092100 Spellen, speelgoed e.d."
+CPI092110,"092110 Spelcomputers, consoles, games"
+CPI092120,"092120 Overige spellen, speelgoed e.d."
+CPI092130,092130 Feestartikelen
+CPI092200,092200 Sport‑ en kampeerartikelen e.d.
+CPI092210,092210 Sportartikelen
+CPI092220,092220 Kampeerartikelen e.d.
+CPI093000,093000 Tuinproducten en huisdieren
+CPI093100,"093100 Tuinproducten, planten en bloemen"
+CPI093110,093110 Tuinproducten
+CPI093120,"093120 Planten, zaden en bloemen"
+CPI093200,"093200 Huisdieren, prod. voor huisdieren"
+CPI093220,093220 Producten voor huisdieren e.d.
+CPI094000,094000 Recreatiediensten
+CPI094200,"094200 Huur, onderh. grote recreatieart."
+CPI094210,"094210 Huur, onderh. campers, caravans"
+CPI094220,"094220 Huur, onderh. ov. recreatieart."
+CPI094300,094300 Huur en reparatie spellen e.d.
+CPI094310,094310 Abonnement onlinespellen e.d.
+CPI094400,"094400 Huur, reparatie kampeerart. e.d."
+CPI094500,094500 Diensten dierenartsen e.d.
+CPI094600,094600 Diensten sport en recreatie
+CPI094610,094610 Diensten recreatie en vrije tijd
+CPI094620,094620 Diensten i.v.m. sportbeoefening
+CPI094630,094630 Bijwonen sportevenementen
+CPI094700,094700 Kansspelen
+CPI095000,095000 Cultuurgoederen
+CPI095100,095100 Muziekinstrumenten
+CPI095200,095200 Audiovisuele media
+CPI096000,096000 Culturele diensten
+CPI096100,"096100 Bioscopen, theaters, concerten"
+CPI096200,"096200 Musea, bibliotheken e.d. "
+CPI096300,096300 Diensten fotografie
+CPI096900,096900 Overige culturele diensten
+CPI097000,"097000 Kranten, boeken en schrijfwaren"
+CPI097100,097100 Boeken
+CPI097110,097110 Educatieve boeken en leerboeken
+CPI097190,097190 Overige boeken
+CPI097200,097200 Kranten en tijdschriften
+CPI097210,097210 Kranten
+CPI097220,097220 Tijdschriften
+CPI097300,097300 Divers drukwerk
+CPI097400,097400 Schrijfwaren en tekenartikelen
+CPI098000,098000 Pakketreizen
+CPI100000,100000 Onderwijs
+CPI102000,102000 Secundair onderwijs
+CPI103000,103000 Postsec. niet-tertiair onderwijs
+CPI104000,104000 Tertiair onderwijs
+CPI105000,105000 Onderwijs zonder indeling niveau
+CPI105010,105010 Studiebegeleiding
+CPI105090,105090 Overig onderwijs zonder niveau
+CPI110000,110000 Restaurants en accommodaties
+CPI111000,111000 Eet- en drinkgelegenheden
+CPI111100,"111100 Restaurants, cafés e.d. "
+CPI111110,111110 Catering met volledige bediening
+CPI111120,111120 Catering met beperkte bediening
+CPI111200,"111200 Kantines, cafetaria’s en eetzalen"
+CPI111290,"111290 Ov. kantines, cafetaria's e.d."
+CPI112000,112000 Accommodatie
+CPI112010,"112010 Hotels, motels e.d. "
+CPI112020,"112020 Vakantiecentra, campings e.d."
+CPI120000,"120000 Verzekeringen, financ. diensten"
+CPI121000,121000 Verzekeringen
+CPI121200,121200 Verzekeringen i.v.m. gezondheid
+CPI121300,121300 Verzekeringen i.v.m. woning
+CPI121400,121400 Verzekeringen i.v.m. vervoer
+CPI121410,121410 Verzekeringen privévoertuigen
+CPI121420,121420 Reisverzekeringen
+CPI121900,121900 Overige verzekeringen
+CPI122000,122000 Financiële diensten
+CPI122200,122200 Heffingen deposito‑instellingen
+CPI122900,122900 Overige financiële diensten
+CPI122990,122990 Overige financ. diensten n.e.g.
+CPI130000,130000 Diverse goederen en diensten
+CPI131000,131000 Lichaamsverzorging
+CPI131100,131100 Elektr. app. lichaamsverzorging
+CPI131110,131110 Aankoop elek. app. lichaamsverz.
+CPI131200,131200 Ov. producten lichaamsverzorging
+CPI131300,"131300 Kapsalons, schoonheidsinstituten"
+CPI131310,131310 Kappersdiensten
+CPI131320,131320 Schoonheidsbehandelingen
+CPI132000,132000 Ov. artikelen persoonlijk gebruik
+CPI132100,132100 Sieraden en horloges
+CPI132110,132110 Aankoop van sieraden en horloges
+CPI132900,132900 Overige art. pers. gebr. n.e.g.
+CPI132910,132910 Diverse art. pers. gebr. n.e.g.
+CPI133000,133000 Sociale bescherming
+CPI133010,133010 Kinderopvang
+CPI133020,"133020 Tehuizen ouderen, gehandicapten"
+CPI133030,"133030 Thuiszorg ouderen, gehandicapten"
+CPI139000,139000 Overige diensten
+CPI139090,139090 Overige diensten
+CPI140000,140000 Consumptiegeb. belast. en contr.
+CPI141000,141000 Consumptiegebonden belastingen
+CPI141100,141100 Motorrijtuigenbelasting
+CPI141200,141200 Watersysteemheffing
+CPI141300,141300 Hondenbelasting
+CPI142000,142000 Contributies
+CPI150000,150000 Consumptie in het buitenland
+CPI151000,151000 Voeding buitenland
+CPI152000,152000 Vervoer buitenland
+CPI153000,153000 Accommodaties buitenland
+CPI154000,154000 Cafés en restaurants buitenland
+CPI155000,155000 Overige consumptie buitenland
+CPISA0001,SA01 Goederen
+CPISA0002,SA02 Industriële goederen
+CPISA0003,SA03 Industriële goederen excl. energie 
+CPISA0004,SA04 Duurz. industr. goed. excl. energie
+CPISA0005,SA05 Semi-duurz. ind. goed. exc. energie
+CPISA0006,SA06 Niet-duurz. ind. goed. exc. energie
+CPISA0007,SA07 Energie inclusief motorbrandstoffen
+CPISA0008,"SA08 Voedingsmiddelen, alcohol en tabak"
+CPISA0009,SA09 Onbewerkte voedingsmiddelen
+CPISA0010,"SA10 Bewerkte voeding, alcohol en tabak"
+CPISA0011,SA11 Diensten
+CPISA0012,SA12 Diensten: communicatie
+CPISA0013,SA13 Diensten: huisvesting e.d.
+CPISA0014,"SA14 Diensten: recreatie, reparatie etc."
+CPISA0015,SA15 Diensten: recreatie etc. excl. pak.
+CPISA0016,SA16 Diensten: pakketreizen en accommod.
+CPISA0017,SA17 Diensten: vervoer
+CPISA0018,SA18 Diverse diensten
+CPISA0019,SA19 Totaal excl. energie en motorbr.
+CPISA0020,"SA20 Totaal excl. energie, voeding etc."
+CPISA0021,"SA21 Totaal exc. energie, onbew. voeding"
+CPISA0022,SA22 Seizoensgebonden voedingsmiddelen
+CPISA0023,SA23 Totaal excl. seizoensgeb. voeding
+CPISA0024,"SA24 Totaal excl. energie, seiz. voeding"
+CPISA0025,SA25 Energie en seizoensgeb. voeding
+CPISA0026,SA26 Motorbrandstoffen e.d.
+CPISA0027,SA27 Totaal excl. motorbrandstoffen e.d.
+CPISA0028,SA28 Totaal exclusief tabak
+CPISA0029,SA29 Totaal exclusief alcohol en tabak
+CPISA0030,SA30 Energie en onbewerkte voeding
+CPISA0031,SA31 Totaal exclusief huisvesting etc.
+CPISA0032,"SA32 Elektriciteit, gas e.d."
+CPISA0033,"SA33 Onderwijs, gezondheid, soc. besch."
+CPISA0034,SA34 Totaal exclusief onderwijs etc.
+CPISA0035,SA35 Bew. voeding excl. alcohol en tabak
+CPISA0036,"SA36 Bew. voeding incl. alc., exc. tabak"
+CPISA0037,SA37 Huisvesting
+CPISA0038,SA38 Totaal exclusief huisvesting
+CPISA0039,SA39 Diensten exclusief huisvesting
+CPISA0040,"SA40 Voeding incl. alcohol, excl. tabak"
+CPISA0041,SA41 Totaal exclusief tehuizen
+CPISA0042,SA42 Consumptie in het buitenland
+CPISA0043,SA43 Totaal excl. consumptie buitenland
