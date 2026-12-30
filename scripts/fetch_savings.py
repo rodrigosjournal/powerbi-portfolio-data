@@ -29,13 +29,19 @@ dim = next(p["Key"] for p in props if p["Type"] == "Dimension")
 cats = http("GET", CBS + dim + "?$format=json").json()["value"]
 total = next(c for c in cats if "Alle bestedingen" in c["Title"])
 print("CBS total:", total["Key"], total["Title"])
-data = http("GET", CBS + f"TypedDataSet?$format=json&$filter={dim} eq '{total['Key']}'").json()["value"]
-write_csv(pd.DataFrame(data), OUT / "cbs_cpi.csv")
+write_csv(pd.DataFrame([{"key": c["Key"].strip(), "title": c["Title"]} for c in cats]), OUT / "cbs_categories.csv")
+data = []
+for c in cats:
+    part = http("GET", CBS + "TypedDataSet", params={"$format": "json", "$filter": f"{dim} eq '{c['Key']}'", "$select": f"{dim},Perioden,CPI_1,JaarmutatieCPI_5,Wegingscoefficient_7"}).json()["value"]
+    data += [{"key": r[dim].strip(), "period": r["Perioden"], "cpi": r["CPI_1"], "year_change": r["JaarmutatieCPI_5"], "weight": r["Wegingscoefficient_7"]} for r in part]
+print("CBS:", len(cats), "groups,", len(data), "rows")
+write_csv(pd.DataFrame(data), OUT / "cbs_prices.csv")
 
 for name, key in {"ecb_deposit_rate": "FM/D.U2.EUR.4F.KR.DFR.LEV", "ecb_savings_rate_notice": "MIR/M.NL.B.L23.D.R.A.2250.EUR.N",
                   "ecb_savings_rate_term": "MIR/M.NL.B.L22.L.R.A.2250.EUR.O"}.items():
     try:
         t = http("GET", ECB + key + "?format=csvdata").text
+        print("TITLE", name, next(csv.DictReader(io.StringIO(t))).get("TITLE_COMPL"))
         write_csv(pd.DataFrame([{"period": r["TIME_PERIOD"], "value": r["OBS_VALUE"], "status": r.get("OBS_STATUS")} for r in csv.DictReader(io.StringIO(t))]), OUT / f"{name}.csv")
     except RuntimeError as e:
         print(name, e)
