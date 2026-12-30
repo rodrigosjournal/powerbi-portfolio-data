@@ -1,0 +1,17 @@
+DEFINE
+	VAR t =
+		ADDCOLUMNS(
+			CROSSJOIN(
+				FILTER(ALL(start_month), start_month[label] IN {"October 2021", "January 2010", "October 2025", "March 2016"}),
+				ALL(dim_account), ALL(dim_product)),
+			"v", [Can buy change])
+	VAR y =
+		ADDCOLUMNS(CROSSJOIN(FILTER(ALL(dim_month[year]), dim_month[year] >= 2010), FILTER(ALL(dim_product), dim_product[product_no] IN {0, 5, 19})), "v", [Year change])
+	VAR n = ADDCOLUMNS(FILTER(ALL(dim_product), dim_product[product_no] IN {0, 1, 5, 15}), "x", [Title buy] & " // " & [Card balance] & " // " & [Card price] & " // " & [Card buy] & " // " & [Note buy] & " // " & [Title lines] & " // " & [Title years])
+EVALUATE
+	UNION(
+		ROW("k", "all", "a", COUNTROWS(t) & " | " & ROUND(SUMX(t, [v]), 4) & " | " & ROUND(SUMX(t, [v] ^ 2), 4)),
+		ROW("k", "years", "a", COUNTROWS(y) & " | " & ROUND(SUMX(y, [v]), 4) & " | " & ROUND(SUMX(y, [v] ^ 2), 4)),
+		ROW("k", "page 2", "a", [Title ECB] & " // " & [Card difference] & " // " & [Note difference] & " // " & [Card euro] & " // " & [Card savings] & " // " & [Title difference]),
+		ROW("k", "other", "a", [Title list] & " // " & [Note years] & " // " & [Note balance short] & " // " & [Text last update] & " // " & [Text data until]),
+		SELECTCOLUMNS(n, "k", dim_product[product], "a", [x]))
