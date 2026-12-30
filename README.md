@@ -41,6 +41,10 @@ The report compares the median growth in "Up" and "Down" quarters. The median is
 - `fact_outlook.csv`: what ASML itself expects for sales and gross margin, one row per release and period (SEC).
 - `fact_rate.csv`: German 10-year government bond yield, monthly average (ECB).
 
+## Files in `data/pension`
+
+Dutch pension funds in the old system, per quarter. Source: DNB Statistics API (CC BY 4.0). A daily job asks DNB if there is a new quarter.
+
 ## Files in `data/energy`
 
 Dutch electricity, updated twice a day. Source: Energy-Charts API (CC BY 4.0).
@@ -85,6 +89,7 @@ A delisting risk ends when the stock exchange later says that the rule is met ag
 - Bank for International Settlements (BIS), effective exchange rates
 - European Central Bank (ECB) and Eurostat, HICP, deposit facility rate and EUR/USD
 - International Monetary Fund, World Economic Outlook, https://www.imf.org/external/datamapper
+- De Nederlandsche Bank, Individual pension fund data (Quarter), table 8.18, https://www.dnb.nl/en/statistics/data-search/, CC BY 4.0. Values are not changed
 - Energy-Charts, https://energy-charts.info: prices from Bundesnetzagentur | SMARD.de, production from energy-charts.info, both CC BY 4.0 (https://creativecommons.org/licenses/by/4.0). Production was averaged per hour by this project
 - National Bureau of Economic Research (NBER), US business cycle dates
 - Federal Reserve Bank of New York, effective federal funds rate (EFFR), https://www.newyorkfed.org/markets/reference-rates/effr

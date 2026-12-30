@@ -12,6 +12,7 @@ PLANNED = {  # UTC
     "live-trains.yml": [time(3, 30)],  # the last trains of the day before have arrived
     "refresh-trains.yml": [time(4, 37)],
     "refresh-filings.yml": [time(6, 25)],  # the SEC makes its file in the evening, New York time
+    "refresh-pension.yml": [time(10, 40)],  # one question a day: did DNB publish a new quarter?
 }
 RETRY = {"refresh-energy.yml": timedelta(hours=1)}  # after a failed run
 
