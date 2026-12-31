@@ -1,5 +1,5 @@
 kind,file,rows
-reports,reports_2025-12.csv,176
+reports,reports_2025-12.csv,72
 reports,reports_2026-01.csv,3333
 reports,reports_2026-02.csv,4460
 reports,reports_2026-03.csv,4003
@@ -11,8 +11,8 @@ reports,reports_2026-08.csv,4797
 reports,reports_2026-09.csv,2895
 reports,reports_2026-10.csv,3830
 reports,reports_2026-11.csv,5143
-reports,reports_2026-12.csv,3001
-problems,problems_2025-12.csv,4
+reports,reports_2026-12.csv,3089
+problems,problems_2025-12.csv,2
 problems,problems_2026-01.csv,62
 problems,problems_2026-02.csv,81
 problems,problems_2026-03.csv,169
@@ -24,4 +24,4 @@ problems,problems_2026-08.csv,177
 problems,problems_2026-09.csv,83
 problems,problems_2026-10.csv,90
 problems,problems_2026-11.csv,216
-problems,problems_2026-12.csv,159
+problems,problems_2026-12.csv,162
