@@ -305,7 +305,6 @@ report,cik,date,news,problem,file
 0001213900-26-039446,1855447,2026-04-02,"New contract, New loan",0,ea0284556-8k_tigo.htm
 0001213900-26-039529,1795091,2026-04-02,"New contract, Other event",0,ea0284488-8k_ostherapies.htm
 0001213900-26-039530,1646188,2026-04-02,"New shares sold, Other event",0,ea0284827-8k_ondas.htm
-0001232582-26-000089,1232582,2026-04-02,Bought or sold a business,0,aht-20260331.htm
 0001258602-26-000023,1258602,2026-04-02,"New contract, New loan",0,nni-20260331.htm
 0001279569-26-000270,1543418,2026-04-02,"Results, Presentation or update",0,form8k.htm
 0001372514-26-000028,1372514,2026-04-02,"Directors or managers, Presentation or update",0,kprx-20260401.htm
@@ -615,7 +614,6 @@ report,cik,date,news,problem,file
 0001140361-26-013659,1104506,2026-04-07,"Other event, Presentation or update",0,ef20070042_8k.htm
 0001171843-26-002288,763563,2026-04-07,Other event,0,f8k_040726.htm
 0001171843-26-002298,1618732,2026-04-07,Presentation or update,0,f8k_040726.htm
-0001171843-26-002302,799850,2026-04-07,Large impairment,1,f8k_040726.htm
 0001193125-26-144172,1650132,2026-04-07,"New contract, New loan",0,fcpt-20260406.htm
 0001193125-26-144263,1802156,2026-04-07,"Directors or managers, Other event",0,d13241d8k.htm
 0001193125-26-144462,1736946,2026-04-07,Company rules,0,d67746d8k.htm
@@ -867,7 +865,6 @@ report,cik,date,news,problem,file
 0001213900-26-042057,1513525,2026-04-09,Directors or managers,0,ea0285772-8k_adial.htm
 0001213900-26-042069,1747172,2026-04-09,Presentation or update,0,ea0285703-8k_kayne.htm
 0001213900-26-042070,1854368,2026-04-09,"New contract, Presentation or update",0,ea0285700-8k_digi.htm
-0001232582-26-000096,1232582,2026-04-09,Presentation or update,0,aht-20260409.htm
 0001326110-26-000036,1326110,2026-04-09,Results,0,ibrx-20260409.htm
 0001396440-26-000051,1396440,2026-04-09,Results,0,main-20260409.htm
 0001396440-26-000055,1396440,2026-04-09,"New contract, New loan",0,main-20260408.htm
@@ -981,7 +978,6 @@ report,cik,date,news,problem,file
 0001213900-26-042583,1959023,2026-04-10,Other event,0,ea0285738-8k_renx.htm
 0001213900-26-042594,1674227,2026-04-10,Delisting risk,1,ea0285903-8k_scworx.htm
 0001214659-26-004554,896493,2026-04-10,Vote of shareholders,0,w4102608k.htm
-0001232582-26-000098,1232582,2026-04-10,Bought or sold a business,0,aht-20260407.htm
 0001364250-26-000015,1364250,2026-04-10,Directors or managers,0,nysedei-20260406.htm
 0001433195-26-000016,1433195,2026-04-10,Directors or managers,0,appf-20260409.htm
 0001437749-26-011930,719413,2026-04-10,"Contract ended, Loan paid back early or changed",0,hl20260409_8k.htm
@@ -3276,9 +3272,9 @@ report,cik,date,news,problem,file
 0000065984-26-000217,65984,2026-04-29,"Results, Presentation or update",0,etr-20260429.htm
 0000065984-26-000217,1427437,2026-04-29,"Results, Presentation or update",0,etr-20260429.htm
 0000065984-26-000217,71508,2026-04-29,"Results, Presentation or update",0,etr-20260429.htm
-0000065984-26-000217,1348952,2026-04-29,"Results, Presentation or update",0,etr-20260429.htm
 0000065984-26-000217,66901,2026-04-29,"Results, Presentation or update",0,etr-20260429.htm
 0000065984-26-000217,7323,2026-04-29,"Results, Presentation or update",0,etr-20260429.htm
+0000065984-26-000217,1348952,2026-04-29,"Results, Presentation or update",0,etr-20260429.htm
 0000074208-26-000045,74208,2026-04-29,"Results, Presentation or update",0,udr-20260429x8k.htm
 0000078239-26-000024,78239,2026-04-29,Other event,0,pvh-20260429.htm
 0000080035-26-000015,80035,2026-04-29,"Results, Presentation or update",0,plpc-20260429.htm

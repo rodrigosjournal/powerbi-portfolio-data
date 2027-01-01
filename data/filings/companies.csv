@@ -434,7 +434,6 @@ cik,company,exchange,industry
 314203,McEwen (MUX),NYSE,Gold and silver
 314227,TOMI Environmental Solutions (TOMZ),Nasdaq,Chemicals
 314489,First Busey (BUSE),Nasdaq,Banks
-314808,Valaris (VAL),NYSE,Oil and gas
 315189,Deere & Co (DE),NYSE,Machinery
 315213,Robert Half (RHI),NYSE,Business services
 315293,Aon (AON),NYSE,Insurance
@@ -708,7 +707,6 @@ cik,company,exchange,industry
 799233,Heartland Express (HTLD),Nasdaq,Transport
 799288,Lands' End (LE),Nasdaq,Shops
 799292,M/I Homes (MHO),NYSE,Construction
-799850,America's Car-Mart (CRMTQ),Nasdaq,Shops
 800457,Donegal Group (DGICB),Nasdaq,Insurance
 802481,Pilgrims Pride (PPC),Nasdaq,Food
 803164,Choiceone Financial Services (COFS),Nasdaq,Banks
@@ -1652,7 +1650,6 @@ cik,company,exchange,industry
 1230245,Piper Sandler Companies (PIPR),NYSE,Brokers and funds
 1231457,Genelux (GNLX),Nasdaq,Medicines and biotech
 1232524,Jazz Pharmaceuticals (JAZZ),Nasdaq,Medicines and biotech
-1232582,Ashford Hospitality Trust (AHTR),NYSE,Brokers and funds
 1234006,Gladstone Commercial (GOOD),Nasdaq,Real estate
 1235468,Liquidity Services (LQDT),Nasdaq,Business services
 1235912,CVRx (CVRX),Nasdaq,Medical equipment
@@ -1692,7 +1689,6 @@ cik,company,exchange,industry
 1275187,Angiodynamics (ANGO),Nasdaq,Medical equipment
 1276520,Genworth Financial (GNW),NYSE,Insurance
 1277902,MVB Financial (MVBF),Nasdaq,Banks
-1278021,Marketaxess Holdings (MKTX),Nasdaq,Brokers and funds
 1278027,B&G Foods (BGS),NYSE,Food
 1278752,MidCap Financial Investment (MFIC),Nasdaq,Other
 1279704,Cellectar Biosciences (CLRB),Nasdaq,Medicines and biotech
@@ -2453,7 +2449,7 @@ cik,company,exchange,industry
 1570827,Victory Capital Holdings (VCTR),Nasdaq,Brokers and funds
 1571123,Science Applications International (SAIC),Nasdaq,Software
 1571283,Rexford Industrial Realty (REXR),NYSE,Brokers and funds
-1571776,Cherry Hill Mortgage Investment (CHMI),NYSE,Brokers and funds
+1571776,Cherry Hill Mortgage Investment (CHMI-PB),NYSE,Brokers and funds
 1571934,TAO Synergies (TAOX),Nasdaq,Banks
 1571949,Intercontinental Exchange (ICE),NYSE,Brokers and funds
 1571996,Dell Technologies (DELL),NYSE,Computers
@@ -3703,7 +3699,7 @@ cik,company,exchange,industry
 1897762,Ingram Micro Holding (INGM),NYSE,Wholesale
 1898718,GMR Solutions (GMRS),NYSE,Transport
 1898766,Trio Petroleum (TPET),NYSE,Oil and gas
-1898795,LiveWire Group (LVWR),NYSE,Consumer goods
+1898795,LiveWire Group (LVWRQ),NYSE,Consumer goods
 1899287,Amprius Technologies (AMPX),NYSE,Electrical equipment
 1899883,FTAI Infrastructure (FIP),Nasdaq,Transport
 1901203,CN Healthy Food Tech Group (UCFI),Nasdaq,Food
@@ -4059,7 +4055,7 @@ cik,company,exchange,industry
 2114044,Hemab Therapeutics Holdings (COAG),Nasdaq,Medicines and biotech
 2115119,Columbia Financial (CLBK),Nasdaq,Banks
 2115436,ExxonMobil Holdings (XOM),NYSE,Oil and gas
-2118032,Oak Hill Bio (RACC),Nasdaq,Medicines and biotech
+2118032,Oak Hill Bio (OAKH),Nasdaq,Medicines and biotech
 2118195,Applied Aerospace & Defense (AADX),NYSE,Aircraft
 2119322,Digimarc (DMRC),Nasdaq,Software
 2123613,Kardigan (KARD),Nasdaq,Medicines and biotech
